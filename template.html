@@ -666,8 +666,16 @@
           </div>`;
         }
 
+        function fmtLen(m) {
+          const lv = Number(m);
+          if (!Number.isFinite(lv)) return esc(m);
+          return lv >= 1000
+            ? `${fmtNum(lv / 1000, 2)}<small>km</small>`
+            : `${fmtNum(lv, 0)}<small>m</small>`;
+        }
+
+        const canalCards = [];
         if (cm) {
-          const canalCards = [];
           if (cm["Capacity cumec"] !== undefined) {
             canalCards.push(
               `<div class="card"><b>${fmtNum(cm["Capacity cumec"], 1)}<small>m³/s</small></b><span>Design capacity</span></div>`,
@@ -682,13 +690,8 @@
             );
           }
           if (cm.Length !== undefined) {
-            const lv = Number(cm.Length);
-            const lenHtml =
-              Number.isFinite(lv) && lv >= 1000
-                ? `${fmtNum(lv / 1000, 1)}<small>km</small>`
-                : `${fmtNum(cm.Length)}<small>m</small>`;
             canalCards.push(
-              `<div class="card${canalCards.length % 2 === 0 ? " card-wide" : ""}"><b>${lenHtml}</b><span>Canal length</span></div>`,
+              `<div class="card"><b>${fmtLen(cm.Length)}</b><span>Reported length</span></div>`,
             );
           }
           if (cm.Extra !== undefined) {
@@ -696,11 +699,21 @@
               `<div class="card"><b>${esc(cm.Extra)}</b><span>Additional area</span></div>`,
             );
           }
-          if (canalCards.length) h += `<div class="cards">${canalCards.join("")}</div>`;
+        }
+        if (l._layerName === "Canals" && p.GIS_LEN_M !== null && p.GIS_LEN_M !== undefined) {
+          const segs = Number(p.GIS_ID_SEGS || 0);
+          const totalNote =
+            segs > 1 && p.GIS_ID_TOTAL_M !== null && p.GIS_ID_TOTAL_M !== undefined
+              ? `<span class="card-note">Total (${segs} segments): ${Number(p.GIS_ID_TOTAL_M) >= 1000 ? fmtNum(Number(p.GIS_ID_TOTAL_M) / 1000, 2) + " km" : fmtNum(p.GIS_ID_TOTAL_M, 0) + " m"}</span>`
+              : "";
+          canalCards.push(
+            `<div class="card${canalCards.length % 2 === 0 ? " card-wide" : ""}"><b>${fmtLen(p.GIS_LEN_M)}</b><span>GIS length</span>${totalNote}</div>`,
+          );
+        }
+        if (canalCards.length) h += `<div class="cards">${canalCards.join("")}</div>`;
 
-          if (cm.Remarks) {
-            h += `<div class="note-box"><strong>Remarks</strong>${esc(cm.Remarks)}</div>`;
-          }
+        if (cm && cm.Remarks) {
+          h += `<div class="note-box"><strong>Remarks</strong>${esc(cm.Remarks)}</div>`;
         }
 
         const statCards = STATS.filter(

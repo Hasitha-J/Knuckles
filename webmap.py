@@ -107,6 +107,18 @@ def load_canal_excel(path: Path) -> dict:
 data = []
 for name, path, color, kind in LAYERS:
     gdf = gpd.read_parquet(path)
+    if name == "Canals":
+        # Compute accurate GIS length in projected metres (EPSG:5235) before reprojecting/simplifying
+        gdf_m = gdf if (gdf.crs is not None and gdf.crs.is_projected) else gdf.to_crs(5235)
+        seg_len = gdf_m.geometry.length
+        gdf["GIS_LEN_M"] = seg_len.round(1)
+        if "ID" in gdf.columns:
+            clean_id = gdf["ID"].fillna("").astype(str).str.strip()
+            has_id = clean_id != ""
+            totals = seg_len[has_id].groupby(clean_id[has_id]).sum().round(1)
+            counts = clean_id[has_id].value_counts()
+            gdf["GIS_ID_TOTAL_M"] = clean_id.map(totals).where(has_id, None)
+            gdf["GIS_ID_SEGS"] = clean_id.map(counts).where(has_id, None)
     if gdf.crs is not None and gdf.crs.to_epsg() != 4326:
         gdf = gdf.to_crs(4326)
     gdf["geometry"] = gdf.geometry.simplify(0.00003)   # ~3 m, keeps the file small
