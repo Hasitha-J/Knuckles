@@ -1,5 +1,5 @@
 # build_map.py
-import json, re, zipfile
+import csv, json, re, zipfile
 import xml.etree.ElementTree as ET
 from pathlib import Path
 import geopandas as gpd
@@ -12,6 +12,70 @@ LAYERS = [  # (name, parquet, colour, kind)
 ]
 
 CANAL_XLSX = Path("data/canals 1.xlsx")
+TANK_CSV = Path("data/scheme_data_layer10.csv")
+
+# Verified name aliases between major_tanks.parquet and scheme_data_layer10.csv
+TANK_ALIASES = {
+    "parakrama samudra": "parakrama samudraya",
+    "siyabalangamuwa": "usgala siyabalangamuwa",
+}
+# Exclude known false-positive homonyms (e.g. Anuradhapura Tissa Wewa vs Hambantota R07205)
+TANK_EXCLUDE_CODES = {"R07205"}
+
+def _norm_tank_name(s) -> str:
+    s = str(s or "").lower().strip()
+    s = re.sub(r"\b(reservoir|res\.?|tank|wewa|lake|oda|oya)\b", "", s)
+    return re.sub(r"[^a-z0-9]+", " ", s).strip()
+
+def _parse_num(v):
+    if v is None:
+        return None
+    s = str(v).strip()
+    if s in ("", "-", "nan", "NaN", "None"):
+        return None
+    try:
+        f = float(s)
+        return int(f) if f.is_integer() else round(f, 3)
+    except ValueError:
+        return s
+
+def load_tank_csv(path: Path) -> dict:
+    if not path.exists():
+        return {}
+    by_norm = {}
+    with open(path, encoding="utf-8-sig", newline="") as fh:
+        for row in csv.DictReader(fh):
+            code = (row.get("Tank_Code") or "").strip()
+            if code in TANK_EXCLUDE_CODES:
+                continue
+            rec = {
+                "Res_Name": (row.get("Res_Name") or "").strip() or None,
+                "Scheme": (row.get("Scheme") or "").strip() or None,
+                "Type": (row.get("Type") or "").strip() or None,
+                "Rivr_Basin": (row.get("Rivr_Basin") or "").strip() or None,
+                "Range": (row.get("Range") or "").strip() or None,
+                "Division": (row.get("Division") or "").strip() or None,
+                "BTL_m_MSL": _parse_num(row.get("BTL_m_MSL")),
+                "FSL_m_MSL": _parse_num(row.get("FSL_m_MSL")),
+                "HFL_m_MSL": _parse_num(row.get("HFL_m_MSL")),
+                "Catch_ha": _parse_num(row.get("Catch_ha")),
+                "Cap_FSL_MCM": _parse_num(row.get("Cap_FSL_MCM")),
+                "Cap_FSL_Acft": _parse_num(row.get("Cap_FSL_Acft")),
+                "Shape__Area": _parse_num(row.get("Shape__Area")),
+            }
+            # Drop empty fields and zero-coded missing water levels
+            cleaned = {}
+            for k, v in rec.items():
+                if v is None:
+                    continue
+                if k in ("BTL_m_MSL", "FSL_m_MSL", "HFL_m_MSL") and v == 0:
+                    continue
+                cleaned[k] = v
+            for key_src in (row.get("Res_Name"), row.get("Scheme")):
+                nk = _norm_tank_name(key_src)
+                if nk and nk not in by_norm:
+                    by_norm[nk] = cleaned
+    return by_norm
 
 def _col_idx(ref: str) -> int:
     letters = re.match(r"([A-Z]+)", ref).group(1)
@@ -104,6 +168,9 @@ def load_canal_excel(path: Path) -> dict:
         info[cid_s] = {k: v for k, v in rec.items() if v is not None}
     return info
 
+tank_csv_index = load_tank_csv(TANK_CSV)
+tank_info = {}  # UID -> matched CSV record
+
 data = []
 for name, path, color, kind in LAYERS:
     gdf = gpd.read_parquet(path)
@@ -119,6 +186,15 @@ for name, path, color, kind in LAYERS:
             counts = clean_id[has_id].value_counts()
             gdf["GIS_ID_TOTAL_M"] = clean_id.map(totals).where(has_id, None)
             gdf["GIS_ID_SEGS"] = clean_id.map(counts).where(has_id, None)
+    elif name in ("Major tanks", "Minor tanks"):
+        gdf_m = gdf if (gdf.crs is not None and gdf.crs.is_projected) else gdf.to_crs(5235)
+        gdf["GIS_AREA_M2"] = gdf_m.geometry.area.round(0)
+        if name == "Major tanks" and "Name" in gdf.columns and "UID" in gdf.columns:
+            for uid, nm in zip(gdf["UID"], gdf["Name"]):
+                nk = _norm_tank_name(nm)
+                nk = TANK_ALIASES.get(nk, nk)
+                if nk in tank_csv_index:
+                    tank_info[str(uid)] = tank_csv_index[nk]
     if gdf.crs is not None and gdf.crs.to_epsg() != 4326:
         gdf = gdf.to_crs(4326)
     gdf["geometry"] = gdf.geometry.simplify(0.00003)   # ~3 m, keeps the file small
@@ -127,11 +203,13 @@ for name, path, color, kind in LAYERS:
 
 canal_info = load_canal_excel(CANAL_XLSX)
 print(f"Loaded {len(canal_info)} canal metadata records from {CANAL_XLSX}")
+print(f"Matched {len(tank_info)} major tanks from {TANK_CSV}")
 
 html = open("template.html", encoding="utf-8").read()
 out = (
     html.replace("__DATA__", json.dumps(data))
         .replace("__CANAL_INFO__", json.dumps(canal_info))
+        .replace("__TANK_INFO__", json.dumps(tank_info))
 )
 for target in ("map.html", "index.html"):
     open(target, "w", encoding="utf-8").write(out)

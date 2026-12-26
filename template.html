@@ -61,6 +61,53 @@
         color: #166534;
         border: 1px solid #bbf7d0;
       }
+      .badge-major {
+        background: #f3e8ff;
+        color: #6b21a8;
+        border: 1px solid #e9d5ff;
+      }
+      .badge-minor {
+        background: #cffafe;
+        color: #155e75;
+        border: 1px solid #a5f3fc;
+      }
+      .badge-basin {
+        background: #e0f2fe;
+        color: #075985;
+        border: 1px solid #bae6fd;
+      }
+      .levels-card {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 6px;
+        background: #fff;
+        border: 1px solid #e2e8f0;
+        border-radius: 10px;
+        padding: 10px;
+        margin: 10px 0 12px;
+        box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04);
+        text-align: center;
+      }
+      .levels-item span {
+        display: block;
+        font-size: 10px;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 0.04em;
+        color: #64748b;
+        margin-bottom: 2px;
+      }
+      .levels-item b {
+        font-size: 14px;
+        color: #0f172a;
+        font-variant-numeric: tabular-nums;
+      }
+      .levels-item b small {
+        font-size: 10px;
+        font-weight: 500;
+        color: #64748b;
+        margin-left: 1px;
+      }
       .badge-id {
         background: #eff6ff;
         color: #1d4ed8;
@@ -376,6 +423,7 @@
     <script>
       const DATA = __DATA__;
       const CANAL_INFO = __CANAL_INFO__;
+      const TANK_INFO = __TANK_INFO__;
       const STATS = [
         ["Z_START", "Z start (m)"],
         ["Z_END", "Z end (m)"],
@@ -628,17 +676,28 @@
 
         const canalId = p.ID !== null && p.ID !== undefined ? String(p.ID).trim() : "";
         const cm = l._layerName === "Canals" && canalId ? CANAL_INFO[canalId] : null;
+        const tm = l._layerName === "Major tanks" && p.UID ? TANK_INFO[p.UID] : null;
 
         const label = p.UID || (p.fid !== null && p.fid !== undefined ? `fid ${p.fid}` : uid);
         const name = (cm && cm.Name) || p.Name || p.stream_nam || p.name || label;
 
+        const layerBadgeCls =
+          l._layerName === "Canals"
+            ? "badge-canal"
+            : l._layerName === "Major tanks"
+              ? "badge-major"
+              : l._layerName === "Minor tanks"
+                ? "badge-minor"
+                : "badge-layer";
+
         const badges = [];
-        badges.push(
-          `<span class="badge ${l._layerName === "Canals" ? "badge-canal" : "badge-layer"}">${esc(l._layerName)}</span>`,
-        );
+        badges.push(`<span class="badge ${layerBadgeCls}">${esc(l._layerName)}</span>`);
         if (canalId) badges.push(`<span class="badge badge-id">${esc(canalId)}</span>`);
         if (cm && cm["Sys Name"]) {
           badges.push(`<span class="badge badge-sys">System ${esc(cm["Sys Name"])}</span>`);
+        }
+        if (tm && tm.Rivr_Basin) {
+          badges.push(`<span class="badge badge-basin">${esc(tm.Rivr_Basin)}</span>`);
         }
 
         let h = `<div class="info-header">`;
@@ -646,6 +705,10 @@
         h += `<h2>${esc(name)}</h2>`;
         if (cm && cm["Other Names"]) {
           h += `<div class="aka">Also known as: <b>${esc(cm["Other Names"])}</b></div>`;
+        }
+        if (tm && (tm.Range || tm.Division)) {
+          const loc = [tm.Range, tm.Division].filter(Boolean).join(" · ");
+          h += `<div class="aka">${esc(loc)}${tm.Type ? ` · ${esc(tm.Type)}` : ""}</div>`;
         }
         const subParts = [label];
         if (cm && cm.Code && cm.Code !== name) subParts.push(cm.Code);
@@ -716,6 +779,48 @@
           h += `<div class="note-box"><strong>Remarks</strong>${esc(cm.Remarks)}</div>`;
         }
 
+        // Tank metadata cards (scheme_data_layer10.csv + GIS area)
+        function fmtArea(m2) {
+          const a = Number(m2);
+          if (!Number.isFinite(a)) return esc(m2);
+          return a >= 1e6
+            ? `${fmtNum(a / 1e6, 2)}<small>km²</small>`
+            : `${fmtNum(a / 1e4, 1)}<small>ha</small>`;
+        }
+        if (l._layerName === "Major tanks" || l._layerName === "Minor tanks") {
+          const tankCards = [];
+          if (tm && tm.Cap_FSL_MCM !== undefined) {
+            const acftNote =
+              tm.Cap_FSL_Acft !== undefined
+                ? `<span class="card-note">${fmtNum(tm.Cap_FSL_Acft)} ac-ft</span>`
+                : "";
+            tankCards.push(
+              `<div class="card"><b>${fmtNum(tm.Cap_FSL_MCM, 2)}<small>MCM</small></b><span>Capacity (FSL)</span>${acftNote}</div>`,
+            );
+          }
+          if (tm && tm.Catch_ha !== undefined) {
+            tankCards.push(
+              `<div class="card"><b>${fmtNum(tm.Catch_ha)}<small>ha</small></b><span>Catchment area</span></div>`,
+            );
+          }
+          if (p.GIS_AREA_M2 !== null && p.GIS_AREA_M2 !== undefined) {
+            const csvAreaNote =
+              tm && tm.Shape__Area !== undefined
+                ? `<span class="card-note">CSV area: ${Number(tm.Shape__Area) >= 1e6 ? fmtNum(Number(tm.Shape__Area) / 1e6, 2) + " km²" : fmtNum(Number(tm.Shape__Area) / 1e4, 1) + " ha"}</span>`
+                : "";
+            tankCards.push(
+              `<div class="card${tankCards.length % 2 === 0 ? " card-wide" : ""}"><b>${fmtArea(p.GIS_AREA_M2)}</b><span>GIS surface area</span>${csvAreaNote}</div>`,
+            );
+          }
+          if (tankCards.length) h += `<div class="cards">${tankCards.join("")}</div>`;
+
+          if (tm && (tm.BTL_m_MSL !== undefined || tm.FSL_m_MSL !== undefined || tm.HFL_m_MSL !== undefined)) {
+            const lvl = (lbl, val) =>
+              `<div class="levels-item"><span>${lbl}</span><b>${val !== undefined ? `${fmtNum(val, 2)}<small>m</small>` : "—"}</b></div>`;
+            h += `<div class="levels-card">${lvl("BTL (MSL)", tm.BTL_m_MSL)}${lvl("FSL (MSL)", tm.FSL_m_MSL)}${lvl("HFL (MSL)", tm.HFL_m_MSL)}</div>`;
+          }
+        }
+
         const statCards = STATS.filter(
           ([k]) => p[k] !== null && p[k] !== undefined,
         ).map(
@@ -738,7 +843,7 @@
         </div>`;
 
         h +=
-          `<details class="raw-attrs"${cm ? "" : " open"}><summary>Layer attributes (${Object.keys(p).length})</summary><table>` +
+          `<details class="raw-attrs"${cm || tm ? "" : " open"}><summary>Layer attributes (${Object.keys(p).length})</summary><table>` +
           Object.entries(p)
             .map(
               ([k, v]) =>

@@ -54,8 +54,6 @@ R_00078,R_00670,start-start: both start at same point
 R_00079,R_00670,start-start: both start at same point
 R_00081,R_01063,end-end: both flow into same point
 R_00082,R_00684,end-end: both flow into same point
-R_00087,C_00061,end-end: both flow into same point
-R_00088,C_00062,end-end: both flow into same point
 R_00090,R_00480,end-end: both flow into same point
 R_00090,R_00092,end-end: both flow into same point
 R_00091,R_00480,end-end: both flow into same point
@@ -382,13 +380,11 @@ C_00033,C_00034,start-start: both start at same point
 C_00034,C_00033,start-start: both start at same point
 C_00046,C_00047,start-start: both start at same point
 C_00047,C_00046,start-start: both start at same point
-C_00061,R_00087,end-end: both flow into same point
-C_00062,R_00088,end-end: both flow into same point
-C_00064,C_00065,start-start: both start at same point
-C_00065,C_00064,start-start: both start at same point
-C_00066,C_00067,end-end: both flow into same point
-C_00066,C_00064,start-start: both start at same point
-C_00066,C_00065,start-start: both start at same point
+C_00062,C_00063,start-start: both start at same point
+C_00063,C_00062,start-start: both start at same point
+C_00064,C_00065,end-end: both flow into same point
+C_00064,C_00062,start-start: both start at same point
+C_00064,C_00063,start-start: both start at same point
 R_00247,MIN_00012,line passes through tank
 R_00324,MIN_00380,line passes through tank
 R_00371,MIN_00206,line passes through tank
@@ -449,26 +445,26 @@ C_00053,MAJ_00027,line passes through tank
 C_00053,MAJ_00002,line passes through tank
 C_00053,MIN_00371,line passes through tank
 C_00053,MIN_00368,line passes through tank
-C_00061,MIN_00321,line passes through tank
-C_00061,MIN_00419,line passes through tank
-C_00061,MIN_00334,line passes through tank
-C_00061,MIN_00335,line passes through tank
-C_00063,MIN_00311,line passes through tank
-C_00063,MIN_00308,line passes through tank
+C_00061,MIN_00311,line passes through tank
+C_00061,MIN_00308,line passes through tank
+C_00070,MIN_00321,line passes through tank
+C_00070,MIN_00419,line passes through tank
+C_00070,MIN_00334,line passes through tank
+C_00070,MIN_00335,line passes through tank
+MAJ_00029,MIN_00328,tank-tank: no elevation data
+MIN_00326,MIN_00328,tank-tank: no elevation data
+MIN_00294,MIN_00303,tank-tank: no elevation data
+MIN_00175,MIN_00187,tank-tank: no elevation data
 MIN_00140,MIN_00143,tank-tank: no elevation data
-MIN_00396,MIN_00411,tank-tank: no elevation data
+MIN_00359,MIN_00360,tank-tank: no elevation data
 MAJ_00006,MAJ_00007,tank-tank: no elevation data
 MIN_00407,MIN_00414,tank-tank: no elevation data
-MIN_00152,MIN_00154,tank-tank: no elevation data
-MAJ_00029,MIN_00328,tank-tank: no elevation data
-MIN_00394,MIN_00401,tank-tank: no elevation data
-MIN_00294,MIN_00303,tank-tank: no elevation data
-MAJ_00029,MIN_00326,tank-tank: no elevation data
-MIN_00142,MIN_00148,tank-tank: no elevation data
 MIN_00235,MIN_00236,tank-tank: no elevation data
-MIN_00175,MIN_00187,tank-tank: no elevation data
-MIN_00286,MIN_00296,tank-tank: no elevation data
-MAJ_00027,MIN_00330,tank-tank: no elevation data
-MIN_00326,MIN_00328,tank-tank: no elevation data
-MIN_00359,MIN_00360,tank-tank: no elevation data
 MIN_00285,MIN_00286,tank-tank: no elevation data
+MAJ_00029,MIN_00326,tank-tank: no elevation data
+MIN_00152,MIN_00154,tank-tank: no elevation data
+MIN_00394,MIN_00401,tank-tank: no elevation data
+MAJ_00027,MIN_00330,tank-tank: no elevation data
+MIN_00396,MIN_00411,tank-tank: no elevation data
+MIN_00286,MIN_00296,tank-tank: no elevation data
+MIN_00142,MIN_00148,tank-tank: no elevation data
