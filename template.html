@@ -77,15 +77,28 @@
         border: 1px solid #bae6fd;
       }
       .levels-card {
-        display: grid;
-        grid-template-columns: repeat(3, 1fr);
-        gap: 6px;
         background: #fff;
         border: 1px solid #e2e8f0;
         border-radius: 10px;
-        padding: 10px;
+        padding: 10px 12px;
         margin: 10px 0 12px;
         box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04);
+      }
+      .levels-head {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        font-size: 10.5px;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 0.04em;
+        color: #64748b;
+        margin-bottom: 8px;
+      }
+      .levels-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 6px;
         text-align: center;
       }
       .levels-item span {
@@ -94,7 +107,13 @@
         font-weight: 700;
         text-transform: uppercase;
         letter-spacing: 0.04em;
-        color: #64748b;
+        color: #475569;
+      }
+      .levels-item em {
+        display: block;
+        font-style: normal;
+        font-size: 9.5px;
+        color: #94a3b8;
         margin-bottom: 2px;
       }
       .levels-item b {
@@ -107,6 +126,39 @@
         font-weight: 500;
         color: #64748b;
         margin-left: 1px;
+      }
+      .levels-item.lvl-fsl span { color: #0284c7; }
+      .levels-item.lvl-hfl span { color: #d97706; }
+      .levels-item.lvl-btl span { color: #334155; }
+      .elev-bar {
+        display: flex;
+        height: 8px;
+        border-radius: 999px;
+        overflow: hidden;
+        background: #e2e8f0;
+        margin: 10px 0 6px;
+      }
+      .elev-seg-surcharge {
+        background: linear-gradient(90deg, #38bdf8, #f59e0b);
+      }
+      .elev-seg-freeboard {
+        background: #475569;
+      }
+      .elev-legend {
+        display: flex;
+        justify-content: space-between;
+        gap: 8px;
+        font-size: 10.5px;
+        color: #64748b;
+        font-variant-numeric: tabular-nums;
+      }
+      .elev-legend i {
+        display: inline-block;
+        width: 7px;
+        height: 7px;
+        border-radius: 50%;
+        margin-right: 4px;
+        vertical-align: middle;
       }
       .badge-id {
         background: #eff6ff;
@@ -331,69 +383,195 @@
       }
       #search {
         width: 100%;
-        padding: 6px;
+        padding: 9px 12px 9px 34px;
         box-sizing: border-box;
-        margin-bottom: 8px;
+        margin-bottom: 10px;
+        border: 1px solid #e2e8f0;
+        border-radius: 10px;
+        background: #fff
+          url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='15' height='15' viewBox='0 0 24 24' fill='none' stroke='%2394a3b8' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='11' cy='11' r='8'/%3E%3Cline x1='21' y1='21' x2='16.65' y2='16.65'/%3E%3C/svg%3E")
+          no-repeat 11px center;
+        color: #0f172a;
+        font-size: 13px;
+        font-family: inherit;
+        box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04);
+        outline: none;
+        transition: border-color 0.15s, box-shadow 0.15s;
+      }
+      #search::placeholder {
+        color: #94a3b8;
+      }
+      #search:focus {
+        border-color: #38bdf8;
+        box-shadow: 0 0 0 3px rgba(56, 189, 248, 0.18);
       }
       .actions {
         display: flex;
         gap: 8px;
-        margin-bottom: 10px;
+        margin-bottom: 14px;
       }
       .actions button {
         flex: 1;
-        padding: 7px 10px;
-        border-radius: 6px;
-        border: 1px solid #ccc;
+        padding: 8px 12px;
+        border-radius: 10px;
+        border: 1px solid #e2e8f0;
         background: #fff;
-        font-size: 13px;
+        font-size: 12.5px;
         font-weight: 600;
+        font-family: inherit;
         cursor: pointer;
+        box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04);
+        transition: background 0.15s, border-color 0.15s, color 0.15s, box-shadow 0.15s;
       }
       .actions button:disabled {
         opacity: 0.45;
         cursor: not-allowed;
+        box-shadow: none;
       }
       .actions button.btn-us {
-        color: #1565c0;
-        border-color: #1565c0;
+        color: #1d4ed8;
+        border-color: #bfdbfe;
+        background: #eff6ff;
+      }
+      .actions button.btn-us:not(:disabled):hover {
+        background: #dbeafe;
+        border-color: #93c5fd;
       }
       .actions button.btn-us.active {
-        background: #1565c0;
+        background: #1d4ed8;
+        border-color: #1d4ed8;
         color: #fff;
+        box-shadow: 0 2px 6px rgba(29, 78, 216, 0.25);
       }
       .actions button.btn-ds {
-        color: #c62828;
-        border-color: #c62828;
+        color: #b91c1c;
+        border-color: #fecaca;
+        background: #fef2f2;
+      }
+      .actions button.btn-ds:not(:disabled):hover {
+        background: #fee2e2;
+        border-color: #fca5a5;
       }
       .actions button.btn-ds.active {
-        background: #c62828;
+        background: #b91c1c;
+        border-color: #b91c1c;
         color: #fff;
+        box-shadow: 0 2px 6px rgba(185, 28, 28, 0.25);
       }
       .hint {
-        color: #888;
+        color: #64748b;
         font-size: 13px;
+        line-height: 1.45;
+      }
+      #info > p.hint {
+        background: #fff;
+        border: 1px dashed #cbd5e1;
+        border-radius: 10px;
+        padding: 14px 12px;
+        margin: 0;
+        text-align: center;
+      }
+      .leaflet-control-zoom {
+        border: 1px solid #e2e8f0 !important;
+        border-radius: 10px !important;
+        overflow: hidden;
+        box-shadow: 0 2px 8px rgba(15, 23, 42, 0.08) !important;
+      }
+      .leaflet-control-zoom a {
+        background: rgba(255, 255, 255, 0.96) !important;
+        color: #1e293b !important;
+        width: 32px !important;
+        height: 32px !important;
+        line-height: 32px !important;
+        font-size: 16px !important;
+        border-bottom: 1px solid #e2e8f0 !important;
+        transition: background 0.12s, color 0.12s;
+      }
+      .leaflet-control-zoom a:last-child {
+        border-bottom: none !important;
+      }
+      .leaflet-control-zoom a:hover {
+        background: #f1f5f9 !important;
+        color: #0f172a !important;
+      }
+      .leaflet-control-layers {
+        border: 1px solid #e2e8f0 !important;
+        border-radius: 10px !important;
+        background: rgba(255, 255, 255, 0.96) !important;
+        backdrop-filter: blur(6px);
+        box-shadow: 0 2px 10px rgba(15, 23, 42, 0.08) !important;
+        font-family: inherit !important;
+        font-size: 12.5px !important;
+        color: #1e293b !important;
+      }
+      .leaflet-control-layers-expanded {
+        padding: 10px 12px !important;
+      }
+      .leaflet-control-layers label {
+        display: flex;
+        align-items: center;
+        gap: 6px;
+        padding: 2px 4px;
+        margin: 1px -4px;
+        border-radius: 6px;
+        cursor: pointer;
+        transition: background 0.12s;
+      }
+      .leaflet-control-layers label:hover {
+        background: #f1f5f9;
+      }
+      .leaflet-control-layers input[type="radio"],
+      .leaflet-control-layers input[type="checkbox"] {
+        accent-color: #0284c7;
+        margin: 0 !important;
+        top: 0 !important;
+        cursor: pointer;
+      }
+      .leaflet-control-layers-separator {
+        border-top: 1px solid #e2e8f0 !important;
+        margin: 8px 0 !important;
+      }
+      .leaflet-control-attribution {
+        background: rgba(255, 255, 255, 0.88) !important;
+        backdrop-filter: blur(4px);
+        color: #64748b !important;
+        font-size: 10.5px !important;
+        padding: 2px 8px !important;
+        border-radius: 6px 0 0 0;
+        border-top: 1px solid #e2e8f0;
+        border-left: 1px solid #e2e8f0;
+      }
+      .leaflet-control-attribution a {
+        color: #475569 !important;
       }
       .leaflet-container {
-        background: #fff;
+        background: #f8fafc;
       }
       .basemap-opacity {
         display: flex;
         align-items: center;
-        gap: 6px;
-        margin: 6px 0 4px;
-        font-size: 12px;
-        color: #444;
+        gap: 8px;
+        margin: 8px 0 2px;
+        padding: 6px 8px;
+        background: #f8fafc;
+        border: 1px solid #e2e8f0;
+        border-radius: 8px;
+        font-size: 11.5px;
+        font-weight: 600;
+        color: #475569;
       }
       .basemap-opacity input[type="range"] {
         flex: 1;
         min-width: 80px;
         margin: 0;
+        height: 4px;
+        accent-color: #0284c7;
         cursor: pointer;
       }
       .basemap-opacity span {
-        min-width: 32px;
+        min-width: 34px;
         text-align: right;
+        color: #0f172a;
         font-variant-numeric: tabular-nums;
       }
     </style>
@@ -404,7 +582,7 @@
       <div id="panel">
         <input
           id="search"
-          placeholder="Search UID (e.g. R_358) and press Enter"
+          placeholder="Search UID (e.g. R_00001) and press Enter"
         />
         <div class="actions">
           <button id="btn-us" class="btn-us" type="button" disabled>
@@ -433,7 +611,18 @@
         ["ELEV_MAX", "Elev max (m)"],
       ];
 
-      const map = L.map("mapdiv");
+      const SL_BOUNDS = L.latLngBounds([5.85, 79.45], [9.95, 82.05]);
+      const map = L.map("mapdiv", {
+        maxBounds: SL_BOUNDS,
+        maxBoundsViscosity: 1.0,
+        minZoom: 7,
+      });
+      function syncMinZoom() {
+        const z = map.getBoundsZoom(SL_BOUNDS, false);
+        map.setMinZoom(Math.max(7, z));
+      }
+      map.whenReady(syncMinZoom);
+      window.addEventListener("resize", syncMinZoom);
       map.createPane("hitPane").style.zIndex = 390;
 
       const satellite = L.tileLayer(
@@ -804,20 +993,47 @@
             );
           }
           if (p.GIS_AREA_M2 !== null && p.GIS_AREA_M2 !== undefined) {
-            const csvAreaNote =
-              tm && tm.Shape__Area !== undefined
-                ? `<span class="card-note">CSV area: ${Number(tm.Shape__Area) >= 1e6 ? fmtNum(Number(tm.Shape__Area) / 1e6, 2) + " km²" : fmtNum(Number(tm.Shape__Area) / 1e4, 1) + " ha"}</span>`
-                : "";
             tankCards.push(
-              `<div class="card${tankCards.length % 2 === 0 ? " card-wide" : ""}"><b>${fmtArea(p.GIS_AREA_M2)}</b><span>GIS surface area</span>${csvAreaNote}</div>`,
+              `<div class="card${tankCards.length % 2 === 0 ? " card-wide" : ""}"><b>${fmtArea(p.GIS_AREA_M2)}</b><span>GIS surface area</span></div>`,
             );
           }
           if (tankCards.length) h += `<div class="cards">${tankCards.join("")}</div>`;
 
-          if (tm && (tm.BTL_m_MSL !== undefined || tm.FSL_m_MSL !== undefined || tm.HFL_m_MSL !== undefined)) {
-            const lvl = (lbl, val) =>
-              `<div class="levels-item"><span>${lbl}</span><b>${val !== undefined ? `${fmtNum(val, 2)}<small>m</small>` : "—"}</b></div>`;
-            h += `<div class="levels-card">${lvl("BTL (MSL)", tm.BTL_m_MSL)}${lvl("FSL (MSL)", tm.FSL_m_MSL)}${lvl("HFL (MSL)", tm.HFL_m_MSL)}</div>`;
+          if (tm && (tm.FSL_m_MSL !== undefined || tm.HFL_m_MSL !== undefined || tm.BTL_m_MSL !== undefined)) {
+            const lvl = (cls, abbr, sub, val) =>
+              `<div class="levels-item ${cls}"><span>${abbr}</span><em>${sub}</em><b>${val !== undefined ? `${fmtNum(val, 2)}<small>m</small>` : "—"}</b></div>`;
+            let barHtml = "";
+            if (
+              tm.FSL_m_MSL !== undefined &&
+              tm.HFL_m_MSL !== undefined &&
+              tm.BTL_m_MSL !== undefined &&
+              tm.BTL_m_MSL > tm.FSL_m_MSL &&
+              tm.HFL_m_MSL >= tm.FSL_m_MSL &&
+              tm.BTL_m_MSL >= tm.HFL_m_MSL
+            ) {
+              const total = tm.BTL_m_MSL - tm.FSL_m_MSL;
+              const surcharge = tm.HFL_m_MSL - tm.FSL_m_MSL;
+              const freeboard = tm.BTL_m_MSL - tm.HFL_m_MSL;
+              const sPct = ((surcharge / total) * 100).toFixed(1);
+              const fPct = ((freeboard / total) * 100).toFixed(1);
+              barHtml =
+                `<div class="elev-bar" title="Surcharge: ${fmtNum(surcharge, 2)} m · Freeboard: ${fmtNum(freeboard, 2)} m">` +
+                `<div class="elev-seg-surcharge" style="width:${sPct}%"></div>` +
+                `<div class="elev-seg-freeboard" style="width:${fPct}%"></div>` +
+                `</div>` +
+                `<div class="elev-legend">` +
+                `<span><i style="background:#f59e0b"></i>Flood surcharge: <b>${fmtNum(surcharge, 2)} m</b></span>` +
+                `<span><i style="background:#475569"></i>Freeboard: <b>${fmtNum(freeboard, 2)} m</b></span>` +
+                `</div>`;
+            }
+            h +=
+              `<div class="levels-card">` +
+              `<div class="levels-head"><span>Water &amp; Bund Levels</span><span>m MSL</span></div>` +
+              `<div class="levels-grid">` +
+              lvl("lvl-fsl", "FSL", "Full supply", tm.FSL_m_MSL) +
+              lvl("lvl-hfl", "HFL", "High flood", tm.HFL_m_MSL) +
+              lvl("lvl-btl", "BTL", "Bund top", tm.BTL_m_MSL) +
+              `</div>${barHtml}</div>`;
           }
         }
 

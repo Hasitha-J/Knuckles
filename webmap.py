@@ -61,7 +61,6 @@ def load_tank_csv(path: Path) -> dict:
                 "Catch_ha": _parse_num(row.get("Catch_ha")),
                 "Cap_FSL_MCM": _parse_num(row.get("Cap_FSL_MCM")),
                 "Cap_FSL_Acft": _parse_num(row.get("Cap_FSL_Acft")),
-                "Shape__Area": _parse_num(row.get("Shape__Area")),
             }
             # Drop empty fields and zero-coded missing water levels
             cleaned = {}
