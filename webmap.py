@@ -3,7 +3,7 @@ import json, geopandas as gpd
 
 LAYERS = [  # (name, parquet, colour, kind)
     ("Rivers",       "data/rivers.parquet",       "#1f77b4", "line"),
-    ("Canals",       "data/canals.parquet",       "#2ca02c", "line"),
+    ("Canals",       "data/Canals.parquet",       "#2ca02c", "line"),
     ("Major tanks",  "data/major_tanks.parquet",  "#9467bd", "poly"),
     ("Minor tanks",  "data/minor_tanks.parquet",  "#17becf", "poly"),
 ]
@@ -11,6 +11,8 @@ LAYERS = [  # (name, parquet, colour, kind)
 data = []
 for name, path, color, kind in LAYERS:
     gdf = gpd.read_parquet(path)
+    if gdf.crs is not None and gdf.crs.to_epsg() != 4326:
+        gdf = gdf.to_crs(4326)
     gdf["geometry"] = gdf.geometry.simplify(0.00003)   # ~3 m, keeps the file small
     data.append({"name": name, "color": color, "kind": kind,
                  "fc": json.loads(gdf.to_json())})
