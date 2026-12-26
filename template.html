@@ -26,41 +26,242 @@
         height: 100%;
       }
       #panel {
-        width: 340px;
-        padding: 14px;
+        width: 370px;
+        padding: 16px;
         overflow-y: auto;
-        background: #fafafa;
-        border-left: 1px solid #ddd;
+        background: #f5f7fa;
+        border-left: 1px solid #e2e8f0;
         box-sizing: border-box;
+        color: #1e293b;
+      }
+      .info-header {
+        margin-bottom: 12px;
+      }
+      .badges {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 6px;
+        margin-bottom: 8px;
+      }
+      .badge {
+        display: inline-flex;
+        align-items: center;
+        font-size: 11px;
+        font-weight: 600;
+        padding: 2px 8px;
+        border-radius: 999px;
+        letter-spacing: 0.02em;
+      }
+      .badge-layer {
+        background: #e2e8f0;
+        color: #334155;
+      }
+      .badge-canal {
+        background: #dcfce7;
+        color: #166534;
+        border: 1px solid #bbf7d0;
+      }
+      .badge-id {
+        background: #eff6ff;
+        color: #1d4ed8;
+        border: 1px solid #bfdbfe;
+        font-variant-numeric: tabular-nums;
+      }
+      .badge-sys {
+        background: #f3e8ff;
+        color: #6b21a8;
+        border: 1px solid #e9d5ff;
       }
       h2 {
-        margin: 0 0 4px;
-        font-size: 18px;
+        margin: 0 0 3px;
+        font-size: 19px;
+        line-height: 1.25;
+        color: #0f172a;
+      }
+      .aka {
+        font-size: 12px;
+        color: #475569;
+        margin: 2px 0 4px;
       }
       .sub {
-        color: #666;
+        color: #64748b;
         font-size: 12px;
-        margin-bottom: 10px;
+        margin-bottom: 2px;
+        font-variant-numeric: tabular-nums;
+      }
+      .route-card {
+        display: flex;
+        align-items: stretch;
+        gap: 8px;
+        background: #fff;
+        border: 1px solid #e2e8f0;
+        border-radius: 10px;
+        padding: 10px 12px;
+        margin: 12px 0;
+        box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04);
+      }
+      .route-node {
+        flex: 1;
+        min-width: 0;
+      }
+      .route-label {
+        display: block;
+        font-size: 10px;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 0.05em;
+        color: #64748b;
+        margin-bottom: 2px;
+      }
+      .route-val {
+        font-size: 12.5px;
+        font-weight: 600;
+        color: #0f172a;
+        line-height: 1.3;
+        word-break: break-word;
+      }
+      .route-val.muted {
+        color: #94a3b8;
+        font-weight: 400;
+      }
+      .route-arrow {
+        display: flex;
+        align-items: center;
+        color: #16a34a;
+        font-size: 16px;
+        font-weight: 700;
+        padding: 0 2px;
       }
       .cards {
         display: grid;
         grid-template-columns: 1fr 1fr;
         gap: 8px;
-        margin: 10px 0;
+        margin: 10px 0 12px;
       }
       .card {
         background: #fff;
-        border: 1px solid #e0e0e0;
-        border-radius: 8px;
-        padding: 8px;
+        border: 1px solid #e2e8f0;
+        border-radius: 10px;
+        padding: 10px 11px;
+        box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04);
+      }
+      .card.card-wide {
+        grid-column: span 2;
       }
       .card b {
         display: block;
-        font-size: 20px;
+        font-size: 19px;
+        color: #0f172a;
+        font-variant-numeric: tabular-nums;
+      }
+      .card b small {
+        font-size: 12px;
+        font-weight: 500;
+        color: #64748b;
+        margin-left: 2px;
       }
       .card span {
         font-size: 11px;
-        color: #666;
+        color: #64748b;
+        font-weight: 500;
+      }
+      .card .card-note {
+        display: block;
+        font-size: 10.5px;
+        color: #0284c7;
+        margin-top: 2px;
+      }
+      .note-box {
+        background: #fffbeb;
+        border: 1px solid #fde68a;
+        border-left: 3px solid #f59e0b;
+        border-radius: 8px;
+        padding: 8px 10px;
+        margin: 10px 0;
+        font-size: 12px;
+        color: #78350f;
+        line-height: 1.4;
+      }
+      .note-box strong {
+        display: block;
+        font-size: 10.5px;
+        text-transform: uppercase;
+        letter-spacing: 0.04em;
+        color: #b45309;
+        margin-bottom: 2px;
+      }
+      .conn-card {
+        background: #fff;
+        border: 1px solid #e2e8f0;
+        border-radius: 10px;
+        padding: 10px 12px;
+        margin: 10px 0;
+        box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04);
+      }
+      .conn-row {
+        margin: 0 0 8px;
+      }
+      .conn-row:last-child {
+        margin-bottom: 0;
+      }
+      .conn-title {
+        display: block;
+        font-size: 11px;
+        font-weight: 700;
+        margin-bottom: 5px;
+        text-transform: uppercase;
+        letter-spacing: 0.03em;
+      }
+      .chips {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 5px;
+      }
+      a.link {
+        display: inline-block;
+        font-size: 11.5px;
+        font-weight: 600;
+        color: #0f172a;
+        background: #f1f5f9;
+        border: 1px solid #cbd5e1;
+        border-radius: 6px;
+        padding: 2px 7px;
+        cursor: pointer;
+        text-decoration: none;
+        font-variant-numeric: tabular-nums;
+        transition: background 0.12s, border-color 0.12s;
+      }
+      a.link:hover {
+        background: #e0f2fe;
+        border-color: #7dd3fc;
+        color: #0369a1;
+      }
+      .us {
+        color: #1565c0;
+        font-weight: 700;
+      }
+      .ds {
+        color: #c62828;
+        font-weight: 700;
+      }
+      details.raw-attrs {
+        background: #fff;
+        border: 1px solid #e2e8f0;
+        border-radius: 10px;
+        margin-top: 10px;
+        overflow: hidden;
+      }
+      details.raw-attrs summary {
+        padding: 9px 12px;
+        font-size: 12px;
+        font-weight: 600;
+        color: #334155;
+        cursor: pointer;
+        user-select: none;
+        background: #f8fafc;
+      }
+      details.raw-attrs[open] summary {
+        border-bottom: 1px solid #e2e8f0;
       }
       table {
         width: 100%;
@@ -68,28 +269,18 @@
         font-size: 12px;
       }
       td {
-        padding: 3px 4px;
-        border-bottom: 1px solid #eee;
+        padding: 5px 10px;
+        border-bottom: 1px solid #f1f5f9;
         vertical-align: top;
         word-break: break-word;
       }
+      tr:last-child td {
+        border-bottom: none;
+      }
       td:first-child {
-        color: #666;
+        color: #64748b;
         width: 40%;
-      }
-      a.link {
-        color: #0b61c4;
-        cursor: pointer;
-        text-decoration: underline;
-        margin-right: 6px;
-      }
-      .us {
-        color: #1565c0;
-        font-weight: 600;
-      }
-      .ds {
-        color: #c62828;
-        font-weight: 600;
+        font-weight: 500;
       }
       #search {
         width: 100%;
@@ -184,6 +375,7 @@
 
     <script>
       const DATA = __DATA__;
+      const CANAL_INFO = __CANAL_INFO__;
       const STATS = [
         ["Z_START", "Z start (m)"],
         ["Z_END", "Z end (m)"],
@@ -249,27 +441,38 @@
         );
       }
 
+      function featureKey(layerName, f, i) {
+        const p = f.properties || {};
+        if (p.UID) return p.UID;
+        const id = p.fid !== null && p.fid !== undefined ? p.fid : i;
+        return `${layerName}#${id}`;
+      }
+
       DATA.forEach((L0) => {
+        let hitIdx = 0;
         const hit = L.geoJSON(L0.fc, {
           pane: "hitPane",
           style: () => hitStyle(L0.color, L0.kind),
           onEachFeature: (f, lyr) => {
+            const key = featureKey(L0.name, f, hitIdx++);
             lyr.on("click", (e) => {
               L.DomEvent.stopPropagation(e);
-              select(f.properties.UID);
+              select(key);
             });
           },
         });
+        let gjIdx = 0;
         const gj = L.geoJSON(L0.fc, {
           style: () => baseStyle(L0.color, L0.kind),
           onEachFeature: (f, lyr) => {
+            const key = featureKey(L0.name, f, gjIdx++);
             lyr._base = baseStyle(L0.color, L0.kind);
             lyr._kind = L0.kind;
             lyr._layerName = L0.name;
-            if (f.properties.UID) index[f.properties.UID] = lyr;
+            index[key] = lyr;
             lyr.on("click", (e) => {
               L.DomEvent.stopPropagation(e);
-              select(f.properties.UID);
+              select(key);
             });
           },
         });
@@ -404,6 +607,14 @@
         updateButtons(allUs.length, allDs.length);
       }
 
+      function fmtNum(v, decimals) {
+        const n = Number(v);
+        if (!Number.isFinite(n)) return esc(v);
+        return decimals !== undefined
+          ? n.toLocaleString(undefined, { minimumFractionDigits: decimals, maximumFractionDigits: decimals })
+          : n.toLocaleString();
+      }
+
       function select(uid) {
         const l = index[uid];
         if (!l) return;
@@ -415,37 +626,113 @@
         const us = ids(p.US_ID),
           ds = ids(p.DS_ID);
 
-        const name = p.Name || p.stream_nam || p.name || p.UID;
-        let h = `<h2>${esc(name)}</h2><div class="sub">${esc(p.UID)} · ${esc(l._layerName)}</div>`;
+        const canalId = p.ID !== null && p.ID !== undefined ? String(p.ID).trim() : "";
+        const cm = l._layerName === "Canals" && canalId ? CANAL_INFO[canalId] : null;
 
-        const cards = STATS.filter(
+        const label = p.UID || (p.fid !== null && p.fid !== undefined ? `fid ${p.fid}` : uid);
+        const name = (cm && cm.Name) || p.Name || p.stream_nam || p.name || label;
+
+        const badges = [];
+        badges.push(
+          `<span class="badge ${l._layerName === "Canals" ? "badge-canal" : "badge-layer"}">${esc(l._layerName)}</span>`,
+        );
+        if (canalId) badges.push(`<span class="badge badge-id">${esc(canalId)}</span>`);
+        if (cm && cm["Sys Name"]) {
+          badges.push(`<span class="badge badge-sys">System ${esc(cm["Sys Name"])}</span>`);
+        }
+
+        let h = `<div class="info-header">`;
+        h += `<div class="badges">${badges.join("")}</div>`;
+        h += `<h2>${esc(name)}</h2>`;
+        if (cm && cm["Other Names"]) {
+          h += `<div class="aka">Also known as: <b>${esc(cm["Other Names"])}</b></div>`;
+        }
+        const subParts = [label];
+        if (cm && cm.Code && cm.Code !== name) subParts.push(cm.Code);
+        h += `<div class="sub">${subParts.map(esc).join(" · ")}</div>`;
+        h += `</div>`;
+
+        if (cm && (cm.Start || cm.End)) {
+          h += `<div class="route-card">
+            <div class="route-node">
+              <span class="route-label">Start</span>
+              <div class="route-val${cm.Start ? "" : " muted"}">${cm.Start ? esc(cm.Start) : "Not specified"}</div>
+            </div>
+            <div class="route-arrow">→</div>
+            <div class="route-node">
+              <span class="route-label">End</span>
+              <div class="route-val${cm.End ? "" : " muted"}">${cm.End ? esc(cm.End) : "Not specified"}</div>
+            </div>
+          </div>`;
+        }
+
+        if (cm) {
+          const canalCards = [];
+          if (cm["Capacity cumec"] !== undefined) {
+            canalCards.push(
+              `<div class="card"><b>${fmtNum(cm["Capacity cumec"], 1)}<small>m³/s</small></b><span>Design capacity</span></div>`,
+            );
+          }
+          if (cm["Served Area (ha)"] !== undefined) {
+            const note = cm["Served Area Note"]
+              ? `<span class="card-note">${esc(cm["Served Area Note"])}</span>`
+              : "";
+            canalCards.push(
+              `<div class="card"><b>${fmtNum(cm["Served Area (ha)"])}<small>ha</small></b><span>Served area</span>${note}</div>`,
+            );
+          }
+          if (cm.Length !== undefined) {
+            const lv = Number(cm.Length);
+            const lenHtml =
+              Number.isFinite(lv) && lv >= 1000
+                ? `${fmtNum(lv / 1000, 1)}<small>km</small>`
+                : `${fmtNum(cm.Length)}<small>m</small>`;
+            canalCards.push(
+              `<div class="card${canalCards.length % 2 === 0 ? " card-wide" : ""}"><b>${lenHtml}</b><span>Canal length</span></div>`,
+            );
+          }
+          if (cm.Extra !== undefined) {
+            canalCards.push(
+              `<div class="card"><b>${esc(cm.Extra)}</b><span>Additional area</span></div>`,
+            );
+          }
+          if (canalCards.length) h += `<div class="cards">${canalCards.join("")}</div>`;
+
+          if (cm.Remarks) {
+            h += `<div class="note-box"><strong>Remarks</strong>${esc(cm.Remarks)}</div>`;
+          }
+        }
+
+        const statCards = STATS.filter(
           ([k]) => p[k] !== null && p[k] !== undefined,
         ).map(
-          ([k, label]) =>
-            `<div class="card"><b>${(+p[k]).toFixed(1)}</b><span>${label}</span></div>`,
+          ([k, lbl]) =>
+            `<div class="card"><b>${(+p[k]).toFixed(1)}</b><span>${lbl}</span></div>`,
         );
-        if (cards.length) h += `<div class="cards">${cards.join("")}</div>`;
+        if (statCards.length) h += `<div class="cards">${statCards.join("")}</div>`;
 
         const links = (list) =>
           list.length
-            ? list
+            ? `<div class="chips">${list
                 .map(
                   (u) => `<a class="link" data-uid="${esc(u)}">${esc(u)}</a>`,
                 )
-                .join("")
-            : "—";
-        h += `<p><span class="us">Upstream (${us.length}):</span> ${links(us)}</p>`;
-        h += `<p><span class="ds">Downstream (${ds.length}):</span> ${links(ds)}</p>`;
+                .join("")}</div>`
+            : `<span class="hint">—</span>`;
+        h += `<div class="conn-card">
+          <div class="conn-row"><span class="conn-title us">Upstream (${us.length})</span>${links(us)}</div>
+          <div class="conn-row"><span class="conn-title ds">Downstream (${ds.length})</span>${links(ds)}</div>
+        </div>`;
 
         h +=
-          "<table>" +
+          `<details class="raw-attrs"${cm ? "" : " open"}><summary>Layer attributes (${Object.keys(p).length})</summary><table>` +
           Object.entries(p)
             .map(
               ([k, v]) =>
                 `<tr><td>${esc(k)}</td><td>${v === null ? "" : esc(v)}</td></tr>`,
             )
             .join("") +
-          "</table>";
+          `</table></details>`;
         document.getElementById("info").innerHTML = h;
       }
 

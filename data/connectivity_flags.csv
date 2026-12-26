@@ -1,0 +1,474 @@
+A,B,ISSUE
+R_00001,R_01328,end-end: both flow into same point
+R_00001,R_01328,start-start: both start at same point
+R_00003,R_00002,end-end: both flow into same point
+R_00003,R_00004,start-start: both start at same point
+R_00005,R_00008,start-start: both start at same point
+R_00007,R_00004,end-end: both flow into same point
+R_00007,R_00005,start-start: both start at same point
+R_00007,R_00008,start-start: both start at same point
+R_00008,R_00005,start-start: both start at same point
+R_00012,R_00845,end-end: both flow into same point
+R_00021,R_00030,end-end: both flow into same point
+R_00021,R_00494,end-end: both flow into same point
+R_00021,R_00031,start-start: both start at same point
+R_00022,R_00031,end-end: both flow into same point
+R_00022,R_00742,end-end: both flow into same point
+R_00022,R_00033,start-start: both start at same point
+R_00023,R_01237,end-end: both flow into same point
+R_00024,R_01240,end-end: both flow into same point
+R_00025,R_01241,end-end: both flow into same point
+R_00027,R_00026,end-end: both flow into same point
+R_00027,R_00023,start-start: both start at same point
+R_00028,R_00503,end-end: both flow into same point
+R_00029,R_00515,end-end: both flow into same point
+R_00030,R_00494,end-end: both flow into same point
+R_00031,R_00742,end-end: both flow into same point
+R_00032,R_01239,end-end: both flow into same point
+R_00036,R_00037,start-start: both start at same point
+R_00037,R_00036,start-start: both start at same point
+R_00038,R_00037,end-end: both flow into same point
+R_00042,R_01228,end-end: both flow into same point
+R_00044,R_00972,end-end: both flow into same point
+R_00046,R_00423,end-end: both flow into same point
+R_00047,R_00048,end-end: both flow into same point
+R_00047,R_00046,start-start: both start at same point
+R_00050,R_00049,end-end: both flow into same point
+R_00050,R_00051,start-start: both start at same point
+R_00058,R_01173,end-end: both flow into same point
+R_00059,R_01180,end-end: both flow into same point
+R_00059,R_01181,start-start: both start at same point
+R_00060,R_01180,end-end: both flow into same point
+R_00060,R_01181,start-start: both start at same point
+R_00063,R_00637,end-end: both flow into same point
+R_00069,R_00998,end-end: both flow into same point
+R_00072,R_01041,end-end: both flow into same point
+R_00072,R_01039,start-start: both start at same point
+R_00076,R_00075,end-end: both flow into same point
+R_00076,R_00077,start-start: both start at same point
+R_00076,R_00675,start-start: both start at same point
+R_00077,R_00675,start-start: both start at same point
+R_00078,R_00077,end-end: both flow into same point
+R_00078,R_00079,start-start: both start at same point
+R_00078,R_00670,start-start: both start at same point
+R_00079,R_00670,start-start: both start at same point
+R_00081,R_01063,end-end: both flow into same point
+R_00082,R_00684,end-end: both flow into same point
+R_00087,C_00061,end-end: both flow into same point
+R_00088,C_00062,end-end: both flow into same point
+R_00090,R_00480,end-end: both flow into same point
+R_00090,R_00092,end-end: both flow into same point
+R_00091,R_00480,end-end: both flow into same point
+R_00091,R_00092,end-end: both flow into same point
+R_00091,R_00090,end-end: both flow into same point
+R_00092,R_00480,end-end: both flow into same point
+R_00092,R_00090,end-end: both flow into same point
+R_00094,R_01362,end-end: both flow into same point
+R_00097,R_00734,end-end: both flow into same point
+R_00099,R_00394,end-end: both flow into same point
+R_00100,R_01218,end-end: both flow into same point
+R_00103,R_00156,end-end: both flow into same point
+R_00108,R_00159,end-end: both flow into same point
+R_00109,R_00159,start-start: both start at same point
+R_00111,R_00113,start-start: both start at same point
+R_00112,R_00164,end-end: both flow into same point
+R_00113,R_00111,start-start: both start at same point
+R_00114,R_00165,start-start: both start at same point
+R_00115,R_00167,end-end: both flow into same point
+R_00119,R_00118,end-end: both flow into same point
+R_00119,R_00171,start-start: both start at same point
+R_00119,R_00481,start-start: both start at same point
+R_00120,R_00165,end-end: both flow into same point
+R_00121,R_00120,end-end: both flow into same point
+R_00121,R_00165,end-end: both flow into same point
+R_00121,R_00117,start-start: both start at same point
+R_00122,R_00169,start-start: both start at same point
+R_00123,R_00172,start-start: both start at same point
+R_00124,R_00125,start-start: both start at same point
+R_00125,R_00124,start-start: both start at same point
+R_00127,R_00177,start-start: both start at same point
+R_00128,R_00177,end-end: both flow into same point
+R_00132,R_00183,start-start: both start at same point
+R_00136,R_00149,end-end: both flow into same point
+R_00137,R_00151,end-end: both flow into same point
+R_00147,R_00183,end-end: both flow into same point
+R_00149,R_00136,end-end: both flow into same point
+R_00149,R_00150,start-start: both start at same point
+R_00150,R_00149,start-start: both start at same point
+R_00151,R_00137,end-end: both flow into same point
+R_00156,R_00103,end-end: both flow into same point
+R_00159,R_00108,end-end: both flow into same point
+R_00159,R_00109,start-start: both start at same point
+R_00164,R_00112,end-end: both flow into same point
+R_00165,R_00120,end-end: both flow into same point
+R_00165,R_00114,start-start: both start at same point
+R_00167,R_00115,end-end: both flow into same point
+R_00169,R_00122,start-start: both start at same point
+R_00171,R_00481,start-start: both start at same point
+R_00172,R_00123,start-start: both start at same point
+R_00177,R_00128,end-end: both flow into same point
+R_00177,R_00127,start-start: both start at same point
+R_00183,R_00147,end-end: both flow into same point
+R_00183,R_00132,start-start: both start at same point
+R_00188,R_01306,end-end: both flow into same point
+R_00188,R_01303,start-start: both start at same point
+R_00188,R_01304,start-start: both start at same point
+R_00190,R_00759,end-end: both flow into same point
+R_00190,R_00201,start-start: both start at same point
+R_00191,R_00203,end-end: both flow into same point
+R_00191,R_00202,start-start: both start at same point
+R_00192,R_01308,end-end: both flow into same point
+R_00192,R_00876,start-start: both start at same point
+R_00195,R_01290,end-end: both flow into same point
+R_00197,R_01302,end-end: both flow into same point
+R_00197,R_01301,start-start: both start at same point
+R_00199,R_01303,end-end: both flow into same point
+R_00201,R_01307,end-end: both flow into same point
+R_00201,R_00190,start-start: both start at same point
+R_00208,R_00222,start-start: both start at same point
+R_00212,R_01132,end-end: both flow into same point
+R_00219,R_01144,end-end: both flow into same point
+R_00219,R_00220,end-end: both flow into same point
+R_00219,R_01145,start-start: both start at same point
+R_00220,R_01144,end-end: both flow into same point
+R_00222,R_00208,start-start: both start at same point
+R_00225,R_01008,end-end: both flow into same point
+R_00226,R_01087,end-end: both flow into same point
+R_00232,R_00234,start-start: both start at same point
+R_00234,R_00232,start-start: both start at same point
+R_00253,R_00282,end-end: both flow into same point
+R_00254,R_00279,end-end: both flow into same point
+R_00255,R_00256,end-end: both flow into same point
+R_00256,R_00255,end-end: both flow into same point
+R_00258,R_00259,end-end: both flow into same point
+R_00259,R_00258,end-end: both flow into same point
+R_00259,R_00273,start-start: both start at same point
+R_00264,R_00265,end-end: both flow into same point
+R_00265,R_00264,end-end: both flow into same point
+R_00268,R_00269,end-end: both flow into same point
+R_00269,R_00268,end-end: both flow into same point
+R_00271,R_00272,end-end: both flow into same point
+R_00272,R_00271,end-end: both flow into same point
+R_00273,R_00259,start-start: both start at same point
+R_00274,R_00275,end-end: both flow into same point
+R_00275,R_00274,end-end: both flow into same point
+R_00275,R_00277,start-start: both start at same point
+R_00277,R_00275,start-start: both start at same point
+R_00279,R_00254,end-end: both flow into same point
+R_00282,R_00253,end-end: both flow into same point
+R_00282,R_00288,start-start: both start at same point
+R_00283,R_00284,end-end: both flow into same point
+R_00284,R_00283,end-end: both flow into same point
+R_00286,R_00293,end-end: both flow into same point
+R_00288,R_00282,start-start: both start at same point
+R_00291,R_00292,end-end: both flow into same point
+R_00292,R_00291,end-end: both flow into same point
+R_00293,R_00286,end-end: both flow into same point
+R_00311,R_01364,start-start: both start at same point
+R_00323,R_00319,end-end: both flow into same point
+R_00323,R_00318,start-start: both start at same point
+R_00340,R_00341,end-end: both flow into same point
+R_00341,R_00340,end-end: both flow into same point
+R_00393,R_00429,start-start: both start at same point
+R_00401,R_01210,end-end: both flow into same point
+R_00418,R_00421,start-start: both start at same point
+R_00418,R_00450,start-start: both start at same point
+R_00419,R_00450,end-end: both flow into same point
+R_00419,R_00420,end-end: both flow into same point
+R_00420,R_00450,end-end: both flow into same point
+R_00420,R_00440,start-start: both start at same point
+R_00421,R_00450,start-start: both start at same point
+R_00423,R_00046,end-end: both flow into same point
+R_00429,R_00393,start-start: both start at same point
+R_00430,R_00435,end-end: both flow into same point
+R_00435,R_00430,end-end: both flow into same point
+R_00440,R_00420,start-start: both start at same point
+R_00450,R_00420,end-end: both flow into same point
+R_00450,R_00421,start-start: both start at same point
+R_00455,R_00462,start-start: both start at same point
+R_00456,R_00458,start-start: both start at same point
+R_00458,R_00456,start-start: both start at same point
+R_00460,R_00481,end-end: both flow into same point
+R_00462,R_00455,start-start: both start at same point
+R_00480,R_00092,end-end: both flow into same point
+R_00480,R_00090,end-end: both flow into same point
+R_00481,R_00460,end-end: both flow into same point
+R_00481,R_00171,start-start: both start at same point
+R_00494,R_00030,end-end: both flow into same point
+R_00520,R_00537,start-start: both start at same point
+R_00537,R_00520,start-start: both start at same point
+R_00621,R_00630,end-end: both flow into same point
+R_00630,R_00621,end-end: both flow into same point
+R_00655,R_00703,start-start: both start at same point
+R_00656,R_00729,end-end: both flow into same point
+R_00658,R_01081,start-start: both start at same point
+R_00660,R_00719,end-end: both flow into same point
+R_00663,R_00664,end-end: both flow into same point
+R_00664,R_00663,end-end: both flow into same point
+R_00666,R_00719,start-start: both start at same point
+R_00670,R_00079,start-start: both start at same point
+R_00671,R_00689,start-start: both start at same point
+R_00673,R_00716,end-end: both flow into same point
+R_00673,R_00674,end-end: both flow into same point
+R_00674,R_00716,end-end: both flow into same point
+R_00674,R_00673,end-end: both flow into same point
+R_00675,R_00077,start-start: both start at same point
+R_00689,R_00671,start-start: both start at same point
+R_00690,R_00693,start-start: both start at same point
+R_00691,R_00692,end-end: both flow into same point
+R_00692,R_00691,end-end: both flow into same point
+R_00692,R_00694,start-start: both start at same point
+R_00693,R_00690,start-start: both start at same point
+R_00694,R_00692,start-start: both start at same point
+R_00697,R_00699,start-start: both start at same point
+R_00699,R_00697,start-start: both start at same point
+R_00703,R_00655,start-start: both start at same point
+R_00704,R_00705,end-end: both flow into same point
+R_00705,R_00704,end-end: both flow into same point
+R_00716,R_00673,end-end: both flow into same point
+R_00716,R_00674,end-end: both flow into same point
+R_00719,R_00660,end-end: both flow into same point
+R_00719,R_00666,start-start: both start at same point
+R_00721,R_00729,start-start: both start at same point
+R_00726,R_00727,end-end: both flow into same point
+R_00727,R_00726,end-end: both flow into same point
+R_00729,R_00656,end-end: both flow into same point
+R_00729,R_00721,start-start: both start at same point
+R_00742,R_00031,end-end: both flow into same point
+R_00751,R_00840,start-start: both start at same point
+R_00753,R_00757,end-end: both flow into same point
+R_00753,R_00754,start-start: both start at same point
+R_00754,R_00753,start-start: both start at same point
+R_00757,R_00753,end-end: both flow into same point
+R_00759,R_00190,end-end: both flow into same point
+R_00782,R_00843,start-start: both start at same point
+R_00792,R_01360,end-end: both flow into same point
+R_00833,R_00995,start-start: both start at same point
+R_00839,R_00866,end-end: both flow into same point
+R_00839,R_00875,start-start: both start at same point
+R_00840,R_00751,start-start: both start at same point
+R_00842,R_00866,start-start: both start at same point
+R_00843,R_00782,start-start: both start at same point
+R_00859,R_01306,start-start: both start at same point
+R_00866,R_00842,start-start: both start at same point
+R_00876,R_00192,start-start: both start at same point
+R_00882,R_00883,end-end: both flow into same point
+R_00883,R_00882,end-end: both flow into same point
+R_00895,R_01311,end-end: both flow into same point
+R_00952,R_00957,end-end: both flow into same point
+R_00952,R_00953,start-start: both start at same point
+R_00953,R_00952,start-start: both start at same point
+R_00954,R_00955,end-end: both flow into same point
+R_00955,R_00954,end-end: both flow into same point
+R_00956,R_00961,end-end: both flow into same point
+R_00957,R_00952,end-end: both flow into same point
+R_00957,R_00962,start-start: both start at same point
+R_00959,R_00961,start-start: both start at same point
+R_00961,R_00956,end-end: both flow into same point
+R_00961,R_00959,start-start: both start at same point
+R_00962,R_00957,start-start: both start at same point
+R_00963,R_00965,end-end: both flow into same point
+R_00965,R_00963,end-end: both flow into same point
+R_00966,R_00967,end-end: both flow into same point
+R_00966,R_00967,start-start: both start at same point
+R_00967,R_00966,end-end: both flow into same point
+R_00967,R_00966,start-start: both start at same point
+R_00969,R_00970,end-end: both flow into same point
+R_00969,R_00970,start-start: both start at same point
+R_00970,R_00969,end-end: both flow into same point
+R_00970,R_00969,start-start: both start at same point
+R_00972,R_00044,end-end: both flow into same point
+R_00980,R_00981,end-end: both flow into same point
+R_00981,R_00980,end-end: both flow into same point
+R_00992,R_00993,start-start: both start at same point
+R_00993,R_00992,start-start: both start at same point
+R_00995,R_00833,start-start: both start at same point
+R_00998,R_00069,end-end: both flow into same point
+R_01000,R_01001,end-end: both flow into same point
+R_01001,R_01000,end-end: both flow into same point
+R_01008,R_00225,end-end: both flow into same point
+R_01010,R_01015,end-end: both flow into same point
+R_01015,R_01010,end-end: both flow into same point
+R_01019,R_01020,start-start: both start at same point
+R_01020,R_01019,start-start: both start at same point
+R_01034,R_01035,start-start: both start at same point
+R_01035,R_01038,end-end: both flow into same point
+R_01035,R_01034,start-start: both start at same point
+R_01038,R_01035,end-end: both flow into same point
+R_01040,R_01037,end-end: both flow into same point
+R_01040,R_01041,start-start: both start at same point
+R_01047,R_01048,end-end: both flow into same point
+R_01047,R_01046,start-start: both start at same point
+R_01052,R_01053,end-end: both flow into same point
+R_01053,R_01052,end-end: both flow into same point
+R_01081,R_00658,start-start: both start at same point
+R_01087,R_00226,end-end: both flow into same point
+R_01119,R_01118,end-end: both flow into same point
+R_01119,R_01121,start-start: both start at same point
+R_01120,R_01118,end-end: both flow into same point
+R_01120,R_01121,start-start: both start at same point
+R_01122,R_01130,end-end: both flow into same point
+R_01122,R_00209,start-start: both start at same point
+R_01123,R_01124,end-end: both flow into same point
+R_01124,R_01123,end-end: both flow into same point
+R_01132,R_00212,end-end: both flow into same point
+R_01137,R_01138,start-start: both start at same point
+R_01138,R_01137,start-start: both start at same point
+R_01144,R_00220,end-end: both flow into same point
+R_01154,R_01155,end-end: both flow into same point
+R_01155,R_01154,end-end: both flow into same point
+R_01156,R_01157,end-end: both flow into same point
+R_01157,R_01156,end-end: both flow into same point
+R_01173,R_00058,end-end: both flow into same point
+R_01176,R_01177,start-start: both start at same point
+R_01177,R_01176,start-start: both start at same point
+R_01210,R_00401,end-end: both flow into same point
+R_01218,R_00100,end-end: both flow into same point
+R_01225,R_01226,end-end: both flow into same point
+R_01226,R_01225,end-end: both flow into same point
+R_01228,R_00042,end-end: both flow into same point
+R_01237,R_00023,end-end: both flow into same point
+R_01239,R_00032,end-end: both flow into same point
+R_01240,R_00024,end-end: both flow into same point
+R_01241,R_00025,end-end: both flow into same point
+R_01252,R_01253,start-start: both start at same point
+R_01253,R_01252,start-start: both start at same point
+R_01288,R_01289,end-end: both flow into same point
+R_01288,R_01287,start-start: both start at same point
+R_01290,R_00195,end-end: both flow into same point
+R_01292,R_01293,end-end: both flow into same point
+R_01293,R_01292,end-end: both flow into same point
+R_01294,R_01296,end-end: both flow into same point
+R_01295,R_01296,end-end: both flow into same point
+R_01295,R_01294,end-end: both flow into same point
+R_01295,R_01293,start-start: both start at same point
+R_01296,R_01294,end-end: both flow into same point
+R_01303,R_00199,end-end: both flow into same point
+R_01303,R_01304,start-start: both start at same point
+R_01304,R_01303,start-start: both start at same point
+R_01306,R_00859,start-start: both start at same point
+R_01307,R_00201,end-end: both flow into same point
+R_01308,R_00192,end-end: both flow into same point
+R_01311,R_00895,end-end: both flow into same point
+R_01328,R_00001,end-end: both flow into same point
+R_01328,R_00001,start-start: both start at same point
+R_01360,R_00792,end-end: both flow into same point
+R_01362,R_00094,end-end: both flow into same point
+R_01364,R_00311,start-start: both start at same point
+R_01366,R_01260,end-end: both flow into same point
+R_01366,R_01262,start-start: both start at same point
+C_00002,C_00004,end-end: both flow into same point
+C_00002,C_00001,start-start: both start at same point
+C_00003,C_00004,end-end: both flow into same point
+C_00003,C_00001,start-start: both start at same point
+C_00005,C_00006,end-end: both flow into same point
+C_00005,C_00004,start-start: both start at same point
+C_00007,C_00006,end-end: both flow into same point
+C_00007,C_00004,start-start: both start at same point
+C_00009,C_00010,end-end: both flow into same point
+C_00009,C_00008,start-start: both start at same point
+C_00013,C_00019,end-end: both flow into same point
+C_00014,C_00015,start-start: both start at same point
+C_00015,C_00014,start-start: both start at same point
+C_00018,C_00013,end-end: both flow into same point
+C_00018,C_00019,end-end: both flow into same point
+C_00018,C_00017,start-start: both start at same point
+C_00019,C_00013,end-end: both flow into same point
+C_00021,C_00022,end-end: both flow into same point
+C_00021,C_00020,start-start: both start at same point
+C_00031,C_00032,start-start: both start at same point
+C_00032,C_00031,start-start: both start at same point
+C_00033,C_00034,start-start: both start at same point
+C_00034,C_00033,start-start: both start at same point
+C_00046,C_00047,start-start: both start at same point
+C_00047,C_00046,start-start: both start at same point
+C_00061,R_00087,end-end: both flow into same point
+C_00062,R_00088,end-end: both flow into same point
+C_00064,C_00065,start-start: both start at same point
+C_00065,C_00064,start-start: both start at same point
+C_00066,C_00067,end-end: both flow into same point
+C_00066,C_00064,start-start: both start at same point
+C_00066,C_00065,start-start: both start at same point
+R_00247,MIN_00012,line passes through tank
+R_00324,MIN_00380,line passes through tank
+R_00371,MIN_00206,line passes through tank
+R_00381,MIN_00360,line passes through tank
+R_00437,MIN_00410,line passes through tank
+R_00793,MIN_00085,line passes through tank
+R_00923,MIN_00195,line passes through tank
+R_00927,MIN_00173,line passes through tank
+R_01101,MIN_00446,line passes through tank
+R_01117,MIN_00026,line passes through tank
+R_01130,MAJ_00030,line passes through tank
+R_01162,MAJ_00026,line passes through tank
+R_01164,MIN_00326,line passes through tank
+R_01164,MIN_00328,line passes through tank
+R_01164,MAJ_00029,line passes through tank
+R_01278,MIN_00437,line passes through tank
+R_01309,MIN_00113,line passes through tank
+R_01342,MAJ_00001,line passes through tank
+C_00008,MIN_00045,line passes through tank
+C_00011,MIN_00259,line passes through tank
+C_00013,MIN_00225,line passes through tank
+C_00016,MIN_00226,line passes through tank
+C_00016,MIN_00219,line passes through tank
+C_00016,MIN_00126,line passes through tank
+C_00019,MIN_00221,line passes through tank
+C_00019,MIN_00224,line passes through tank
+C_00019,MIN_00225,line passes through tank
+C_00020,MIN_00434,line passes through tank
+C_00020,MIN_00100,line passes through tank
+C_00025,MIN_00213,line passes through tank
+C_00026,MIN_00266,line passes through tank
+C_00027,MIN_00251,line passes through tank
+C_00028,MIN_00026,line passes through tank
+C_00028,MIN_00027,line passes through tank
+C_00028,MIN_00028,line passes through tank
+C_00028,MIN_00014,line passes through tank
+C_00028,MIN_00442,line passes through tank
+C_00028,MIN_00024,line passes through tank
+C_00037,MIN_00011,line passes through tank
+C_00037,MIN_00012,line passes through tank
+C_00039,MIN_00199,line passes through tank
+C_00039,MIN_00187,line passes through tank
+C_00039,MIN_00198,line passes through tank
+C_00039,MIN_00186,line passes through tank
+C_00039,MIN_00188,line passes through tank
+C_00039,MIN_00189,line passes through tank
+C_00039,MAJ_00033,line passes through tank
+C_00039,MIN_00174,line passes through tank
+C_00039,MIN_00183,line passes through tank
+C_00039,MIN_00197,line passes through tank
+C_00043,MIN_00240,line passes through tank
+C_00043,MIN_00223,line passes through tank
+C_00043,MIN_00247,line passes through tank
+C_00043,MIN_00242,line passes through tank
+C_00048,MIN_00443,line passes through tank
+C_00053,MIN_00330,line passes through tank
+C_00053,MAJ_00027,line passes through tank
+C_00053,MAJ_00002,line passes through tank
+C_00053,MIN_00371,line passes through tank
+C_00053,MIN_00368,line passes through tank
+C_00061,MIN_00321,line passes through tank
+C_00061,MIN_00419,line passes through tank
+C_00061,MIN_00334,line passes through tank
+C_00061,MIN_00335,line passes through tank
+C_00063,MIN_00311,line passes through tank
+C_00063,MIN_00308,line passes through tank
+MIN_00140,MIN_00143,tank-tank: no elevation data
+MIN_00396,MIN_00411,tank-tank: no elevation data
+MAJ_00006,MAJ_00007,tank-tank: no elevation data
+MIN_00407,MIN_00414,tank-tank: no elevation data
+MIN_00152,MIN_00154,tank-tank: no elevation data
+MAJ_00029,MIN_00328,tank-tank: no elevation data
+MIN_00394,MIN_00401,tank-tank: no elevation data
+MIN_00294,MIN_00303,tank-tank: no elevation data
+MAJ_00029,MIN_00326,tank-tank: no elevation data
+MIN_00142,MIN_00148,tank-tank: no elevation data
+MIN_00235,MIN_00236,tank-tank: no elevation data
+MIN_00175,MIN_00187,tank-tank: no elevation data
+MIN_00286,MIN_00296,tank-tank: no elevation data
+MAJ_00027,MIN_00330,tank-tank: no elevation data
+MIN_00326,MIN_00328,tank-tank: no elevation data
+MIN_00359,MIN_00360,tank-tank: no elevation data
+MIN_00285,MIN_00286,tank-tank: no elevation data
