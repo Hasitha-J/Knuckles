@@ -66,10 +66,20 @@
         color: #6b21a8;
         border: 1px solid #e9d5ff;
       }
+      .badge-medium {
+        background: #fce7f3;
+        color: #9d174d;
+        border: 1px solid #fbcfe8;
+      }
       .badge-minor {
         background: #cffafe;
         color: #155e75;
         border: 1px solid #a5f3fc;
+      }
+      .badge-proposed {
+        background: #fef3c7;
+        color: #92400e;
+        border: 1px solid #fde68a;
       }
       .badge-basin {
         background: #e0f2fe;
@@ -639,9 +649,27 @@
           attribution: "Tiles © Esri",
         },
       );
+      const googleHybrid = L.tileLayer(
+        "https://mt{s}.google.com/vt/lyrs=y&x={x}&y={y}&z={z}",
+        {
+          subdomains: "0123",
+          maxZoom: 20,
+          attribution: "© Google",
+        },
+      );
+      const googleMaps = L.tileLayer(
+        "https://mt{s}.google.com/vt/lyrs=m&x={x}&y={y}&z={z}",
+        {
+          subdomains: "0123",
+          maxZoom: 20,
+          attribution: "© Google",
+        },
+      );
       const basemaps = {
         "Satellite (Esri)": satellite,
         "Topo (Esri)": topo,
+        "Google Hybrid (Labels)": googleHybrid,
+        "Google Maps": googleMaps,
       };
 
       const index = {}; // UID -> leaflet layer
@@ -865,7 +893,10 @@
 
         const canalId = p.ID !== null && p.ID !== undefined ? String(p.ID).trim() : "";
         const cm = l._layerName === "Canals" && canalId ? CANAL_INFO[canalId] : null;
-        const tm = l._layerName === "Major tanks" && p.UID ? TANK_INFO[p.UID] : null;
+        const tm =
+          (l._layerName === "Major tanks" || l._layerName === "Medium tanks") && p.UID
+            ? TANK_INFO[p.UID]
+            : null;
 
         const label = p.UID || (p.fid !== null && p.fid !== undefined ? `fid ${p.fid}` : uid);
         const name = (cm && cm.Name) || p.Name || p.stream_nam || p.name || label;
@@ -875,9 +906,13 @@
             ? "badge-canal"
             : l._layerName === "Major tanks"
               ? "badge-major"
-              : l._layerName === "Minor tanks"
-                ? "badge-minor"
-                : "badge-layer";
+              : l._layerName === "Medium tanks"
+                ? "badge-medium"
+                : l._layerName === "Minor tanks"
+                  ? "badge-minor"
+                  : l._layerName === "Proposed tanks"
+                    ? "badge-proposed"
+                    : "badge-layer";
 
         const badges = [];
         badges.push(`<span class="badge ${layerBadgeCls}">${esc(l._layerName)}</span>`);
@@ -903,6 +938,10 @@
         if (cm && cm.Code && cm.Code !== name) subParts.push(cm.Code);
         h += `<div class="sub">${subParts.map(esc).join(" · ")}</div>`;
         h += `</div>`;
+
+        if (p.Name_Source === "Google Maps" || p.Name_Source === "OpenStreetMap") {
+          h += `<div style="font-size:11px;color:#94a3b8;font-style:italic;margin:-4px 0 8px;">Name from ${esc(p.Name_Source)} — may not be fully accurate.</div>`;
+        }
 
         if (cm && (cm.Start || cm.End)) {
           h += `<div class="route-card">
@@ -976,7 +1015,12 @@
             ? `${fmtNum(a / 1e6, 2)}<small>km²</small>`
             : `${fmtNum(a / 1e4, 1)}<small>ha</small>`;
         }
-        if (l._layerName === "Major tanks" || l._layerName === "Minor tanks") {
+        if (
+          l._layerName === "Major tanks" ||
+          l._layerName === "Medium tanks" ||
+          l._layerName === "Minor tanks" ||
+          l._layerName === "Proposed tanks"
+        ) {
           const tankCards = [];
           if (tm && tm.Cap_FSL_MCM !== undefined) {
             const acftNote =

@@ -1,5 +1,6 @@
 # assign_uids_first.py  (pip install geopandas pandas pyarrow)
 from pathlib import Path
+import numpy as np
 import geopandas as gpd
 import pandas as pd
 
@@ -11,7 +12,9 @@ LAYERS = [
     ("rivers", "R_"),
     ("canals", "C_"),
     ("major_tanks", "MAJ_"),
+    ("medium_tanks", "MED_"),
     ("minor_tanks", "MIN_"),
+    ("proposed_tanks", "PRO_"),
 ]
 
 def load_layer(stem: str) -> gpd.GeoDataFrame:
@@ -25,6 +28,7 @@ def load_layer(stem: str) -> gpd.GeoDataFrame:
         raise FileNotFoundError(f"Missing {stem}.parquet or {stem}.gpkg")
 
     gdf = gdf[gdf.geometry.notna() & ~gdf.geometry.is_empty].copy()
+    gdf = gdf[gdf.geometry.apply(lambda geom: np.all(np.isfinite(geom.bounds)))].copy()
     if gdf.crs is None:
         gdf = gdf.set_crs(CRS)
     else:

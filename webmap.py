@@ -3,12 +3,15 @@ import csv, json, re, zipfile
 import xml.etree.ElementTree as ET
 from pathlib import Path
 import geopandas as gpd
+import numpy as np
 
 LAYERS = [  # (name, parquet, colour, kind)
-    ("Rivers",       "data/rivers.parquet",       "#1f77b4", "line"),
-    ("Canals",       "data/canals.parquet",       "#2ca02c", "line"),
-    ("Major tanks",  "data/major_tanks.parquet",  "#9467bd", "poly"),
-    ("Minor tanks",  "data/minor_tanks.parquet",  "#17becf", "poly"),
+    ("Rivers",         "data/rivers.parquet",         "#1f77b4", "line"),
+    ("Canals",         "data/canals.parquet",         "#2ca02c", "line"),
+    ("Major tanks",    "data/major_tanks.parquet",    "#9467bd", "poly"),
+    ("Medium tanks",   "data/medium_tanks.parquet",   "#ec4899", "poly"),
+    ("Minor tanks",    "data/minor_tanks.parquet",    "#17becf", "poly"),
+    ("Proposed tanks", "data/proposed_tanks.parquet", "#f59e0b", "poly"),
 ]
 
 CANAL_XLSX = Path("data/canals 1.xlsx")
@@ -173,6 +176,8 @@ tank_info = {}  # UID -> matched CSV record
 data = []
 for name, path, color, kind in LAYERS:
     gdf = gpd.read_parquet(path)
+    gdf = gdf[gdf.geometry.notna() & ~gdf.geometry.is_empty].copy()
+    gdf = gdf[gdf.geometry.apply(lambda geom: np.all(np.isfinite(geom.bounds)))].copy()
     if name == "Canals":
         # Compute accurate GIS length in projected metres (EPSG:5235) before reprojecting/simplifying
         gdf_m = gdf if (gdf.crs is not None and gdf.crs.is_projected) else gdf.to_crs(5235)
@@ -185,10 +190,10 @@ for name, path, color, kind in LAYERS:
             counts = clean_id[has_id].value_counts()
             gdf["GIS_ID_TOTAL_M"] = clean_id.map(totals).where(has_id, None)
             gdf["GIS_ID_SEGS"] = clean_id.map(counts).where(has_id, None)
-    elif name in ("Major tanks", "Minor tanks"):
+    elif name in ("Major tanks", "Medium tanks", "Minor tanks", "Proposed tanks"):
         gdf_m = gdf if (gdf.crs is not None and gdf.crs.is_projected) else gdf.to_crs(5235)
         gdf["GIS_AREA_M2"] = gdf_m.geometry.area.round(0)
-        if name == "Major tanks" and "Name" in gdf.columns and "UID" in gdf.columns:
+        if name in ("Major tanks", "Medium tanks") and "Name" in gdf.columns and "UID" in gdf.columns:
             for uid, nm in zip(gdf["UID"], gdf["Name"]):
                 nk = _norm_tank_name(nm)
                 nk = TANK_ALIASES.get(nk, nk)
@@ -202,7 +207,7 @@ for name, path, color, kind in LAYERS:
 
 canal_info = load_canal_excel(CANAL_XLSX)
 print(f"Loaded {len(canal_info)} canal metadata records from {CANAL_XLSX}")
-print(f"Matched {len(tank_info)} major tanks from {TANK_CSV}")
+print(f"Matched {len(tank_info)} major/medium tanks from {TANK_CSV}")
 
 html = open("template.html", encoding="utf-8").read()
 out = (

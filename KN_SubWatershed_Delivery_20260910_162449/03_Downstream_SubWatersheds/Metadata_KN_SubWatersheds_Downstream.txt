@@ -1,0 +1,140 @@
+======================================================================
+DATASET METADATA
+======================================================================
+
+Dataset Title
+-------------
+Knuckles Project - Downstream Sub-Watersheds
+
+
+Project
+-------
+GCF Knuckles Project
+
+Project Area
+------------
+Knuckles Project Area, Sri Lanka
+
+Prepared By
+-----------
+International Water Management Institute (IWMI)
+
+Prepared Date
+-------------
+10 September 2026
+
+
+Dataset Description
+-------------------
+Subset of the final Knuckles sub-watershed dataset classified as Down Stream in the project database.
+
+The dataset contains polygon sub-watershed boundaries prepared for the
+Knuckles project. Each polygon represents a project sub-watershed and
+contains the main river-basin identification, sub-watershed name,
+upstream/downstream classification, and area.
+
+
+Source Elevation Data
+---------------------
+Shuttle Radar Topography Mission (SRTM) Digital Elevation Model (DEM), 30 m spatial resolution
+
+
+Delineation Method - Summary
+----------------------------
+- The 30 m SRTM DEM was prepared for hydrological analysis.
+- Hydrological conditioning was undertaken to establish continuous
+  drainage pathways.
+- Flow direction and flow accumulation were used to represent the
+  drainage structure.
+- Approximate outlet locations were guided by the project
+  sub-watershed reference information.
+- Outlet locations were refined using the DEM-derived drainage and
+  flow-accumulation pattern.
+- Upstream contributing areas were delineated to define the
+  sub-watershed boundaries.
+- The final configuration was reviewed and refined for project use.
+
+
+Boundary Representation
+-----------------------
+The hydrologically delineated boundaries are the analytical boundaries
+for modelling, spatial analysis and area calculations.
+
+Where a separately smoothed boundary version is prepared, smoothing is
+for cartographic presentation/visualization only and should not replace
+the original hydrological boundary for analytical work.
+
+
+Water Bodies
+------------
+Where more than one contributing sub-watershed drains into the same
+large reservoir or water body, a boundary across the water surface may
+be retained to preserve the separate contributing sub-watershed units.
+
+Such a line represents spatial allocation between contributing
+sub-watersheds and should not be interpreted as a physical topographic
+divide within the water body.
+
+
+Coordinate Reference System
+---------------------------
+Coordinate System : SLD99_Sri_Lanka_Grid_1999
+Spatial Ref. Type : Projected
+WKID / EPSG Code  : 5235
+Projected CRS     : SLD99_Sri_Lanka_Grid_1999
+Linear Unit       : Meter
+
+The .prj file supplied with the shapefile contains the complete spatial
+reference definition.
+
+
+Feature Information
+-------------------
+Geometry Type     : Polygon
+Number of Features: 23
+Total Area        : 4867.540 km2
+Minimum Area      : 64.6072257325 km2
+Maximum Area      : 469.679391158 km2
+
+
+Attribute Fields
+----------------
+SubWS_ID
+    Sub Watershed ID.
+    Combines the main river-basin ID with the manually assigned
+    sub-watershed sequence, e.g. 60-01.
+
+Basin_ID
+    River Basin ID.
+
+Basin_Name
+    River Basin Name.
+
+SubWS_Name
+    Sub Watershed Name.
+
+Flow_Pos
+    Project classification indicating Up Stream or Down Stream.
+
+Area_km2
+    Sub-watershed area in square kilometres, calculated from the final
+    polygon geometry.
+
+
+Shapefile
+---------
+KN_SubWatersheds_Downstream.shp
+
+Note:
+ESRI Shapefile format uses FID as the system feature identifier instead
+of the geodatabase OBJECTID field.
+
+
+Data Use
+--------
+The dataset is intended for project-scale hydrological assessment,
+spatial analysis, reporting, mapping and associated planning activities.
+
+======================================================================
+END OF METADATA
+======================================================================

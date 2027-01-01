@@ -1,0 +1,23 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "bbox": [79.9, 6.2, 81.2, 7.6]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [79.9, 6.2],
+            [81.2, 6.2],
+            [81.2, 7.6],
+            [79.9, 7.6],
+            [79.9, 6.2]
+          ]
+        ]
+      }
+    }
+  ]
+}

@@ -1,356 +1,356 @@
 OBJECTID,Res_Name,Scheme,Tank_Code,Type,Rivr_Basin,Range,Range_Code,Division,Division_Code,BTL_m_MSL,FSL_m_MSL,HFL_m_MSL,Catch_ha,Cap_FSL_MCM,Cap_FSL_Acft,Dead_MCM,Dead_Acft,Live_MCM,Live_Acft,Shape__Area
-1,Ralapanawa,Ralapanawa,R02238,Medium,Yan Oya,Anuradhapura,02,Hurulu Wewa,022,61.27,60.07,60.67,2008,0.72,584,0,0,0.72,584,497047.20223999023
-2,Kadawalawewa,Kadawalawewa,R12305,Minor,Mahaweli Ganga,Polonnaruwa,12,Minneriya,123,0,0,0,666,,0,0,0,,0,467376.7015686035
-3,Thambalawewa,Thambalawewa,R12307,Minor,Mahaweli Ganga,Polonnaruwa,12,Minneriya,123,0,0,0,315,,0,0,0,,0,394399.7116394043
-4,Chandanapokuna,Chandanapokuna,R12304,Minor,Mahaweli Ganga,Polonnaruwa,12,Minneriya,123,0,0,0,87,,0,0,0,,0,136948.02728271484
-6,Pavattamadu,Pavattamadu,R13210,Minor,Mi Oya,Puttalam,13,Puttalam,132,0,0,0,1319,,0,0,0,,0,578995.4188690186
-7,Mahaottupallama,Mahaottupallama,R13209,Minor,Kala Oya,Puttalam,13,Puttalam,132,0,0,0,5391,,0,0,0,,0,334515.2843017578
-8,Kudaottupallama,Kudaottupallama,R13208,Minor,Kala Oya,Puttalam,13,Puttalam,132,0,0,0,117,,0,0,0,,0,168421.8620147705
-10,Kalugal Oya,Kalugal Oya,R01110,Major,Andella Oya,Ampara,01,Ampara,011,59.5,57,57.23,4862,10.1,8188,0.381147389,309,9.718852611,7879,1162567.1350402832
-11,Alikota Ara Wewa,Alikota Ara Wewa,R11415,Major,Kirindi Oya,Monaragala,11,Wellawaya,114,218,215,216,2248,6.2,4987,0.26,209,5.94,4778,569658.3702850342
-12,Mallipotha Wewa,Mallipotha wewa,R11102,Medium,Gal Oya,Monaragala,11,Bibile,111,299.62,297.79,298.7,754,0.91,738,0,0,0.91,738,133734.17736816406
-14,Aligallewewa,Senanayaka Samudraya,R01106S02,Minor,Gal Oya,Ampara,01,Ampara,011,45.67,34.86999893,40.84,1761,2.65,2150,0,0,2.65,2150,926669.1781005859
-15,Namal Oya,Namal Oya,R01103,Major,Gal Oya,Ampara,01,Ampara,011,90.2208,88.08719635,88.75776,5752,52.7,42724,4.933946787,4040,47.76605321,38684,6416501.276306152
-16,Pallan Oya,Pallan Oya,R01104,Major,Gal Oya,Ampara,01,Ampara,011,80.79,77.74,78.72,9360,115.6,93718,0.24,200,115.36,93518,11474353.64
-17,Senanayaka Samudraya,Senanayaka Samudraya,R01106,Major,Gal Oya,Ampara,01,Ampara,011,82.9056,79.2480011,81.08,99422,949.8,770012,0,0,949.8,770012,74324185.58551025
-18,Padagoda,Senanayaka Samudraya,R01106S05,Minor,Gal Oya,Ampara,01,Ampara,011,0,0,0,424,,0,0,0,,0,278928.3824157715
-19,Ambalan Oya,Ambalan Oya,R01101,Major,Ambalan Oya,Ampara,01,Ampara,011,45.1104,41.30039978,43.2816,3415,44.3,35914,4.317203439,3500,39.98279656,32414,7892032.349
-20,Pannalgama,Pannalgama,R01105,Major,Pannel Oya,Ampara,01,Ampara,011,82.6008,78.02880096,81.1,4594,34,27564,3.083716742,2500,30.91628326,25064,4536709.980102539
-21,Ekgal Oya,Ekgal Oya,R01102,Major,Gal Oya,Ampara,01,Ampara,011,66.1416,63.41,64.32,3730,29,23511,1.480184036,1200,27.51981596,22311,3768228.6070251465
-22,Malayadai,Senanayaka Samudraya,R01106S04,Minor,Gal Oya,Ampara,01,Ampara,011,42.06,39.00999832,40.41,1375,9.01,7300,0,0,9.01,7300,2037839.8599853516
-23,Himadurawa,Senanayaka Samudraya,R01106S03,Minor,Gal Oya,Ampara,01,Ampara,011,43.69,42.47000122,42.67,1536,7.41,6000,0,0,7.41,6000,1842105.7916259766
-24,Alhena,Senanayaka Samudraya,R01106S01,Minor,Gal Oya,Ampara,01,Ampara,011,41.75,39.5,0,3125,2.19,1770,0,0,2.19,1770,1371435.4503479004
-25,Maha Bulankulama Wewa,Maha Bulankulama wewa,R02115,Medium,Modaragam Ara,Anuradhapura,02,Anuradhapura,021,35.3568,33.83280182,34.7472,1938,1.6,1297,0.06,50,1.54,1247,1029700.6842041016
-26,Mahawilachchiya,Mahawilachchiya,R02120,Major,Modaragam Aru,Anuradhapura,02,Anuradhapura,021,56.74767,53.699664,54.91887,40062,40.1,32510,1.233486697,1000,38.8665133,31510,12375959.716766357
-27,Mahalinda Wewa,Mahalinda wewa,R02117,Medium,Modaragam Ara,Anuradhapura,02,Anuradhapura,021,32.3088,30.78479958,31.6992,18283,1.6,1297,0.059259259,48,1.540740741,1249,1400034.3182983398
-28,Badulu Oya,Badulu Oya,R11101,Medium,Gal Oya,Monaragala,11,Bibile,111,224,222.3000031,222.8,2053,2.7,2189,0.377283951,306,2.3227160493800003,1883,638078.4807128906
-29,Talangama,Talangama,R05102,Medium,Kelani Ganga,Colombo,05,Colombo,051,7.61,5.880000114,6.18,247,0.06,49,0,0,0.06,49,136663.3772
-30,Boralesgamuwa,Boralesgamuwa,R05101,Medium,Bolgoda Lake,Colombo,05,Colombo,051,7.61,6.710000038,7.32,84,0.17,138,0,0,0.17,138,105444.49771118164
-31,Maha Aluthgama Arawewa,Mau Ara,R07101,Medium,Malala Oya,Hambantota,07,Hambantota,071,62,60.34,60.96,3689,2.2,1784,0.22,175,1.9800000000000002,1609,982782.2389
-32,Ranmuduwewa,Mau Ara,R07105,Medium,Malala Ara,Hambantota,07,Hambantota,071,34.74,33.22,33.52,1186,0.8,649,0.02,18,0.78,631,798915.6563
-33,Pallemattala,Mau Ara,R07104,Medium,Malala Ara,Hambantota,07,Hambantota,071,32.46,32,32.42,1834,1.3,1054,0,0,1.3,1054,632133.2632141113
-34,Ridiyagama (Walawa LB),Walawa LB,R07106,Major,Walawe Ganga,Hambantota,07,Hambantota,071,22.25,19.23,21.73,2162,32.1,26024,1.973578715,1600,30.12642129,24424,8897025.576324463
-35,Pahala Andarawewa,Mau Ara,R07103,Medium,Malala Ara,Hambantota,07,Hambantota,071,45.5,43.8,44.6,890,1.7,1378,0,0,1.7,1378,796278.5649261475
-36,Mau Ara,Mau Ara,R07102,Major,Walawe Ganga,Hambantota,07,Hambantota,071,86.6,84.15,84.65,22896,41,33239,7.62,6174,33.38,27065,8444408.337020874
-37,Rasnaka Wewa,Rasnaka wewa,R02229,Medium,Ma Aru,Anuradhapura,02,Hurulu Wewa,022,115.22,114.3199997,114.62,271,0.38,308,0,0,0.38,308,515845.62255859375
-38,Welimuwa Pothana,Welimuwa Pothana,R02237,Medium,Yan Oya,Anuradhapura,02,Hurulu Wewa,022,93.12,91.16,91.61,1458,1.2,973,0,0,1.2,973,655935.5502624512
-39,Mahakiulekada Wewa,Mahakiulekada wewa,R02218,Medium,Yan oya,Anuradhapura,02,Hurulu Wewa,022,84.14,83.24,83.54,3381,0.4,324,0,0,0.4,324,358820.9981689453
-40,Horowpathana Wewa,Horowpathana wewa,R02208,Medium,Yan Oya,Anuradhapura,02,Hurulu Wewa,022,79.24,77.14,78.04,5533,0.76,616,0,0,0.76,616,888904.9749450684
-41,Kiulekada,Kiulekada,R02215,Medium,Yan oya,Anuradhapura,02,Hurulu Wewa,022,136.23,133.8,135.32,3319,10.4,8431,0.51,415,9.89,8016,2697308.179840088
-42,Thirappankadawala,Thirappankadawala,R02233,Medium,Yan Oya,Anuradhapura,02,Hurulu Wewa,022,70.21,69.20999908,69.61,1506,1.5,1216,0,0,1.5,1216,989420.2451477051
-43,Maradan Maduwa,Maradan Maduwa ,R02221,Medium,Yan Oya,Anuradhapura,02,Hurulu Wewa,022,55.48,54.27999878,54.83,1912,1.3,1054,0,0,1.3,1054,529033.4480285645
-44,Thawalan Halmillewa,Thawalan Halmillewa ,R02232,Medium,Yan Oya,Anuradhapura,02,Hurulu Wewa,022,76.96,75.30999756,75.76,983,1.6,1297,0,0,1.6,1297,745229.9448547363
-45,Kapugollewa Wewa,Kapugollewa wewa,R02214,Medium,Yan Oya,Anuradhapura,02,Hurulu Wewa,022,59.44,58.24000168,58.24,1224,1.5,1216,0,0,1.5,1216,525776.9696960449
-46,Wahagahapu Wewa,Wahagahapu wewa,R02236,Medium,Yan Oya,Anuradhapura,02,Hurulu Wewa,022,87.18,86.27999878,86.88,1864,0.55,446,0,0,0.55,446,622718.4036254883
-47,Dekathipothana,Dekathipothana,R02204,Medium,Yan Oya,Anuradhapura,02,Hurulu Wewa,022,95.71,94.51000214,94.81,448,1.1,892,0,0,1.1,892,445150.4660949707
-48,Panderellewa Wewa,Panderellewa wewa,R02224,Medium,Yan Oya,Anuradhapura,02,Hurulu Wewa,022,89.01,87.80999756,88.56,2542,1.1,892,0,0,1.1,892,510013.14001464844
-49,Demata Wewa,Demata wewa,R02205,Medium,Yan Oya,Anuradhapura,02,Hurulu Wewa,022,91.04,89.94000244,90.55,87,0.4,324,0,0,0.4,324,253846.0375366211
-50,Panwella Wewa,Panwella wewa,R02225,Medium,Yan Oya,Anuradhapura,02,Hurulu Wewa,022,101.2,100.3000031,100.9,2285,1.5,1216,0,0,1.5,1216,367794.60513305664
-51,Kalpe Wewa,Kalpe wewa,R02211,Medium,Yan Oya,Anuradhapura,02,Hurulu Wewa,022,93.545,92.06999969,92.52,1483,2.2,1784,0,0,2.2,1784,729498.9179992676
-52,Kudapattiya Divul Wewa,Kudapattiya Divul wewa,R02216,Medium,Yan Oya,Anuradhapura,02,Hurulu Wewa,022,113.49,112.1900024,112.79,1431,3.3,2675,0,0,3.3,2675,1421526.4025268555
-53,Wadiga Wewa,Wadiga wewa,R02234,Medium,Yan Oya,Anuradhapura,02,Hurulu Wewa,022,80.47,79.26999664,79.27,1882,0.5,405,0,0,0.5,405,384059.9562988281
-54,Maha Halmillewa,Maha Halmillewa,R02217,Medium,Yan Oya,Anuradhapura,02,Hurulu Wewa,022,93.9,93.29000092,93.75,2633,0.59,478,0,0,0.59,478,372380.87677001953
-55,Parangiya Wadiya,Parangiya wadiya,R02226,Medium,Yan oya,Anuradhapura,02,Hurulu Wewa,022,82.3,81.09999847,81.55,1345,1.9,1540,0,0,1.9,1540,913785.4803161621
-56,Kanhidawewa,Kanhidawewa,R02213,Medium,Yan Oya,Anuradhapura,02,Hurulu Wewa,022,80.1624,79.248,79.8576,2318,1.01,817,0,0,1.01,817,834852.8848266602
-57,Ambagaswewa,Ambagaswewa,R02202,Medium,Yan Oya,Anuradhapura,02,Hurulu Wewa,022,67.7,66.16999817,66.77,717,0.6,487,0.04,30,0.5599999999999999,457,569343.3268737793
-58,Sinhala Walahawidda Wewa,Sinhala walahawidda wewa,R02231,Medium,Yan Oya,Anuradhapura,02,Hurulu Wewa,022,119.3,118.2900009,118.6,152,0.71,576,0,0,0.71,576,342294.07748413086
-59,Aluthdiul Wewa,Aluthdiul wewa,R02201,Medium,Yan Oya,Anuradhapura,02,Hurulu Wewa,022,138.54,134.4100037,135.32,2225,8.6,6972,0.05,40,8.549999999999999,6932,1782952.773803711
-60,Serunewa,Serunewa,R02230,Medium,Pankulan Ara,Anuradhapura,02,Hurulu Wewa,022,106.66,104.5400009,105.29,2158,2.16,1751,0,0,2.16,1751,537539.0821228027
-61,Iratiya Wewa,Iratiya wewa,R02210,Medium,Pankulam Ara,Anuradhapura,02,Hurulu Wewa,022,0,0,0,99,0.22,175,0,0,0.22,175,112036.17077636719
-62,Hurulu wewa,Hurulu wewa,R02209,Major,Yan Oya,Anuradhapura,02,Hurulu Wewa,022,135.38,132.2700043,132.88,19394,67.8,54966,2.46,2000,65.34,52966,12272378.950500488
-63,Kantalai,Kantalai,R14102,Major,Kanthalai Aru,Trincomalee,14,Kanthale,141,63.46,59.27999878,61.42,20518,140.6,113986,0,0,140.6,113986,22830028.78491211
-64,Wan Ela,Wan Ela,R14106,Major,Kanthalai Aru,Trincomalee,14,Kanthale,141,24.54,23.15999985,23.77,282,2.9,2351,0.067841768,57,2.832158232,2294,1182991.4133911133
-65,Vendrasan,Vendrasan,R14105,Major,Kanthalai Aru,Trincomalee,14,Kanthale,141,56.39,54.86000061,55.78,903,25,20268,0,0,25,20268,4095250.015411377
-66,Tempitiya,Tempitiya,R01402,Medium,Mundeni Aru,Ampara,01,Maha Oya,014,33.94,31.70000076,32.7,2530,2.4,1946,0.028395062,23,2.371604938,1923,1318896.5761413574
-67,Uyanwewa,Uyanwewa,R06305,Medium,Kirama Oya,Galle,06,Matara,063,43.9,42.3,43.2,44,0.22,178,0,0,0.22,178,68379.74118041992
-68,Denagama Wewa,Denagama Wewa,R06301,Medium,Kirama Oya,Galle,06,Matara,063,54.55,52.31999969,53.06,752,1.3,1054,0.009876543,8,1.290123457,1046,263542.9323120117
-69,Saddatissa,Saddatissa,R11204,Medium,Kumbukkan Oya,Monaragala,11,Monaragala,112,105.16,103.0199966,103.63,3415,1.4,1135,0.092641975,75,1.3073580246899998,1060,573141.7619628906
-70,Yudaganawa,Yudaganawa,R11205,Medium,Menik Ganga,Monaragala,11,Monaragala,112,164.4,161.6999969,162.1,2666,1.9,1540,0.060580247,49.07,1.8394197530899998,1490.93,619636.7297973633
-71,Kotiyagala,Kotiyagala,R11202,Medium,Wila Oya,Monaragala,11,Monaragala,112,80.16,78.63999939,79.16,3207,2.6,2108,0.030864198,25,2.569135802,2083,939889.2077331543
-72,Ethimale,Ethimale,R11201,Major,Wila Oya,Monaragala,11,Monaragala,112,113.0808,111.2519989,112.1146,2612,6.8,5513,0.62,500,6.18,5013,1829461.7095336914
-73,Morawewa,Morawewa,R14202,Major,Pankulam Ara,Trincomalee,14,Mora wewa,142,58.52,55.47000122,56.69,9370,42.9,34780,2.096927385,1700,40.80307262,33080,7070057.595153809
-74,Mahadivul Wewa,Mahadivul wewa,R14201,Major,Pankulam Ara,Trincomalee,14,Mora wewa,142,59.44,56.40000153,57.91,15038,24.6,19944,0.986789357,800,23.613210642520002,19144,6981839.137329102
-75,Muslim Etaweera Wewa,Muslim Etaweerawewa,R02411,Medium,Yan Oya,Anuradhapura,02,Padaviya,024,35.66,34.13999939,35.35,742,0.79,641,0,0,0.79,641,695976.8334
-77,Radella,Radella,R01503,Medium,Heda Oya,Ampara,01,Pothuvil,015,14.94,14.2,14.62,1638,2.5,2027,0,0,2.5,2027,1483226.6463928223
-78,Panama,Panama,R01502,Medium,Wila Oya,Ampara,01,Pothuvil,015,7.92,6.4,7.009,453,3.5,2838,0,0,3.5,2838,1254364.4482421875
-79,Rottaikulam,Rottaikulam,R01504,Major,Karanda Oya,Ampara,01,Pothuvil,015,8.001,6.47,7.48,4178,6.3,5107,0,0,6.3,5107,3269395.2373046875
-80,Anavilundawa,Sengal Oya Complex,R13205S01,Minor,Ratambala Oya,Puttalam,13,Puttalam,132,0,0,0,224,0.52,422,0,0,0.52,422,488193.97331237793
-81,Mariyawa,Sengal Oya Complex,R13205S04,Minor,Ratambala Oya,Puttalam,13,Puttalam,132,0,0,0,166,0.86,697,0,0,0.86,697,597850.5964508057
-82,Eluwankulama,Eluwankulama,R13201,Medium,Kala Oya,Puttalam,13,Puttalam,132,5.18,4.139999866,4.45,118912,0.3,211,0.005,4,0.295,207,521598.0723
-83,Suruwila,Sengal Oya Complex,R13205S06,Minor,Ratambala Oya,Puttalam,13,Puttalam,132,0,0,0,117,0.69,559,0,0,0.69,559,660091.6240386963
-84,Tabbowa,Tabbowa,R13206,Major,Mi Oya,Puttalam,13,Puttalam,132,25.6,22.25,23.24,39265,19,15404,0.49,400,18.51,15004,6622371.241455078
-85,Pahariya,Pahariya,R13204,Medium,Mi Oya,Puttalam,13,Puttalam,132,37.8,35.95999908,36.88,3381,2.2,1784,0,0,2.2,1784,1383745.2545318604
-86,Wellawala,Sengal Oya Complex,R13205S07,Minor,Ratambala Oya,Puttalam,13,Puttalam,132,0,0,0,96,0.54,438,0,0,0.54,438,322883.1937866211
-87,Karavita -Mahawilaththawa,Karavita -Mahawilaththawa,R13202,Medium,Deduru Oya,Puttalam,13,Puttalam,132,8.99,7.25,8.08,1863,2.7,2189,0.19,150,2.5100000000000002,2039,1537765.6304016113
-89,Irakkawewa,Sengal Oya Complex,R13205S02,Minor,Ratambala Oya,Puttalam,13,Puttalam,132,0,0,0,483,0.14,114,0,0,0.14,114,144070.21772766113
-90,Wewelanda,Wewelanda,R05401,Medium,Walawe Ganga,Colombo,05,Rathnapura,054,108.35,107,107.45,829,1.3,1054,0,0,1.3,1054,336958.2561
-91,Inginimitiya,Inginimitiya,R13101,Major,Mi Oya,Puttalam,13,Inginimitiya,131,64.6,61.86999893,62.39,42392,72.6,58858,5.242318462,4250,67.35768153839999,54608,16981938.33366394
-92,Uriyawa,Uriyawa,R13104,Medium,Mi Oya,Puttalam,13,Inginimitiya,131,36.88,35.04999924,35.81,4121,1.3,1054,0,0,1.3,1054,729080.9518890381
-93,Mahaus Wewa,Mahaus wewa,R13103,Medium,Mi Oya,Puttalam,13,Inginimitiya,131,57.3,55.47000122,55.78,8458,4.2,3405,0,0,4.2,3405,2409980.1310577393
-94,Maha Andarawewa,Maha Andarawewa,R13102,Medium,Mi Oya,Puttalam,13,Inginimitiya,131,32.16,30.63999939,31.1,3809,2.2,1784,0,0,2.2,1784,1264008.1010742188
-95,Uyanwatta,Uyanwatta,R05301,Medium,Bolgoda Lake,Colombo,05,Kalutara,053,10.45,8.87,9.5,171,0.68,551,0.124,100,0.556,451,289286.74812316895
-96,Pannegamuwa,Pannegamuwa,R07204,Medium,Kirima oya,Hambantota,07,Tissamaharama,072,28.95,28.19400024,28.6512,397,1.2,973,0,0,1.2,973,878763.5403289795
-97,Weheragala,Weheragala,R07207,Major,Manik Ganga,Hambantota,07,Tissamaharama,072,95,92.5,92.9,56792,75.2,60965,8.208853968,6655,66.99114603249001,54310,13631483.727859497
-98,Yodawewa,Yodawewa,R07208,Major,Kirindi Oya,Hambantota,07,Tissamaharama,072,14.77061,13.78919983,14.24635,5940,10.3,8350,0.12334867,100,10.17665133,8250,5336645.302017212
-100,Pattiyapola Mahawewa,Urubokka oya,R07303,Medium,Rekawa Oya,Hambantota,07,Weeraketiya,073,34.44,33.22000122,34.29,4084,0.7,568,0,0,0.7,568,667647.4478759766
-101,Udukiriwila Wewa,Urubokka oya,R07304,Medium,Urubokka Oya,Hambantota,07,Weeraketiya,073,39.78,38.15000153,39.01,2624,4,3243,0,0,4,3243,2104306.8916931152
-102,Debara Ara,Debara ara,R11404,Medium,Kirindi Oya,Monaragala,11,Wellawaya,114,103.74,100.76,102.41,2616,1.2,973,0.033358025,27.02,1.166641975,945.98,752661.8234710693
-103,Karawila & Mailagama,Karawila,R11410,Medium,Menik Ganga,Monaragala,11,Wellawaya,114,55.66,54.25,54.71,1637,0.42,400,0.074074074,60,0.345925926,340,1522272.9324035645
-104,Balaharuwa,Balaharuwa,R11402,Medium,Kirindi Oya,Monaragala,11,Wellawaya,114,128.21,126.27,127.95,2310,1.08,876,0.039506173,32,1.0404938271600002,844,813216.5055541992
-105,Dambe Wewa,Dambe wewa,R11403,Medium,Kirindi Oya,Monaragala,11,Wellawaya,114,30.48,30.00699997,30.16,1670,1.4,1135,0.031012346,25.12,1.368987654,1109.88,649717.1692962646
-106,Halmillapillawa Wewa,Halmillapillawa wewa,R11406,Medium,Menik Ganga,Monaragala,11,Wellawaya,114,182.12,180.86,181.16,375,2.5,2027,0.04,32,2.46,1995,639519.7669372559
-107,Sugaladevi,Sugaladevi,R11206,Medium,Karanda Oya,Monaragala,11,Monaragala,112,99.67,97.54000092,98.76,2666,2.9,2351,0.170765432,138,2.729234568,2213,935579.5899047852
-108,Rambaken Oya,Rambaken Oya,R01401,Major,Mundeni Aru,Ampara,01,Maha Oya,014,77.75,75.15000153,75.46,13238,56.1,45481,3.083716742,2500,53.01628326,42981,8471389.489624023
-109,Detagamuwa,Detagamuwa,R11405,Medium,Menik Ganga,Monaragala,11,Wellawaya,114,33.83,32.61000061,33.23,1654,1.01,816,0.049382716,40,0.960617284,776,776336.5350952148
-110,Alugalge,Alugalge,R11401,Medium,Kirindi Oya,Monaragala,11,Wellawaya,114,62.18,60.95999908,61.57,616,0.74,600,0.070148148,57,0.669851852,543,212645.93937683105
-111,Handapanagala,Handapanagala,R11407,Major,Kirindi Oya,Monaragala,11,Wellawaya,114,149.26,146.3999939,147,2900,18.25,14795,0.44,515,17.81,14280,2996968.3791656494
-112,Pubuduwewa,Handapanagala,R11411,Minor,Kirindi Oya,Monaragala,11,Wellawaya,114,0,0,0,569,,0,0,0,,0,66958.54722595215
-113,Aluthwewa,Handapanagala,R11408,Minor,Kirindi Oya,Monaragala,11,Wellawaya,114,0,0,0,200,,0,0,0,,0,46177.65316772461
-114,Weherakema,Mailagama,R11412,Minor,Menik Ganga,Monaragala,11,Wellawaya,114,,,,414,,,,,,,52050.00924682617
-115,Kohombagasdigana,Gal Amuna,R11417,Minor,Menik Ganga,Monaragala,11,Wellawaya,114,0,0,0,308,,0,0,0,,0,128864.25303649902
-116,Chandaragewewa,Gal Amuna,R11418,Minor,Menik Ganga,Monaragala,11,Wellawaya,114,0,0,0,76,,0,0,0,,0,61552.50276184082
-117,Akkarawissawewa,Gal Amuna,R11419,Minor,Menik Ganga,Monaragala,11,Wellawaya,114,0,0,0,159,,0,0,0,,0,234597.36827087402
-118,Gerikatuwewa,Gal Amuna,R11420,Minor,Menik Ganga,Monaragala,11,Wellawaya,114,0,0,0,88,,0,0,0,,0,76153.90884399414
-119,Goyagala,Gal Amuna,R11422,Minor,Menik Ganga,Monaragala,11,Wellawaya,114,0,0,0,481,,0,0,0,,0,176829.0447998047
-120,Kukulkatuwewa,Gal Amuna,R11424,Minor,Menik Ganga,Monaragala,11,Wellawaya,114,0,0,0,357,,0,0,0,,0,282780.35443115234
-121,Hambegamuwa,Hambegamuwa,R11301,Medium,Walawe Ganga,Monaragala,11,Weli Oya,113,68.732,66.15000153,67.83,5539,5.1,4135,0.43,350,4.67,3785,1868520.2427062988
-122,Valathapitiya,Valathapitiya,R01601,Minor,Gal Oya,Ampara,01,Sammanthurai,016,17.68,16.64,17.07,2403,2.55,2070,0,0,2.55,2070,1166338.5933532715
-123,Ampara,Ampara,R01108,Medium,Gal Oya,Ampara,01,Ampara,011,28.35,26.67,26.85,1747,8.9,7215,0.098,80,8.802,7135,3826441.3887939453
-124,Konduwatuwana,Konduwatuwana,R01109,Medium,Gal Oya,Ampara,01,Ampara,011,32.62,30.48,31.12,4026,11.3,9161,0,0,11.3,9161,3789028.488
-125,Lahugala,Lahugala,R01501,Medium,Heda Oya,Ampara,01,Pothuvil,015,27.52,26.52,27.12,1069,3.3,2675,0,0,3.3,2675,2187439.3423461914
-126,Wagollakada Wewa,Wagollakada wewa,R02235,Medium,Yan Oya,Anuradhapura,02,Hurulu Wewa,022,58.83,57.91,58.22,560,2,1621,0,0,2,1621,767887.791
-127,Ambagahawewa,Ambagahawewa,R02501,Medium,Modaragam Aru,Anuradhapura,02,Rajanganaya,025,98.7,96.63,97.53,1030,0.37,300,0,0,0.37,300,883201.8461303711
-128,Angamuwa,Angamuwa,R02502,Medium,Kala Oya,Anuradhapura,02,Rajanganaya,025,67.3,64.3,65.53,14045,15.91,12900,0.308,250,15.602,12650,4986490.844055176
-129,Ittikulam,Ittikulam,R02503,Medium,Modaragam Aru,Anuradhapura,02,Rajanganaya,025,32.3,30,30.6,4259,0.52,422,0,0,0.52,422,1049152.1574707031
-130,Rajangana,Rajangana,R02507,Major,Kala Oya,Anuradhapura,02,Rajanganaya,025,71,68.27,69.07,174067,100.7,81639,6.32,5140,94.38,76499,18974703.99822998
-131,Maha Horuwila Wewa,Maha Horuwila Wewa,R02505,Medium,Kala Oya,Anuradhapura,02,Rajanganaya,025,0,0,0,2507,0.56,454,0,0,0.56,454,609380.5539550781
-132,Manewa Wewa,Manewa wewa,R02506,Medium,Kala Oya,Anuradhapura,02,Rajanganaya,025,32,30.75,31.35,162,1.4,1135,0,0,1.4,1135,689168.9997558594
-133,Kirindi waththa wewa,Kirindi waththa wewa,R02504,Medium,Kala Oya,Anuradhapura,02,Rajanganaya,025,31.55,30.3,30.9,109,0.57,462,0,0,0.57,462,357838.33041381836
-134,Ralapanawa,Ralapanawa,R02508,Medium,Modaragam Aru,Anuradhapura,02,Rajanganaya,025,30.8,29.8,30.05,758,0.56,454,0,0,0.56,454,820288.1781616211
-135,Mahathenna,Mahathenna,R03104,Minor,Mahaweli Ganga,Badulla,03,Badulla,031,0,0,0,7,,0,0,0,,0,7813.893630981445
-136,Awirihena,Awirihena,R05103,Minor,Kelani Ganga,Colombo,05,Colombo,051,0,0,0,493,,0,0,0,,0,75076.43222045898
-137,Hinguruara,Hinguruara,R05402,Minor,Walawe Ganga,Colombo,05,Rathnapura,054,0,0,0,568,,0,0,0,,0,158499.90200805664
-138,Kekanadura Wewa,Kekanadura Wewa,R06304,Major,Nilwala Ganga,Galle,06,Matara,063,40.55,41.46,41.65,673,2.8,2270,0,0,2.8,2270,681997.2275238037
-139,Pahalakumbukwewa,Mau Ara,R07102S01,Minor,Malala Oya,Hambantota,07,Hambantota,071,0,0,0,420,,0,0,0,,0,154264.9743499756
-140,Rajapakshawewa,Mau Ara,R07102S02,Minor,Malala Oya,Hambantota,07,Hambantota,071,0,0,0,3,,0,0,0,,0,6039.5377197265625
-141,Mihinduwewa,Mau Ara,R07102S03,Minor,Malala Oya,Hambantota,07,Hambantota,071,0,0,0,22,,0,0,0,,0,39464.59451293945
-142,Mulpitawewa,Mau Ara,R07102S04,Minor,Malala Oya,Hambantota,07,Hambantota,071,0,0,0,105,,0,0,0,,0,41534.614990234375
-143,Weherapelessa,Mau Ara,R07102S05,Minor,Malala Oya,Hambantota,07,Hambantota,071,0,0,0,37,,0,0,0,,0,67178.43049621582
-144,Meegahajandura,Mau Ara,R07102S06,Minor,Malala Oya,Hambantota,07,Hambantota,071,0,0,0,782,,0,0,0,,0,435924.0921
-145,Kalawelkolarawewa,Mau Ara,R07102S07,Minor,Malala Oya,Hambantota,07,Hambantota,071,0,0,0,260,,0,0,0,,0,62820.08282470703
-146,MahaIndiwewa,Mau Ara,R07102S08,Minor,Malala Oya,Hambantota,07,Hambantota,071,0,0,0,84,,0,0,0,,0,261542.24238586426
-147,Hodipirunuwewa,Mau Ara,R07102S09,Minor,Malala Oya,Hambantota,07,Hambantota,071,0,0,0,24,,0,0,0,,0,28329.333572387695
-148,Godanralalagewewa,Mau Ara,R07102S10,Minor,Malala Oya,Hambantota,07,Hambantota,071,0,0,0,38,,0,0,0,,0,25385.845321655273
-149,KudaIndiwewa,Mau Ara,R07102S11,Minor,Malala Oya,Hambantota,07,Hambantota,071,0,0,0,228,,0,0,0,,0,134037.77961730957
-150,Mallasnegalwewa,Mau Ara,R07102S12,Minor,Malala Oya,Hambantota,07,Hambantota,071,0,0,0,151,,0,0,0,,0,47876.07484436035
-151,Bogahaindiwewa,Mau Ara,R07102S13,Minor,Malala Oya,Hambantota,07,Hambantota,071,0,0,0,193,,0,0,0,,0,68688.78681945801
-152,Mailaththawewa,Mau Ara,R07102S14,Minor,Malala Oya,Hambantota,07,Hambantota,071,0,0,0,28,,0,0,0,,0,15875.17594909668
-153,Kadawarawewa,Walawa LB,R07106S02,Minor,Walawe Ganga,Hambantota,07,Hambantota,071,0,0,0,5972,,0,0,0,,0,840412.7926025391
-154,Medilla,Walawa LB,R07106S06,Minor,Walawe Ganga,Hambantota,07,Hambantota,071,0,0,0,95,,0,0,0,,0,103612.09434509277
-155,Oluwila,Walawa RB,R07106S08,Minor,Walawe Ganga,Hambantota,07,Hambantota,071,0,0,0,94,,0,0,0,,0,307420.10302734375
-156,Mamadalawewa,Walawa RB,R07106S04,Minor,Walawe Ganga,Hambantota,07,Hambantota,071,0,0,0,206,,0,0,0,,0,232815.4490966797
-157,Nonagamawewa,Walawa RB,R07106S07,Minor,Kachigala,Hambantota,07,Hambantota,071,0,0,0,142,,0,0,0,,0,36915.201721191406
-158,Lunamawewa,Walawa RB,R07106S03,Minor,Kachigala,Hambantota,07,Hambantota,071,0,0,0,208,,0,0,0,,0,38654.881256103516
-159,Mandagala wewa,Walawa RB,R07106S05,Minor,Kachigala,Hambantota,07,Hambantota,071,0,0,0,93,,0,0,0,,0,23213.55762
-160,Deniyawewa,Walawa RB,R07106S01,Minor,Kachigala,Hambantota,07,Hambantota,071,0,0,0,456,,0,0,0,,0,122729.74411010742
-161,Mahagalwewa,Mau Ara,R07107,Medium,Malala Ara,Hambantota,07,Hambantota,071,36.58,35.05,35.36,8987,3.4,2756,0.275,223,3.125,2533,1621791.6903381348
-162,Ethunnewelawewa,Urubokka oya,R07304S01,Minor,Rekawa Oya,Hambantota,07,Weeraketiya,073,0,0,0,1349,,0,0,0,,0,90809.77137756348
-163,Nugagahawewa,Urubokka oya,R07304S02,Minor,Rekawa Oya,Hambantota,07,Weeraketiya,073,0,0,0,2012,,0,0,0,,0,63122.81948852539
-164,Ranasingamawewa,Urubokka oya,R07304S03,Minor,Rekawa Oya,Hambantota,07,Weeraketiya,073,0,0,0,3051,,0,0,0,,0,87854.67420959473
-165,Netolpitiyawewa,Urubokka oya,R07304S04,Minor,Rekawa Oya,Hambantota,07,Weeraketiya,073,0,0,0,451,,0,0,0,,0,28057.309204101562
-166,Kiramawewa,Kirama Oya,R07305,Medium,Nilwala Ganga,Hambantota,07,Weeraketiya,073,91.14,87.80000305,88.39,1406,1.4,1135,0.22,176,1.18,959,236865.77801513672
-167,Dewahuwa,Dewahuwa,R08101,Major,Kala Oya,Kandy,08,Dambulla,081,184.33,182.4199982,182.93,6412,13.6,11026,0.25,100,13.35,10926,3769345.1998901367
-168,Pahala Erawula Wewa,Pahala Erawula wewa,R08104,Medium,Kala Oya,Kandy,08,Dambulla,081,0,0,0,3152,0.42,341,0.012345679,10,0.407654321,331,210120.83770751953
-169,Wemedilla,Wemedilla,R08105,Major,Kala Oya,Kandy,08,Dambulla,081,223.8,221.2799988,222.42,2149,5.7,4621,0.352777195,286,5.347222805,4335,1089667.9217529297
-170,Mahanikakatuwa Wewa,Mahanikakatuwa wewa,R08102,Medium,Kala Oya,Kandy,08,Dambulla,081,0,0,0,172,0.19,154,0,0,0.19,154,142638.8497314453
-171,Batalagoda,Batalagoda,R09201,Major,Deduru Oya,Kurunegala,09,Hiriyala,092,126.22,124.21,124.86,2817,6.3,5108,0.185023005,150,6.114976995,4958,2456864.886154175
-172,Hakwatuna Oya,Hakwatuna Oya,R09202,Major,Deduru Oya,Kurunegala,09,Hiriyala,092,145.69,141.5800018,143.1036,6279,24.3,19700,3.725129824,3022,20.574870175530002,16678,4074421.7749023438
-173,Kimbulwana Oya,Kimbulwana Oya,R09203,Major,Deduru Oya,Kurunegala,09,Hiriyala,092,137.45,135.9409943,136.9162,10232,8.5,6891,0.525,425,7.975,6466,2687096.6384887695
-174,Meddeketiya,Meddeketiya ,R09204,Medium,Deduru Oya,Kurunegala,09,Hiriyala,092,35.2044,33.68000031,34.44,329,0.81,657,0,0,0.81,657,439889.1817626953
-175,Wennoruwa,Wennoruwa ,R09205,Medium,Deduru Oya,Kurunegala,09,Hiriyala,092,41.45,40.43,40.49,1837,1.8,1459,0.00617284,5,1.79382716,1454,810718.8608703613
-176,Kiniyama,Kiniyama ,R09301,Medium,Deduru Oya,Kurunegala,09,Katugampola,093,23.5,20.75,21.37,122,0.9,730,0,0.55,0.9,729.45,413807.4741516113
-177,Makadura,Makadura ,R09302,Medium,Ratmal Oya,Kurunegala,09,Katugampola,093,23.16,22.29,0,174,0.5,405,0.38,31,0.12,374,439642.80307006836
-178,Kandiyapita,Kandiyapita,R11303,Medium,Walawe Ganga,Monaragala,11,Weli Oya,113,138.836,137.7799988,138.196,1388,1.5,1216,0.04,30,1.46,1186,730137.2170715332
-179,Kahakurullan Pelassa,Kahakurullanpelassa,R11302,Medium,Walawe Ganga,Monaragala,11,Weli Oya,113,98.755,97.53600311,97.993,461,0.48,389,0.0009,7,0.47909999999999997,382,320669.4692993164
-180,Siyambalagaswewa,Weli Oya,R11305,Minor,Walawe Ganga,Monaragala,11,Weli Oya,113,0,0,0,196,,0,0,0,,0,36362.17892456055
-181,Indurugaswewa,Weli Oya,R11306,Minor,Walawe Ganga,Monaragala,11,Weli Oya,113,0,0,0,222,,0,0,0,,0,283054.3588256836
-182,Paluattakarametiyawe,Weli Oya,R11307,Minor,Walawe Ganga,Monaragala,11,Weli Oya,113,0,0,0,288,,0,0,0,,0,51280.58921813965
-183,Kukulkatuwawewa,Weli Oya,R11308,Minor,Walawe Ganga,Monaragala,11,Weli Oya,113,0,0,0,1135,,0,0,0,,0,161111.87771606445
-184,Agunamadewewa,Weli Oya,R11309,Minor,Walawe Ganga,Monaragala,11,Weli Oya,113,0,0,0,124,,0,0,0,,0,24057.564163208008
-185,Wadurangalawewa,Weli Oya,R11310,Minor,Walawe Ganga,Monaragala,11,Weli Oya,113,0,0,0,191,,0,0,0,,0,21993.188369750977
-186,Neraluwawewa,Weli Oya,R11311,Minor,Walawe Ganga,Monaragala,11,Weli Oya,113,0,0,0,544,,0,0,0,,0,285507.8360595703
-187,Pokunutennawewa,Weli Oya,R11312,Minor,Walawe Ganga,Monaragala,11,Weli Oya,113,0,0,0,542,,0,0,0,,0,192937.21139526367
-188,Thiyambarayayawewa,Weli Oya,R11313,Minor,Walawe Ganga,Monaragala,11,Weli Oya,113,0,0,0,57,,0,0,0,,0,47135.57110595703
-189,Potupitiyawewa,Weli Oya,R11314,Minor,Walawe Ganga,Monaragala,11,Weli Oya,113,0,0,0,56,,0,0,0,,0,105796.40692138672
-190,Galpottawewa,Weli Oya,R11315,Minor,Walawe Ganga,Monaragala,11,Weli Oya,113,0,0,0,64,,0,0,0,,0,45216.70365905762
-191,Dingimade arawewa,Weli Oya,R11316,Minor,Walawe Ganga,Monaragala,11,Weli Oya,113,0,0,0,130,,0,0,0,,0,37049.813049316406
-192,Dambearawewa,Weli Oya,R11317,Minor,Walawe Ganga,Monaragala,11,Weli Oya,113,0,0,0,76,,0,0,0,,0,65570.59860229492
-193,Ranawarapelessawewa,Weli Oya,R11318,Minor,Walawe Ganga,Monaragala,11,Weli Oya,113,0,0,0,93,,0,0,0,,0,128754.65312194824
-194,Laginigalawewa,Weli Oya,R11319,Minor,Walawe Ganga,Monaragala,11,Weli Oya,113,0,0,0,256,,0,0,0,,0,111187.02001953125
-195,Dahayyagalawewa,Weli Oya,R11320,Minor,Walawe Ganga,Monaragala,11,Weli Oya,113,0,0,0,42,,0,0,0,,0,53690.58581542969
-196,Chandrikanugewewa,Weli Oya,R11321,Minor,Walawe Ganga,Monaragala,11,Weli Oya,113,0,0,0,101,,0,0,0,,0,38019.181396484375
-197,Ethdatgalawewa,Weli Oya,R11322,Minor,Walawe Ganga,Monaragala,11,Weli Oya,113,0,0,0,47,,0,0,0,,0,23308.714385986328
-198,Mahanethulawewa,Weli Oya,R11323,Minor,Walawe Ganga,Monaragala,11,Weli Oya,113,0,0,0,202,,0,0,0,,0,144118.2283782959
-199,Mahakarametiyawewa,Weli Oya,R11327,Minor,Walawe Ganga,Monaragala,11,Weli Oya,113,0,0,0,220,,0,0,0,,0,167214.58004760742
+317,Abakola Wewa,Abakola wewa ,R09101,Medium,Mi Oya,Kurunegala,9,Galgamuwa,91,95.09,93.41999817,93.74,18084,8.3,6729,0.308641975,250,7.991358025,6479,2028379.613
+296,Abaya wewa (Basavakkulama),Abaya wewa (Basavakkulama),R02101,Major,Modaragam Ara,Anuradhapura,2,Anuradhapura,21,87.1728,85.49639893,86.4,529,2.1,1703,0.139506173,116,1.960493827,1587,1048405.434
+184,Agunamadewewa,Weli Oya,R11309,Minor,Walawe Ganga,Monaragala,11,Weli Oya,113,0,0,0,124,,0,0,0,,0,24057.56416
+287,Aiyathige Wewa,Aiyathige wewa,R02401,Medium,Ma Oya,Anuradhapura,2,Padaviya,24,35.51,33.52999878,33.95,247,0.56,454,0,0,0.56,454,443423.8309
+240,Akathimurippu,Akathimurippu,R10201,Major,Malwathu Oya,Mannar,10,Silawathurai,102,11.22,10.60000038,10.8,3513,9.4,7621,0,0,9.4,7621,3737516.6
+117,Akkarawissawewa,Gal Amuna,R11419,Minor,Menik Ganga,Monaragala,11,Wellawaya,114,0,0,0,159,,0,0,0,,0,234597.3683
+24,Alhena,Senanayaka Samudraya,R01106S01,Minor,Gal Oya,Ampara,1,Ampara,11,41.75,39.5,0,3125,2.19,1770,0,0,2.19,1770,1371435.45
+14,Aligallewewa,Senanayaka Samudraya,R01106S02,Minor,Gal Oya,Ampara,1,Ampara,11,45.67,34.86999893,40.84,1761,2.65,2150,0,0,2.65,2150,926669.1781
+11,Alikota Ara Wewa,Alikota Ara Wewa,R11415,Major,Kirindi Oya,Monaragala,11,Wellawaya,114,218,215,216,2248,6.2,4987,0.26,209,5.94,4778,569658.3703
+110,Alugalge,Alugalge,R11401,Medium,Kirindi Oya,Monaragala,11,Wellawaya,114,62.18,60.95999908,61.57,616,0.74,600,0.070148148,57,0.669851852,543,212645.9394
+59,Aluthdiul Wewa,Aluthdiul wewa,R02201,Medium,Yan Oya,Anuradhapura,2,Hurulu Wewa,22,138.54,134.4100037,135.32,2225,8.6,6972,0.05,40,8.55,6932,1782952.774
+360,Aluthpahala Kepu  Ela ( Kumburuhena Wewa),Aluthpahala Kepu  Ela ( Kumburuhena Wewa) ,R06101,Medium,Gin Ganga,Galle,6,Ambalangoda,61,107.5,0,0,57,0.57,57,0,1,0.07,56,32895.70349
+113,Aluthwewa,Handapanagala,R11408,Minor,Kirindi Oya,Monaragala,11,Wellawaya,114,0,0,0,200,,0,0,0,,0,46177.65317
+127,Ambagahawewa,Ambagahawewa,R02501,Medium,Modaragam Aru,Anuradhapura,2,Rajanganaya,25,98.7,96.63,97.53,1030,0.37,300,0,0,0.37,300,883201.8461
+57,Ambagaswewa,Ambagaswewa,R02202,Medium,Yan Oya,Anuradhapura,2,Hurulu Wewa,22,67.7,66.16999817,66.77,717,0.6,487,0.04,30,0.56,457,569343.3269
+257,Ambagaswewa,Ambagaswewa,R12201,Major,Mahaweli Ganga,Polonnaruwa,12,Kaudulla,122,40.69,38.93,39.92,3367,3.58,2900,0.04,32,3.54,2868,1688802.538
+19,Ambalan Oya,Ambalan Oya,R01101,Major,Ambalan Oya,Ampara,1,Ampara,11,45.1104,41.30039978,43.2816,3415,44.3,35914,4.317203439,3500,39.98279656,32414,7892032.349
+252,Ambewala,Ambewala ,R03101,Major,Mahaweli Ganga,Badulla,3,Badulla,31,1824.75,1822.094,1823.53,1347,2.53,2050,0.801766353,650,1.73,1400,400975.0154
+123,Ampara,Ampara,R01108,Medium,Gal Oya,Ampara,1,Ampara,11,28.35,26.67,26.85,1747,8.9,7215,0.098,80,8.802,7135,3826441.389
+80,Anavilundawa,Sengal Oya Complex,R13205S01,Minor,Ratambala Oya,Puttalam,13,Puttalam,132,0,0,0,224,0.52,422,0,0,0.52,422,488193.9733
+299,Andanankattuwa,Sengal Oya Complex,R13205S08,Minor,Sengal Oya,Puttalam,13,Puttalam,132,0,0,0,1958,,0,0,0,,0,283466.8375
+128,Angamuwa,Angamuwa,R02502,Medium,Kala Oya,Anuradhapura,2,Rajanganaya,25,67.3,64.3,65.53,14045,15.91,12900,0.308,250,15.602,12650,4986490.844
+353,Atewewa,Atewewa,R11207,Minor,Wila Oya,Monaragala,11,Monaragala,112,,,,,,,,,,,26217.00607
+314,Attaragalla,Attaragalla,R09102,Major,Mi Oya,Kurunegala,9,Galgamuwa,91,94.05,92.22000122,93.44,4124,4.5,3648,0,0,4.5,3648,2100025.135
+136,Awirihena,Awirihena,R05103,Minor,Kelani Ganga,Colombo,5,Colombo,51,0,0,0,493,,0,0,0,,0,75076.43222
+28,Badulu Oya,Badulu Oya,R11101,Medium,Gal Oya,Monaragala,11,Bibile,111,224,222.3000031,222.8,2053,2.7,2189,0.377283951,306,2.322716049,1883,638078.4807
+104,Balaharuwa,Balaharuwa,R11402,Medium,Kirindi Oya,Monaragala,11,Wellawaya,114,128.21,126.27,127.95,2310,1.08,876,0.039506173,32,1.040493827,844,813216.5056
+308,Bandagiriya,Bandagiriya,R07201,Major,Embilikala Oya,Hambantota,7,Tissamaharama,72,26.06,23.92,24.93,4716,11.2,9080,0.308371674,250,10.89162833,8830,4789962.743
+293,Bandara Ulpotha,Bandara ulpotha,R02402,Medium,Ma Oya,Anuradhapura,2,Padaviya,24,35.97,34.13759995,35.2044,1319,1.2,973,0,0,1.2,973,585450.2165
+330,Barrack Plane,Barrack Plane,R08501,Medium,Mahaweli Ganga,Kandy,8,Nuwara Eliya,85,100.3,100.3,101.3,620,0.125,101,0,0,0.125,101,54523.28239
+171,Batalagoda,Batalagoda,R09201,Major,Deduru Oya,Kurunegala,9,Hiriyala,92,126.22,124.21,124.86,2817,6.3,5108,0.185023005,150,6.114976995,4958,2456864.886
+277,Batawelkadura,Batawelkadura,R03109,Minor,Mahaweli Ganga,Badulla,3,Badulla,31,0,0,0,6,,0,0,0,,0,5416.139999
+258,Bebiya Wewa,Bebiya wewa,R12202,Medium,Mahaweli Ganga,Polonnaruwa,12,Kaudulla,122,35.66,34.43999863,35.03,708,1.6,1297,0.083,65,1.517,1232,842015.0291
+233,Bellankadawala Wewa,Bellankadawala Wewa,R02203,Medium,Malwathu Oya,Anuradhapura,2,Hurulu Wewa,22,165.51,164.0500031,164.66,2203,0.65,527,0,0,0.65,527,620317.9375
+279,Bidunuwewa,Bidunuwewa,R03111,Minor,Mahaweli Ganga,Badulla,3,Badulla,31,0,0,0,14,,0,0,0,,0,4064.967514
+151,Bogahaindiwewa,Mau Ara,R07102S13,Minor,Malala Oya,Hambantota,7,Hambantota,71,0,0,0,193,,0,0,0,,0,68688.78682
+203,Bogaswewa,Weli Oya,R11334,Minor,Walawe Ganga,Monaragala,11,Weli Oya,113,0,0,0,536,,0,0,0,,0,140516.3893
+251,Bomuruella,Bomuruella,R03102,Medium,Mahaweli Ganga,Badulla,3,Badulla,31,1792.14,1788.54,1791.01,2613,1.36,1103,0.086419753,70,1.273580247,1033,109679.5177
+30,Boralesgamuwa,Boralesgamuwa,R05101,Medium,Bolgoda Lake,Colombo,5,Colombo,51,7.61,6.710000038,7.32,84,0.17,138,0,0,0.17,138,105444.4977
 200,Buruthagollawewa,Weli Oya,R11328,Minor,Walawe Ganga,Monaragala,11,Weli Oya,113,0,0,0,5,,0,0,0,,0,9258.805832
-201,Nebodapelessawewa,Weli Oya,R11329,Minor,Walawe Ganga,Monaragala,11,Weli Oya,113,0,0,0,323,,0,0,0,,0,58429.71522521973
-202,Kudanethulawewa,Weli Oya,R11333,Minor,Walawe Ganga,Monaragala,11,Weli Oya,113,0,0,0,290,,0,0,0,,0,62912.31541442871
-203,Bogaswewa,Weli Oya,R11334,Minor,Walawe Ganga,Monaragala,11,Weli Oya,113,0,0,0,536,,0,0,0,,0,140516.38932800293
-204,Mahawewa,Mahawewa,R11304,Medium,Malala Oya,Monaragala,11,Weli Oya,113,105.67,104.3,105.67,1123,0.78,632,0.006,5,0.774,627,325161.5812225342
-205,Giants Tank,Giants Tank,R10101,Major,Malwathu Oya,Mannar,10,Murunkan,101,15.0876,13.41119957,14.33,7315,38.2,30969,0.215860172,175,37.984139828050004,30794,21003628.240631104
-206,Maha Mankadawala (Kekirawa),Maha Mankadawala (Kekirawa),R02119,Medium,Malwathu Oya,Anuradhapura,02,Anuradhapura,021,102.5,100.5,102,,1.7,1378,0.049383,41,1.650617,1337,1383658.6104431152
-207,Periyakulama,Periyakulama,R02126,Medium,Malwathu Oya,Anuradhapura,02,Anuradhapura,021,100,98.3,98.75,2337,1.7,1378,0.09,75,1.6099999999999999,1303,912575.4169311523
-208,Maminiyawa,Maminiyawa,R02121,Medium,Malwathu Oya,Anuradhapura,02,Anuradhapura,021,98.18,96.7,97,2414,1.8,1459,0.05,99,1.75,1360,913503.9736633301
-209,Galkadawala,Galkadawala,R02103,Medium,Malwathu Oya,Anuradhapura,02,Anuradhapura,021,82.296,81.07679749,81.6864,938,0.83,673,0.01,75,0.82,598,1044474.2775268555
-210,Kandewa Wewa,Kandewa Wewa,R02107,Medium,Malwathu Oya,Anuradhapura,02,Anuradhapura,021,101.2,100,100.6,357,0.86,697,0.12,100,0.74,597,561210.4192504883
-211,Thambalagollewa,Thambalagollewa ,R02129,Medium,Malwathu Oya,Anuradhapura,02,Anuradhapura,021,102.98,99.015748,100.98425,778,0.57,462,0.03,25,0.5399999999999999,437,557287.9425964355
-212,Kallanchiya,Kallanchiya,R02106,Medium,Malwathu Oya,Anuradhapura,02,Anuradhapura,021,35.6616,34.13759995,35.052,6557,2.4,1946,0.24691358,200,2.15308642,1746,1545132.3465576172
-213,Thalagaha Wewa,Thalagaha wewa,R02128,Medium,Malwathu Oya,Anuradhapura,02,Anuradhapura,021,100.9,100,100.6,676,0.5,405,0.06,48,0.44,357,406844.7731323242
-214,Kadurugasdamana,Kadurugasdamana,R02105,Medium,Malwathu Oya,Anuradhapura,02,Anuradhapura,021,100.9,100,100.2,863,0.86,697,0.12,100,0.74,597,624821.6270141602
-215,Weruppankulama,Weruppankulama,R02133,Medium,Malwathu Oya,Anuradhapura,02,Anuradhapura,021,101.2,100,100.45,707,1,811,0.04,32,0.96,779,754821.7517089844
-216,Kadahatha Wewa,Kadahatha wewa,R02104,Medium,Malwathu Oya,Anuradhapura,02,Anuradhapura,021,101.5,100,100.6,9359,1.5,1216,0.07,60,1.43,1156,678076.2308044434
-217,Keerikkulama,Keerikkulama,R02111,Medium,Malwathu Oya,Anuradhapura,02,Anuradhapura,021,31.3944,30.48,30.7848,169,0.53,430,0.04,40,0.49000000000000005,390,241942.96057128906
-218,Uttimaduwa,Uttimaduwa,R02132,Medium,Malwathu Oya,Anuradhapura,02,Anuradhapura,021,102,100,100.6,922,1.6,1297,0.082716049,67,1.517283951,1230,854583.2431640625
-219,Kawarakkulama,Kawarakkulama,R02110,Medium,Malwathu Oya,Anuradhapura,02,Anuradhapura,021,94.55,90.24,92.27,1045,1.1,892,0.12,100,0.9800000000000001,792,788764.0724182129
-220,Mahakanadarawa,Mahakanadarawa,R02116,Major,Malwathu Oya,Anuradhapura,02,Anuradhapura,021,97.536,94.7928009,96.007,32642,44.7,36239,4.687249448,3800,40.01275055,32439,15203007.31173706
-221,Nuwara Wewa,Nuwara wewa,R02125,Major,Malwathu Oya,Anuradhapura,02,Anuradhapura,021,90.4494,87.32520294,87.75192,7735,44.5,36077,1.233486697,1000,43.2665133,35077,11345359.415405273
-222,Pihibiyagollewa,Pihibiyagollewa,R02127,Medium,Malwathu Oya,Anuradhapura,02,Anuradhapura,021,100.9,100,100.6,2861,1.2,973,0.09,75,1.1099999999999999,898,628123.2359008789
-223,Kokatiyagollewa,Kokatiyagollewa,R02112,Medium,Malwathu Oya,Anuradhapura,02,Anuradhapura,021,31.6992,30.47999954,31.0896,1605,1.2,973,0.12,100,1.08,873,650870.5563049316
-224,Maankadawala Wewa,Mankadawala wewa,R02124,Medium,Malwathu Oya,Anuradhapura,02,Anuradhapura,021,36.957,35.72999954,36.3474,2033,1.4,1135,0.08,65,1.3199999999999998,1070,946239.2843933105
-225,Thannayankulama,Thannayankulama,R02130,Medium,Malwathu Oya,Anuradhapura,02,Anuradhapura,021,100.5,99,99.6,769,0.62,503,0.020012346,20,0.599987654,483,706575.6870422363
-226,Thisa wewa,Thisa wewa,R02131,Major,Malwathu Oya,Anuradhapura,02,Anuradhapura,021,92.72016,91.53140259,91.83624,504,4.3,3486,0.32,260,3.98,3226,2490501.9429016113
-227,Labunoruwa,Labunoruwa,R02114,Medium,Malwathu Oya,Anuradhapura,02,Anuradhapura,021,101.5,100,100.3,761,3.2,2594,0.12,100,3.08,2494,703355.6699
-228,Elle Wewa (Huruluwewa),Elle wewa (Huruluwewa),R02206,Medium,Malwathu Oya,Anuradhapura,02,Hurulu Wewa,022,120.85,119.1999969,119.5,2274,3,2432,0,0,3,2432,1161256.4955444336
-229,Ranpathwila Wewa,Ranpathwila wewa,R02228,Medium,Malwathu Oya,Anuradhapura,02,Hurulu Wewa,022,115.52,114.3199997,115.07,3197,2.6,2108,0.3,240,2.3000000000000003,1868,992101.3848571777
-230,Kanadara Ratmale Wewa,Kanadara Ratmale wewa,R02212,Medium,Malwathu Oya,Anuradhapura,02,Hurulu Wewa,022,125.3,124.3499985,124.8,739,1.2,973,0,0,1.2,973,709677.8737182617
-232,Manankattiya,Manankattiya,R02220,Major,Malwathu Oya,Anuradhapura,02,Hurulu Wewa,022,138.71,136.3099976,137.3,6232,6,4864,0.37,300,5.63,4564,2974559.6557617188
-233,Bellankadawala Wewa,Bellankadawala Wewa,R02203,Medium,Malwathu Oya,Anuradhapura,02,Hurulu Wewa,022,165.51,164.0500031,164.66,2203,0.65,527,0,0,0.65,527,620317.9375
-234,Thuruwilawewa & Nachchaduwa Feeder canal,Thuruwilawewa & Nachchaduwa Feeder canal,R02302,Major,Malwathu Oya,Anuradhapura,02,Nachchaduwa,023,105.6742,103.97,105.36,3943,10.1,8188,0,0,10.1,8188,3536418.1539611816
-235,Ethakada Mahawewa,Ethakada Mahawewa,R02403,Medium,Malwathu Oya,Anuradhapura,02,Padaviya,024,27.28,26.06,26.36,1214,2.5,2027,0.005320988,0,2.494679012,2027,675795.5073852539
-236,Kirigollewa,Kirigollewa,R02408,Medium,Malwathu Oya,Anuradhapura,02,Padaviya,024,34.44,33.52,33.53,3407,0.68,551,0,0,0.68,551,761645.0307922363
-237,Kidawarankulama,Kidawarankulama,R02407,Medium,Malwathu Oya,Anuradhapura,02,Padaviya,024,35.43,34.20999908,34.8996,2942,1.4,1135,0,0,1.4,1135,943714.1081237793
-238,Medawachchiya Wewa,Medawachchiya Wewa,R02409,Medium,Malwathu Oya,Anuradhapura,02,Padaviya,024,38.06,34.04999924,35.631,3527,1.5,1217,0,0,1.5,1217,1005800.1237182617
-239,Thiththagonnewa,Thiththagonnewa,R02415,Medium,Malwathu Oya,Anuradhapura,02,Padaviya,024,35.66,34.43999863,34.75,696,1.9,1540,0,0,1.9,1540,425138.12518310547
-240,Akathimurippu,Akathimurippu,R10201,Major,Malwathu Oya,Mannar,10,Silawathurai,102,11.22,10.60000038,10.8,3513,9.4,7621,0,0,9.4,7621,3737516.599609375
-241,Marathamadu,Marathamadu,R10303,Medium,Malwathu Oya,Mannar,10,Vavuniya,103,35.36,34.13999939,34.75,3683,1.9,1540,0,0,1.9,1540,1302648.9146728516
-242,RajendraKulam,Rajendrakulam,R10306,Medium,Malwathu Oya,Mannar,10,Vavuniya,103,84.28,83.36000061,83.67,621,1,811,0,0,1,811,497169.3805541992
-243,MuhanthanKulam,Muhanthankulam,R10304,Medium,Malwathu Oya,Mannar,10,Vavuniya,103,55.02,53.04000092,54.03,8952,3,2432,0,0,3,2432,2048560.2317199707
-244,Irataperiyakulam,Irataperiyakulam,R10301,Medium,Malwathu Oya,Mannar,10,Vavuniya,103,36.94,35.16999817,36.94,3393,4.4,3567,0.03,25,4.37,3542,1987103.4543762207
-245,Pavatkulam,Pavatkulam,R10305,Major,Malwathu Oya,Mannar,10,Vavuniya,103,74.07,71.17079926,72.39,29047,33.3,26997,0.616743348,500,32.683256651579995,26497,11300314.459106445
-246,Nachchaduwa,Nachchaduwa,R02301,Major,Malwathu Oya,Anuradhapura,02,Nachchaduwa,023,105.74,101.6809998,103.67,59744,55.7,45157,0.12334867,100,55.576651330320004,45057,16343119.067779541
-247,Eru Wewa,Eru wewa,R02102,Medium,Malwathu Oya,Anuradhapura,02,Anuradhapura,021,35.82,30.48,31.39,13882,4.7,3810,0.6,500,4.1000000000000005,3310,3599616.8329467773
-248,Kapirikgama Wewa,Kapirikgama wewa,R02108,Medium,Malwathu Oya,Anuradhapura,02,Anuradhapura,021,32.3088,30.66290092,31.6992,1892,2.2,1784,0.308641975,250,1.8913580246900001,1534,925273.6090698242
-249,Horiwila Wewa,Horiwila wewa,R02207,Medium,Malwathu Oya,Anuradhapura,02,Hurulu Wewa,022,158.52,156.3800049,157.3,7351,4.7,3810,0,0,4.7,3810,2272488.931488037
-250,Walagama,Senanayaka Samudraya,R01106S06,Minor,Thumpankeni,Ampara,01,Ampara,011,0,0,0,4692,,0,0,0,,0,1124446.3432922363
-251,Bomuruella,Bomuruella,R03102,Medium,Mahaweli Ganga,Badulla,03,Badulla,031,1792.14,1788.54,1791.01,2613,1.36,1103,0.086419753,70,1.2735802469100002,1033,109679.51768493652
-252,Ambewala,Ambewala ,R03101,Major,Mahaweli Ganga,Badulla,03,Badulla,031,1824.75,1822.094,1823.53,1347,2.53,2050,0.801766353,650,1.73,1400,400975.01541137695
-253,Kande Ela,Kande Ela,R03103,Major,Mahaweli Ganga,Badulla,03,Badulla,031,1882.87,1881.34,1882.11,228,2.2,1784,0.074009202,60,2.125990798,1724,415730.21144104004
-254,Janaranjana Wewa,Janaranjana wewa,R14101,Major,Mahaweli Ganga,Trincomalee,14,Kanthale,141,14.5,12.02000046,12.77,112664,8.51,6899,0,0,8.51,6899,10256284.659790039
-255,Peramadu,Peramadu,R14103,Medium,Mahaweli Ganga,Trincomalee,14,Kanthale,141,52.43,50.90000153,51.51,5412,4.1,3324,0,0,4.1,3324,1571672.8215637207
-256,Kaudulla,Kaudulla,R12203,Major,Mahaweli Ganga,Polonnaruwa,12,Kaudulla,122,76.83,73.16999817,75.24,36615,128.3,104014,5.550690136,4500,122.74930986419001,99514,25610303.96032715
-257,Ambagaswewa,Ambagaswewa,R12201,Major,Mahaweli Ganga,Polonnaruwa,12,Kaudulla,122,40.69,38.93,39.92,3367,3.58,2900,0.04,32,3.54,2868,1688802.5378723145
-258,Bebiya Wewa,Bebiya wewa,R12202,Medium,Mahaweli Ganga,Polonnaruwa,12,Kaudulla,122,35.66,34.43999863,35.03,708,1.6,1297,0.083,65,1.5170000000000001,1232,842015.0290527344
-259,Sorabora Wewa,Sorabora wewa,R03307,Major,Mahaweli Ganga,Badulla,03,Mapakada,033,97.94,95.43000031,97.41,6105,20.7,16782,0,0,20.7,16782,5502037.345
-260,Dambarawa,Dambarawa,R03301,Major,Mahaweli Ganga,Badulla,03,Mapakada,033,103.66,102.13,102.74,2335,15.9,12890,2.262214602,1834,13.6377854,11056,3608347.7855529785
-261,Nagadeepa,Nagadeepa,R03306,Major,Mahaweli Ganga,Badulla,03,Mapakada,033,158.5,155.8,156.4,7108,29.4,23835,1.72,1400,27.68,22435,4073854.8898010254
-262,Mapakada,Mapakada,R03305,Major,Mahaweli Ganga,Badulla,03,Mapakada,033,107.62,105.79,106.71,696,9.5,7702,0.222027605,180,9.277972395,7522,1778815.151550293
-263,Demodara,Demodara,R03303,Medium,Mahaweli Ganga,Badulla,03,Mapakada,033,197.31,195.49,196.09,1812,2.3,1865,0.200283951,162.23,2.099716049,1702.77,599561.616
-264,Dehigama,Dehigama,R03302,Medium,Mahaweli Ganga,Badulla,03,Mapakada,033,179.88,178.4,178.6,1074,2.2,1784,0,0,2.2,1784,474287.2589416504
-265,Meewelpitiya,Meewelpitiya,R08302,Medium,Mahaweli Ganga,Kandy,08,Matale,083,238.5,237,237.4,393,0.42,341,0.001679012,1.36,0.418320988,339.64,146243.2908630371
-266,Himbiliyakada,Himbiliyakada,R08401,Medium,Mahaweli Ganga,Kandy,08,Minipe,084,122.68,121.01,121.46,397,2.3,1865,0.06,50,2.2399999999999998,1815,512817.8175048828
-267,Erige Oya,Erige Oya,R12303,Medium,Mahaweli Ganga,Polonnaruwa,12,Minneriya,123,140,134,136.5,756,1.3,1054,0,0,1.3,1054,473662.5183105469
-269,Giritale,Giritale,R12301,Major,Mahaweli Ganga,Polonnaruwa,12,Minneriya,123,94.49,92.96,93.27,2289,27,21889,0.986789357,800,26.01321064,21089,3759318.6158447266
-270,Parakrama Samudraya,Parakrama Samudraya,R12403,Major,Mahaweli Ganga,Polonnaruwa,12,Polonnaruwa,124,60.96,59.43000031,59.7408,8036,143.2,116094,18.50230045,15000,124.69769954730998,101094,24977261.17932129
-271,Kalahagala Wewa,Kalahagala wewa,R12402,Medium,Mahaweli Ganga,Polonnaruwa,12,Polonnaruwa,124,0,57.20999908,57.52,,0.74,599,0.02345679,19,0.71654321,580,263315.5059814453
-272,Mahahalmillewa,Mahahalmillewa,R12204,Medium,Mahaweli Ganga,Polonnaruwa,12,Kaudulla,122,40.75,39.70000076,39.95,1452,1.1,892,0.035,32,1.0650000000000002,860,610501.9306945801
-273,Punawewa,Punawewa,R03105,Minor,Mahaweli Ganga,Badulla,03,Badulla,031,0,0,0,384,,0,0,0,,0,72206.67211914062
-274,Dambawinna,Dambawinna,R03106,Minor,Mahaweli Ganga,Badulla,03,Badulla,031,0,0,0,120,,0,0,0,,0,14931.657699584961
-275,Kurudugolla,Kurudugolla,R03107,Minor,Mahaweli Ganga,Badulla,03,Badulla,031,0,0,0,484,,0,0,0,,0,13722.272933959961
-276,Podiwewa,Podiwewa,R03108,Minor,Mahaweli Ganga,Badulla,03,Badulla,031,0,0,0,12,,0,0,0,,0,11097.87973022461
-277,Batawelkadura,Batawelkadura,R03109,Minor,Mahaweli Ganga,Badulla,03,Badulla,031,0,0,0,6,,0,0,0,,0,5416.139999389648
-278,Kohilagolla,Kohilagolla,R03110,Minor,Mahaweli Ganga,Badulla,03,Badulla,031,0,0,0,239,,0,0,0,,0,4862.233932495117
-279,Bidunuwewa,Bidunuwewa,R03111,Minor,Mahaweli Ganga,Badulla,03,Badulla,031,0,0,0,14,,0,0,0,,0,4064.967514038086
-280,Wewala Wewa,Wewala wewa,R08106,Medium,Mahaweli Ganga,Kandy,08,Dambulla,081,0,0,0,1120,1.7,1378,0.04,30,1.66,1348,554486.4072265625
-281,Nalanda,Nalanda,R08103,Major,Mahaweli Ganga,Kandy,08,Dambulla,081,368.8,367.2900085,367.6,12092,15.9,12890,0,0,15.9,12890,2287432.115661621
-282,Maha Nuwara Wewa,Maha Nuwara Wewa,R08201,Medium,Mahaweli Ganga,Kandy,08,Kandy,082,0,0,0,260,0.87,705,0,0,0.87,705,183611.80015563965
-283,Maha Wewalkada Wewa,Maha Wewalkada Wewa,R02219,Medium,Ma Oya,Anuradhapura,02,Hurulu Wewa,022,114.06,110.0599976,112.06,3376,1.6,1297,0.07,60,1.53,1237,548362.8141174316
-284,Muslim Walahawiddawewa,Muslim Walahawiddawewa,R02223,Medium,Ma Oya,Anuradhapura,02,Hurulu Wewa,022,81.39,80.19000244,80.79,637,0.4,324,0,0,0.4,324,547467.9244384766
-285,Pethiyannekada Wewa,Pethiyannekada Wewa,R02227,Medium,Ma Oya,Anuradhapura,02,Hurulu Wewa,022,118.24,116.9400024,117.24,1807,0.83,673,0.01,10,0.82,663,501649.0455932617
-286,Kebitigollewa,Kebitigollewa,R02406,Medium,Ma Oya,Anuradhapura,02,Padaviya,024,36.12,34.90000153,35.51,1356,1.2,973,0,0,1.2,973,607351.9125976562
-287,Aiyathige Wewa,Aiyathige wewa,R02401,Medium,Ma Oya,Anuradhapura,02,Padaviya,024,35.51,33.52999878,33.95,247,0.56,454,0,0,0.56,454,443423.8309326172
-288,Hendagama Wewa,Hendagama wewa,R02405,Medium,Ma Oya,Anuradhapura,02,Padaviya,024,35.05,33.83000183,34.4424,2103,1,811,0,0,1,811,591455.1240234375
-289,Gonuheddena Wewa,Gonuheddena wewa,R02404,Medium,Ma Oya,Anuradhapura,02,Padaviya,024,35.36,34.13999939,34.7472,554,1,811,0,4,1,807,583948.7699890137
-290,Muwatagama,Muwatagama,R02412,Medium,Ma Oya,Anuradhapura,02,Padaviya,024,34.44,32.91999817,34.44,8248,1,811,0,0,1,811,1407072.4864196777
-291,Padaviya,Padaviya,R02413,Major,Ma Oya,Anuradhapura,02,Padaviya,024,56.6928,53.64479828,54.8,55323,104.8,84962,4.933946787,4000,99.86605321,80962,25961736.965393066
-292,Wahalkada,Wahalkada,R02416,Major,Ma Oya,Anuradhapura,02,Padaviya,024,49.38,47.24000168,47.55,8230,53,42968,2.497810561,2025,50.50218944,40943,10958941.012023926
-293,Bandara Ulpotha,Bandara ulpotha,R02402,Medium,Ma Oya,Anuradhapura,02,Padaviya,024,35.97,34.13759995,35.2044,1319,1.2,973,0,0,1.2,973,585450.2165222168
-294,Sangilikanadarawa,Sangilikanadarawa,R02414,Medium,Ma Oya,Anuradhapura,02,Padaviya,024,56.6928,53.64479828,54.79694,16897,3.9,3162,0,0,3.9,3162,2565470.460205078
-295,Maha Mankadawala (Elaya Pattuwa),Maha Mankadawala (Elaya Pattuwa),R02118,Medium,Modaragam Ara,Anuradhapura,02,Anuradhapura,021,102,98.5,101.5,4989,2.5,2027,0.025222,60,2.474778,1967,1657742.968536377
-296,Abaya wewa (Basavakkulama),Abaya wewa (Basavakkulama),R02101,Major,Modaragam Ara,Anuradhapura,02,Anuradhapura,021,87.1728,85.49639893,86.4,529,2.1,1703,0.139506173,116,1.960493827,1587,1048405.4340820312
-297,ViyadiKulam,Viyadikulam,R10202,Major,Modaragam Ara,Mannar,10,Silawathurai,102,18.98904,18.04000092,18.22,602,2.2,1784,0,0,2.2,1784,1675414.0124206543
-298,Maningamuwa Wewa,Maningamuwa Wewa,R02123,Medium,Modaragam Ara,Anuradhapura,02,Anuradhapura,021,102,100,100.6,542,1.1,892,0.12,100,0.9800000000000001,792,482708.39825439453
-299,Andanankattuwa,Sengal Oya Complex,R13205S08,Minor,Sengal Oya,Puttalam,13,Puttalam,132,0,0,0,1958,,0,0,0,,0,283466.8375091553
-300,Kakirioboda,Kirama Oya,R07301,Major,Kirama Oya,Hambantota,07,Weeraketiya,073,100.5,98.800003,99.6,890,2.7,2189,0.09,69,2.6100000000000003,2120,359676.99409484863
-301,Muruthawela,Muruthawela,R07302,Major,Urubokka Oya,Hambantota,07,Weeraketiya,073,92.51,89.309998,90.22,7048,48,38914,3.94715743,3200,44.05284257,35714,4934145.387069702
-302,Ellawela Wewa,Ellawela  Wewa,R06302,Major,Nilwala Ganga,Galle,06,Matara,063,80.3,77.43,78.1,495,1,811,0,0,1,811,344107.5161437988
-303,Lenabatuwa Wewa (Hali Ela Scheme),Lenabatuwa Wewa (Hali Ela Scheme),R06303,Medium,Nilwala Ganga,Galle,06,Matara,063,40.53,38.209,40.54,869,3.8,3081,0.011111,9,3.7888889999999997,3072,877360.4293365479
-304,Muthukandiya,Muthukandiya,R11203,Major,Heda Oya,Monaragala,11,Monaragala,112,97.536,95.097603,96.13,6719,30.3,24565,2.220276054,1800,28.07972395,22765,6695265.586700439
-305,Weerawila,Weerawila,R07206,Major,Kirindi Oya,Hambantota,07,Tissamaharama,072,26.02078,25.1094,25.527,5344,14.4,11674,2.5,2000,11.9,9674,5928279.541
-306,Debarawewa,Debarawewa,R07202,Medium,Kirindi Oya,Hambantota,07,Tissamaharama,072,23.64943,22.735,22.9362,219,1,811,0.080247,65,0.919753,746,825642.8372497559
-307,Tissa Wewa,Tissawewa,R07205,Major,Kirindi Oya,Hambantota,07,Tissamaharama,072,21.1836,20.4186,20.44598,1739,4.3,3486,0.043172034,35,4.256827965609999,3451,2337137.351196289
-308,Bandagiriya,Bandagiriya,R07201,Major,Embilikala Oya,Hambantota,07,Tissamaharama,072,26.06,23.92,24.93,4716,11.2,9080,0.308371674,250,10.891628325789998,8830,4789962.742523193
-309,Lunugamvehera,Lunugamvehera,R07203,Major,Kirindi Oya,Hambantota,07,Tissamaharama,072,62.1792,58.216801,59.52744,89429,226.7,183788,16.4,13320,210.3,170468,27496074.903930664
-310,Weeragoda,Senanayaka Samudraya,R01602,Minor,Gal Oya,Ampara,01,Sammanthurai,016,30.3,28.57,29.18,1893,1.54,1250,0,0,1.54,1250,765336.3600463867
-311,Jaya Wewa (Palukadawala),Jaya Wewa (Palukadawala),R09106,Major,Mi Oya,Kurunegala,09,Galgamuwa,091,93.27,91.82099915,92.6592,1844,9.5,7702,0,0,9.5,7702,2774226.565261841
-312,Maha Galgamuwa,Maha Galgamuwa ,R09103,Medium,Mi Oya,Kurunegala,09,Galgamuwa,091,99.06,96.93000031,98,1499,8,6486,0.061728395,50,7.938271605,6436,2400927.957763672
-313,Usgala Siyabalangamuwa,Usgala Siyabalangamuwa,R09107,Major,Kala Oya,Kurunegala,09,Galgamuwa,091,89.92,86.75830078,87.67267,18586,26.7,21646,2.05375535,1665,24.64624465,19981,7308483.365722656
-314,Attaragalla,Attaragalla,R09102,Major,Mi Oya,Kurunegala,09,Galgamuwa,091,94.05,92.22000122,93.44,4124,4.5,3648,0,0,4.5,3648,2100025.1349487305
-315,Mahannaneriya,Mahannaneriya ,R09105,Medium,Mi Oya,Kurunegala,09,Galgamuwa,091,36.88,34.74,36.12,3482,2.5,2027,0.259259259,210,2.240740741,1817,1331911.5564727783
-316,Maha Siyabalangamuwa,Maha Siyabalangamuwa,R09104,Medium,Kala Oya,Kurunegala,09,Galgamuwa,091,39.6,36.36,37,4334,3.2,2594,0.061728395,50,3.1382716049400003,2544,826878.7646789551
-317,Abakola Wewa,Abakola wewa ,R09101,Medium,Mi Oya,Kurunegala,09,Galgamuwa,091,95.09,93.41999817,93.74,18084,8.3,6729,0.308641975,250,7.991358024690001,6479,2028379.6134796143
-318,Navakiri,Navakiri,R04101,Major,Andal Oya & Navakiri Ara,Batticaloa,04,Navakiri,041,38.49,35.96640015,37.1856,18073,65.4,53020,1.233486697,1000,64.16651330315001,52020,12964925.82913208
-319,Thumpankerny,Thumpankerny,R04102,Medium,Andal Oya & Navakiri Ara,Batticaloa,04,Navakiri,041,15.84,14.40200043,15.088,264,1.5,1216,0,0,1.5,1216,606153.2110290527
-320,Hulugalla Wewa,Hulugalla Wewa,R09401,Medium,Deduru Oya,Kurunegala,09,Nikaweratiya,094,36.45,33.6,35.49,2785,1.8,1459,0.00382716,3,1.79617284,1456,967620.3049163818
-321,Magalla Wewa,Magalla Wewa,R09402,Major,Deduru Oya,Kurunegala,09,Nikaweratiya,094,50.1,48.45,49.01,5551,9.2,7459,0.086344069,70,9.113655931219999,7389,2665247.0134887695
-322,Vahanery,Vahanery,R04205,Major,Maduru Oya,Batticaloa,04,Rugam,042,17.83,16.30699921,16.36,1117,16.7,13539,0,0,16.7,13539,4586942.868652344
-323,Wadamunai,Wadamunai,R04206,Medium,Maduru Oya,Batticaloa,04,Rugam,042,38.71,36.88100052,38.1,1792,5.6,4540,0.434567901,352,5.165432098769999,4188,2877105.9496154785
-324,Unnichchai,Unnichchai,R04204,Major,Mahilawettuwan Ara,Batticaloa,04,Rugam,042,32.7,30.14999962,31.6,23886,67.9,55047,0.104846369,85,67.79515363,54962,13975123.477966309
-325,Weligahakandiya Kulam,Weligahakandiya Kulam,R04207,Medium,Mundeni Aru,Batticaloa,04,Rugam,042,49.04,47.06100082,48.158,2350,1.8,1459,0,0,1.8,1459,1052646.2132873535
-326,Kitulwewa,Kitulwewa,R04201,Major,Mundeni Aru,Batticaloa,04,Rugam,042,25.91,24.38400078,25.039,794,5.2,4216,0.12345679,100,5.0765432098800005,4116,2202231.4903564453
-327,Madiyawa,Madiyawa,R09403,Major,Mi Oya,Kurunegala,09,Nikaweratiya,094,36.12,34.74720001,35.63721,3009,3.2,2594,0,0,3.2,2594,1323298.6966705322
-328,Rugam,Rugam,R04203,Major,Mundeni Aru,Batticaloa,04,Rugam,042,27.43,23.77440071,26.518,99783,22.9,18565,0,0,22.9,18565,9789820.713
-329,Nape Udawathura Wewa,Nape Udawathura Wewa,R06306,Medium,Nilwala Ganga,Galle,06,Matara,063,106.68,104.97,105.73,229,0.23,187,0,0,0.23,187,68540.13488769531
-330,Barrack Plane,Barrack Plane,R08501,Medium,Mahaweli Ganga,Kandy,08,Nuwara Eliya,085,100.3,100.3,101.3,620,0.125,101,0,0,0.125,101,54523.28239440918
-331,Katumana Oya,Katumana oya,R08502,Medium,Mahaweli Ganga,Kandy,08,Nuwara Eliya,085,110,108,109,,0.016,13,0,0,0.016,13,5639.9835205078125
-333,Morana,Morana,R03308,Major,Mahaweli Ganga,Badulla,03,Mapakada,033,168.5,166.5,167.5,5493,16.5,13402,2.5,2025,14,11377,2378813.700866699
-334,Gurugal Oya,Gurugaloya,R08202,Major,Mahaweli Ganga,Kandy,08,Kandy,082,117.3,114,116.13,1318,0.158,128,0,0,0.158,128,14044.194351196289
-335,Kaddumurivu,Kaddumurivu,R04208,Major,Makarachchi Aru,Batticaloa,04,Rugam,042,30.48,28.95,29.66,4373,5.8,4702,0,0,5.8,4702,3220066.371734619
-336,Kiwla wewa,Walawa RB,R07108,Minor,Kachigala,Hambantota,07,Hambantota,071,,,,95,,,,,,,43949.38359069824
-337,Pothu wewa,Urubokka oya,R07306,Minor,Rekawa Oya,Hambantota,07,Weeraketiya,073,,,,210,,,,,,,67890.26220703125
-338,Mahagona Wewa,Mahagona Wewa,R08107,Medium,Kala Oya,Kandy,08,Dambulla,081,234.19,231.64,,1099,,634,,,,,228845.93188476562
-339,Masuran Kotte,Masuran Kotte,R09303,Medium,Karambalan Oya,Kurunegala,09,Katugampola,093,54.11,48.875,49.625,2593,0.68,551,0,0,0.68,551,779617.1538696289
-340,Maradansolai,Sengal Oya Complex,R13205S03,Minor,Ratambala Oya,Puttalam,13,Puttalam,132,,,,,0.12,,,,0.12,,215672.4362335205
-341,Gonnoruwa Wewa,Mau Ara,R07102S15,Minor,Malala Oya,Hambantota,07,Hambantota,071,,,,,,,,,,,182250.66653442383
-342,Hadilla Wewa,Mau Ara,R07102S16,Minor,Malala Oya,Hambantota,07,Hambantota,071,,,,,,,,,,,213260.0627746582
-343,Weerasinghe Wewa,Mau Ara,R07102S21,Minor,Malala Oya,Hambantota,07,Hambantota,071,,,,,,,,,,,48292.43502807617
-344,Kusumsiri Wewa,Mau Ara,R07102S18,Minor,Malala Oya,Hambantota,07,Hambantota,071,,,,,,,,,,,34601.11128234863
-345,Pan Wewa,Mau Ara,R07102S19,Minor,Malala Oya,Hambantota,07,Hambantota,071,,,,,,,,,,,337379.6002044678
-346,Udana Wewa,Mau Ara,R07102S20,Minor,Malala Oya,Hambantota,07,Hambantota,071,,,,,,,,,,,46119.75404
-347,Kapuwaththa Wewa,Mau Ara,R07102S17,Minor,Malala Oya,Hambantota,07,Hambantota,071,,,,,,,,,,,409294.81771850586
-348,Pinkattiya,Sengal Oya Complex,R13205S05,Minor,Ratambala Oya,Puttalam,13,Puttalam,132,,,,,0.36,292,,,0.36,292,572179.1781921387
-349,Weliwewa,Urubokka oya,R07307,Minor,Rekawa Oya,Hambantota,07,Weeraketiya,073,,,,,,,,,,,28813.16246032715
-350,Nathuwala Danketiya Wewa,Nathuwala Danketiya Wewa,R07309,Minor,Kirama Oya,Hambantota,07,Weeraketiya,073,,,,,,,,,,,6919.932144165039
-351,Wijesuipura Maha Wewa,Wijesuipura Maha Wewa,R07310,Minor,Kirama Oya,Hambantota,07,Weeraketiya,073,,,,,,,,,,,9851.561111450195
-352,Kattakaduwa Wewa,Kattakaduwawewa,R07308,Minor,Urubokka Oya,Hambantota,07,Weeraketiya,073,,,,,,,,,,,377898.1185455322
-353,Atewewa,Atewewa,R11207,Minor,Wila Oya,Monaragala,11,Monaragala,112,,,,,,,,,,,26217.006072998047
-354,Dozer Wewa,Dozerwewa,R11208,Minor,Wila Oya,Monaragala,11,Monaragala,112,,,,,,,,,,,203474.0888671875
-355,Mattawewa,Mattawewa,R11209,Minor,Wila Oya,Monaragala,11,Monaragala,112,,,,,,,,,,,20683.73568725586
-356,Yanoya,Yanoya,R02419,Major,Yan Oya,Anuradhapura,02,Padaviya,024,39.7,36,37.48,125248,169,137010,8.6,6966,160.4,130044,37448116.08465576
-357,Mahadivul Wewa,Mahadivul wewa,R02410,Medium,Malwathu Oya,Anuradhapura,02,Padaviya,024,34.9,33.98,34.4,413,0.74,600,0,0,0.74,600,563449.0489196777
-358,Minneriya,Minneriya,R12302,Major,Mahaweli Ganga,Polonnaruwa,12,Minneriya,123,97.12,93.69999695,95.3,21363,135.7,110013,4.933946787,4000,130.7660532,106013,24102831.01791382
-360,Aluthpahala Kepu  Ela ( Kumburuhena Wewa),Aluthpahala Kepu  Ela ( Kumburuhena Wewa) ,R06101,Medium,Gin Ganga,Galle,06,Ambalangoda,061,107.5,0,0,57,0.57,57,0,1,0.07,56,32895.70349121094
-361,Waththe Wewa,Waththe Wewa,R02420,Medium,Mora Oya,Anuradhapura,01,Padaviya,024,,,,,,,,,,,534192.0520019531
-362,Kudaoya,Kudaoya,R11425,Major,Kirindi Oya,Monaragala,11,Wellawaya,114,174,172,172.6,10000,21.75,17636,1.4,1159,20.35,16477,1855514.4300079346
-363,Kottukachchiya,Kottukachchiya,R13203,Medium,Mi Oya,Puttalam,13,Puttalam,132,38.1,36.12,37.34,5214,3.34,2708,0.04,30,3.3,3678,1560041.8635864258
-364,Kachchimaduwa,Kachchimaduwa,R13207,Medium,Mi Oya,Puttalam,13,Puttalam,132,37.79,36.12,37.34,2579,3.3,1287,0,2,1.59,1285,908787.6637573242
-365,Deduru Oya,Deduru Oya,R09501,Major,Deduru Oya,Kurunegala,09,Wariyapola,095,73.68,70.79,71.32,137803,73.69,59740,0,0,73.69,59740,15790080.199188232
+4,Chandanapokuna,Chandanapokuna,R12304,Minor,Mahaweli Ganga,Polonnaruwa,12,Minneriya,123,0,0,0,87,,0,0,0,,0,136948.0273
+116,Chandaragewewa,Gal Amuna,R11418,Minor,Menik Ganga,Monaragala,11,Wellawaya,114,0,0,0,76,,0,0,0,,0,61552.50276
+196,Chandrikanugewewa,Weli Oya,R11321,Minor,Walawe Ganga,Monaragala,11,Weli Oya,113,0,0,0,101,,0,0,0,,0,38019.1814
+195,Dahayyagalawewa,Weli Oya,R11320,Minor,Walawe Ganga,Monaragala,11,Weli Oya,113,0,0,0,42,,0,0,0,,0,53690.58582
+260,Dambarawa,Dambarawa,R03301,Major,Mahaweli Ganga,Badulla,3,Mapakada,33,103.66,102.13,102.74,2335,15.9,12890,2.262214602,1834,13.6377854,11056,3608347.786
+274,Dambawinna,Dambawinna,R03106,Minor,Mahaweli Ganga,Badulla,3,Badulla,31,0,0,0,120,,0,0,0,,0,14931.6577
+105,Dambe Wewa,Dambe wewa,R11403,Medium,Kirindi Oya,Monaragala,11,Wellawaya,114,30.48,30.00699997,30.16,1670,1.4,1135,0.031012346,25.12,1.368987654,1109.88,649717.1693
+192,Dambearawewa,Weli Oya,R11317,Minor,Walawe Ganga,Monaragala,11,Weli Oya,113,0,0,0,76,,0,0,0,,0,65570.5986
+102,Debara Ara,Debara ara,R11404,Medium,Kirindi Oya,Monaragala,11,Wellawaya,114,103.74,100.76,102.41,2616,1.2,973,0.033358025,27.02,1.166641975,945.98,752661.8235
+306,Debarawewa,Debarawewa,R07202,Medium,Kirindi Oya,Hambantota,7,Tissamaharama,72,23.64943,22.735,22.9362,219,1,811,0.080247,65,0.919753,746,825642.8372
+365,Deduru Oya,Deduru Oya,R09501,Major,Deduru Oya,Kurunegala,9,Wariyapola,95,73.68,70.79,71.32,137803,73.69,59740,0,0,73.69,59740,15790080.2
+264,Dehigama,Dehigama,R03302,Medium,Mahaweli Ganga,Badulla,3,Mapakada,33,179.88,178.4,178.6,1074,2.2,1784,0,0,2.2,1784,474287.2589
+47,Dekathipothana,Dekathipothana,R02204,Medium,Yan Oya,Anuradhapura,2,Hurulu Wewa,22,95.71,94.51000214,94.81,448,1.1,892,0,0,1.1,892,445150.4661
+49,Demata Wewa,Demata wewa,R02205,Medium,Yan Oya,Anuradhapura,2,Hurulu Wewa,22,91.04,89.94000244,90.55,87,0.4,324,0,0,0.4,324,253846.0375
+263,Demodara,Demodara,R03303,Medium,Mahaweli Ganga,Badulla,3,Mapakada,33,197.31,195.49,196.09,1812,2.3,1865,0.200283951,162.23,2.099716049,1702.77,599561.616
+68,Denagama Wewa,Denagama Wewa,R06301,Medium,Kirama Oya,Galle,6,Matara,63,54.55,52.31999969,53.06,752,1.3,1054,0.009876543,8,1.290123457,1046,263542.9323
+160,Deniyawewa,Walawa RB,R07106S01,Minor,Kachigala,Hambantota,7,Hambantota,71,0,0,0,456,,0,0,0,,0,122729.7441
+109,Detagamuwa,Detagamuwa,R11405,Medium,Menik Ganga,Monaragala,11,Wellawaya,114,33.83,32.61000061,33.23,1654,1.01,816,0.049382716,40,0.960617284,776,776336.5351
+167,Dewahuwa,Dewahuwa,R08101,Major,Kala Oya,Kandy,8,Dambulla,81,184.33,182.4199982,182.93,6412,13.6,11026,0.25,100,13.35,10926,3769345.2
+191,Dingimade arawewa,Weli Oya,R11316,Minor,Walawe Ganga,Monaragala,11,Weli Oya,113,0,0,0,130,,0,0,0,,0,37049.81305
+354,Dozer Wewa,Dozerwewa,R11208,Minor,Wila Oya,Monaragala,11,Monaragala,112,,,,,,,,,,,203474.0889
+21,Ekgal Oya,Ekgal Oya,R01102,Major,Gal Oya,Ampara,1,Ampara,11,66.1416,63.41,64.32,3730,29,23511,1.480184036,1200,27.51981596,22311,3768228.607
+302,Ellawela Wewa,Ellawela  Wewa,R06302,Major,Nilwala Ganga,Galle,6,Matara,63,80.3,77.43,78.1,495,1,811,0,0,1,811,344107.5161
+228,Elle Wewa (Huruluwewa),Elle wewa (Huruluwewa),R02206,Medium,Malwathu Oya,Anuradhapura,2,Hurulu Wewa,22,120.85,119.1999969,119.5,2274,3,2432,0,0,3,2432,1161256.496
+82,Eluwankulama,Eluwankulama,R13201,Medium,Kala Oya,Puttalam,13,Puttalam,132,5.18,4.139999866,4.45,118912,0.3,211,0.005,4,0.295,207,521598.0723
+267,Erige Oya,Erige Oya,R12303,Medium,Mahaweli Ganga,Polonnaruwa,12,Minneriya,123,140,134,136.5,756,1.3,1054,0,0,1.3,1054,473662.5183
+247,Eru Wewa,Eru wewa,R02102,Medium,Malwathu Oya,Anuradhapura,2,Anuradhapura,21,35.82,30.48,31.39,13882,4.7,3810,0.6,500,4.1,3310,3599616.833
+235,Ethakada Mahawewa,Ethakada Mahawewa,R02403,Medium,Malwathu Oya,Anuradhapura,2,Padaviya,24,27.28,26.06,26.36,1214,2.5,2027,0.005320988,0,2.494679012,2027,675795.5074
+197,Ethdatgalawewa,Weli Oya,R11322,Minor,Walawe Ganga,Monaragala,11,Weli Oya,113,0,0,0,47,,0,0,0,,0,23308.71439
+72,Ethimale,Ethimale,R11201,Major,Wila Oya,Monaragala,11,Monaragala,112,113.0808,111.2519989,112.1146,2612,6.8,5513,0.62,500,6.18,5013,1829461.71
+162,Ethunnewelawewa,Urubokka oya,R07304S01,Minor,Rekawa Oya,Hambantota,7,Weeraketiya,73,0,0,0,1349,,0,0,0,,0,90809.77138
+209,Galkadawala,Galkadawala,R02103,Medium,Malwathu Oya,Anuradhapura,2,Anuradhapura,21,82.296,81.07679749,81.6864,938,0.83,673,0.01,75,0.82,598,1044474.278
+190,Galpottawewa,Weli Oya,R11315,Minor,Walawe Ganga,Monaragala,11,Weli Oya,113,0,0,0,64,,0,0,0,,0,45216.70366
+118,Gerikatuwewa,Gal Amuna,R11420,Minor,Menik Ganga,Monaragala,11,Wellawaya,114,0,0,0,88,,0,0,0,,0,76153.90884
+205,Giants Tank,Giants Tank,R10101,Major,Malwathu Oya,Mannar,10,Murunkan,101,15.0876,13.41119957,14.33,7315,38.2,30969,0.215860172,175,37.98413983,30794,21003628.24
+269,Giritale,Giritale,R12301,Major,Mahaweli Ganga,Polonnaruwa,12,Minneriya,123,94.49,92.96,93.27,2289,27,21889,0.986789357,800,26.01321064,21089,3759318.616
+148,Godanralalagewewa,Mau Ara,R07102S10,Minor,Malala Oya,Hambantota,7,Hambantota,71,0,0,0,38,,0,0,0,,0,25385.84532
+341,Gonnoruwa Wewa,Mau Ara,R07102S15,Minor,Malala Oya,Hambantota,7,Hambantota,71,,,,,,,,,,,182250.6665
+289,Gonuheddena Wewa,Gonuheddena wewa,R02404,Medium,Ma Oya,Anuradhapura,2,Padaviya,24,35.36,34.13999939,34.7472,554,1,811,0,4,1,807,583948.77
+119,Goyagala,Gal Amuna,R11422,Minor,Menik Ganga,Monaragala,11,Wellawaya,114,0,0,0,481,,0,0,0,,0,176829.0448
+334,Gurugal Oya,Gurugaloya,R08202,Major,Mahaweli Ganga,Kandy,8,Kandy,82,117.3,114,116.13,1318,0.158,128,0,0,0.158,128,14044.19435
+342,Hadilla Wewa,Mau Ara,R07102S16,Minor,Malala Oya,Hambantota,7,Hambantota,71,,,,,,,,,,,213260.0628
+172,Hakwatuna Oya,Hakwatuna Oya,R09202,Major,Deduru Oya,Kurunegala,9,Hiriyala,92,145.69,141.5800018,143.1036,6279,24.3,19700,3.725129824,3022,20.57487018,16678,4074421.775
+106,Halmillapillawa Wewa,Halmillapillawa wewa,R11406,Medium,Menik Ganga,Monaragala,11,Wellawaya,114,182.12,180.86,181.16,375,2.5,2027,0.04,32,2.46,1995,639519.7669
+121,Hambegamuwa,Hambegamuwa,R11301,Medium,Walawe Ganga,Monaragala,11,Weli Oya,113,68.732,66.15000153,67.83,5539,5.1,4135,0.43,350,4.67,3785,1868520.243
+111,Handapanagala,Handapanagala,R11407,Major,Kirindi Oya,Monaragala,11,Wellawaya,114,149.26,146.3999939,147,2900,18.25,14795,0.44,515,17.81,14280,2996968.379
+288,Hendagama Wewa,Hendagama wewa,R02405,Medium,Ma Oya,Anuradhapura,2,Padaviya,24,35.05,33.83000183,34.4424,2103,1,811,0,0,1,811,591455.124
+23,Himadurawa,Senanayaka Samudraya,R01106S03,Minor,Gal Oya,Ampara,1,Ampara,11,43.69,42.47000122,42.67,1536,7.41,6000,0,0,7.41,6000,1842105.792
+266,Himbiliyakada,Himbiliyakada,R08401,Medium,Mahaweli Ganga,Kandy,8,Minipe,84,122.68,121.01,121.46,397,2.3,1865,0.06,50,2.24,1815,512817.8175
+137,Hinguruara,Hinguruara,R05402,Minor,Walawe Ganga,Colombo,5,Rathnapura,54,0,0,0,568,,0,0,0,,0,158499.902
+147,Hodipirunuwewa,Mau Ara,R07102S09,Minor,Malala Oya,Hambantota,7,Hambantota,71,0,0,0,24,,0,0,0,,0,28329.33357
+249,Horiwila Wewa,Horiwila wewa,R02207,Medium,Malwathu Oya,Anuradhapura,2,Hurulu Wewa,22,158.52,156.3800049,157.3,7351,4.7,3810,0,0,4.7,3810,2272488.931
+40,Horowpathana Wewa,Horowpathana wewa,R02208,Medium,Yan Oya,Anuradhapura,2,Hurulu Wewa,22,79.24,77.14,78.04,5533,0.76,616,0,0,0.76,616,888904.9749
+320,Hulugalla Wewa,Hulugalla Wewa,R09401,Medium,Deduru Oya,Kurunegala,9,Nikaweratiya,94,36.45,33.6,35.49,2785,1.8,1459,0.00382716,3,1.79617284,1456,967620.3049
+62,Hurulu wewa,Hurulu wewa,R02209,Major,Yan Oya,Anuradhapura,2,Hurulu Wewa,22,135.38,132.2700043,132.88,19394,67.8,54966,2.46,2000,65.34,52966,12272378.95
+181,Indurugaswewa,Weli Oya,R11306,Minor,Walawe Ganga,Monaragala,11,Weli Oya,113,0,0,0,222,,0,0,0,,0,283054.3588
+91,Inginimitiya,Inginimitiya,R13101,Major,Mi Oya,Puttalam,13,Inginimitiya,131,64.6,61.86999893,62.39,42392,72.6,58858,5.242318462,4250,67.35768154,54608,16981938.33
+89,Irakkawewa,Sengal Oya Complex,R13205S02,Minor,Ratambala Oya,Puttalam,13,Puttalam,132,0,0,0,483,0.14,114,0,0,0.14,114,144070.2177
+244,Irataperiyakulam,Irataperiyakulam,R10301,Medium,Malwathu Oya,Mannar,10,Vavuniya,103,36.94,35.16999817,36.94,3393,4.4,3567,0.03,25,4.37,3542,1987103.454
+61,Iratiya Wewa,Iratiya wewa,R02210,Medium,Pankulam Ara,Anuradhapura,2,Hurulu Wewa,22,0,0,0,99,0.22,175,0,0,0.22,175,112036.1708
+129,Ittikulam,Ittikulam,R02503,Medium,Modaragam Aru,Anuradhapura,2,Rajanganaya,25,32.3,30,30.6,4259,0.52,422,0,0,0.52,422,1049152.157
+254,Janaranjana Wewa,Janaranjana wewa,R14101,Major,Mahaweli Ganga,Trincomalee,14,Kanthale,141,14.5,12.02000046,12.77,112664,8.51,6899,0,0,8.51,6899,10256284.66
+311,Jaya Wewa (Palukadawala),Jaya Wewa (Palukadawala),R09106,Major,Mi Oya,Kurunegala,9,Galgamuwa,91,93.27,91.82099915,92.6592,1844,9.5,7702,0,0,9.5,7702,2774226.565
+364,Kachchimaduwa,Kachchimaduwa,R13207,Medium,Mi Oya,Puttalam,13,Puttalam,132,37.79,36.12,37.34,2579,3.3,1287,0,2,1.59,1285,908787.6638
+216,Kadahatha Wewa,Kadahatha wewa,R02104,Medium,Malwathu Oya,Anuradhapura,2,Anuradhapura,21,101.5,100,100.6,9359,1.5,1216,0.07,60,1.43,1156,678076.2308
+2,Kadawalawewa,Kadawalawewa,R12305,Minor,Mahaweli Ganga,Polonnaruwa,12,Minneriya,123,0,0,0,666,,0,0,0,,0,467376.7016
+153,Kadawarawewa,Walawa LB,R07106S02,Minor,Walawe Ganga,Hambantota,7,Hambantota,71,0,0,0,5972,,0,0,0,,0,840412.7926
+335,Kaddumurivu,Kaddumurivu,R04208,Major,Makarachchi Aru,Batticaloa,4,Rugam,42,30.48,28.95,29.66,4373,5.8,4702,0,0,5.8,4702,3220066.372
+214,Kadurugasdamana,Kadurugasdamana,R02105,Medium,Malwathu Oya,Anuradhapura,2,Anuradhapura,21,100.9,100,100.2,863,0.86,697,0.12,100,0.74,597,624821.627
+179,Kahakurullan Pelassa,Kahakurullanpelassa,R11302,Medium,Walawe Ganga,Monaragala,11,Weli Oya,113,98.755,97.53600311,97.993,461,0.48,389,0.0009,7,0.4791,382,320669.4693
+300,Kakirioboda,Kirama Oya,R07301,Major,Kirama Oya,Hambantota,7,Weeraketiya,73,100.5,98.800003,99.6,890,2.7,2189,0.09,69,2.61,2120,359676.9941
+271,Kalahagala Wewa,Kalahagala wewa,R12402,Medium,Mahaweli Ganga,Polonnaruwa,12,Polonnaruwa,124,0,57.20999908,57.52,,0.74,599,0.02345679,19,0.71654321,580,263315.506
+145,Kalawelkolarawewa,Mau Ara,R07102S07,Minor,Malala Oya,Hambantota,7,Hambantota,71,0,0,0,260,,0,0,0,,0,62820.08282
+212,Kallanchiya,Kallanchiya,R02106,Medium,Malwathu Oya,Anuradhapura,2,Anuradhapura,21,35.6616,34.13759995,35.052,6557,2.4,1946,0.24691358,200,2.15308642,1746,1545132.347
+51,Kalpe Wewa,Kalpe wewa,R02211,Medium,Yan Oya,Anuradhapura,2,Hurulu Wewa,22,93.545,92.06999969,92.52,1483,2.2,1784,0,0,2.2,1784,729498.918
+10,Kalugal Oya,Kalugal Oya,R01110,Major,Andella Oya,Ampara,1,Ampara,11,59.5,57,57.23,4862,10.1,8188,0.381147389,309,9.718852611,7879,1162567.135
+230,Kanadara Ratmale Wewa,Kanadara Ratmale wewa,R02212,Medium,Malwathu Oya,Anuradhapura,2,Hurulu Wewa,22,125.3,124.3499985,124.8,739,1.2,973,0,0,1.2,973,709677.8737
+253,Kande Ela,Kande Ela,R03103,Major,Mahaweli Ganga,Badulla,3,Badulla,31,1882.87,1881.34,1882.11,228,2.2,1784,0.074009202,60,2.125990798,1724,415730.2114
+210,Kandewa Wewa,Kandewa Wewa,R02107,Medium,Malwathu Oya,Anuradhapura,2,Anuradhapura,21,101.2,100,100.6,357,0.86,697,0.12,100,0.74,597,561210.4193
+178,Kandiyapita,Kandiyapita,R11303,Medium,Walawe Ganga,Monaragala,11,Weli Oya,113,138.836,137.7799988,138.196,1388,1.5,1216,0.04,30,1.46,1186,730137.2171
+56,Kanhidawewa,Kanhidawewa,R02213,Medium,Yan Oya,Anuradhapura,2,Hurulu Wewa,22,80.1624,79.248,79.8576,2318,1.01,817,0,0,1.01,817,834852.8848
+63,Kantalai,Kantalai,R14102,Major,Kanthalai Aru,Trincomalee,14,Kanthale,141,63.46,59.27999878,61.42,20518,140.6,113986,0,0,140.6,113986,22830028.78
+248,Kapirikgama Wewa,Kapirikgama wewa,R02108,Medium,Malwathu Oya,Anuradhapura,2,Anuradhapura,21,32.3088,30.66290092,31.6992,1892,2.2,1784,0.308641975,250,1.891358025,1534,925273.6091
+45,Kapugollewa Wewa,Kapugollewa wewa,R02214,Medium,Yan Oya,Anuradhapura,2,Hurulu Wewa,22,59.44,58.24000168,58.24,1224,1.5,1216,0,0,1.5,1216,525776.9697
+347,Kapuwaththa Wewa,Mau Ara,R07102S17,Minor,Malala Oya,Hambantota,7,Hambantota,71,,,,,,,,,,,409294.8177
+87,Karavita -Mahawilaththawa,Karavita -Mahawilaththawa,R13202,Medium,Deduru Oya,Puttalam,13,Puttalam,132,8.99,7.25,8.08,1863,2.7,2189,0.19,150,2.51,2039,1537765.63
+103,Karawila & Mailagama,Karawila,R11410,Medium,Menik Ganga,Monaragala,11,Wellawaya,114,55.66,54.25,54.71,1637,0.42,400,0.074074074,60,0.345925926,340,1522272.932
+352,Kattakaduwa Wewa,Kattakaduwawewa,R07308,Minor,Urubokka Oya,Hambantota,7,Weeraketiya,73,,,,,,,,,,,377898.1185
+331,Katumana Oya,Katumana oya,R08502,Medium,Mahaweli Ganga,Kandy,8,Nuwara Eliya,85,110,108,109,,0.016,13,0,0,0.016,13,5639.983521
+256,Kaudulla,Kaudulla,R12203,Major,Mahaweli Ganga,Polonnaruwa,12,Kaudulla,122,76.83,73.16999817,75.24,36615,128.3,104014,5.550690136,4500,122.7493099,99514,25610303.96
+219,Kawarakkulama,Kawarakkulama,R02110,Medium,Malwathu Oya,Anuradhapura,2,Anuradhapura,21,94.55,90.24,92.27,1045,1.1,892,0.12,100,0.98,792,788764.0724
+286,Kebitigollewa,Kebitigollewa,R02406,Medium,Ma Oya,Anuradhapura,2,Padaviya,24,36.12,34.90000153,35.51,1356,1.2,973,0,0,1.2,973,607351.9126
+217,Keerikkulama,Keerikkulama,R02111,Medium,Malwathu Oya,Anuradhapura,2,Anuradhapura,21,31.3944,30.48,30.7848,169,0.53,430,0.04,40,0.49,390,241942.9606
+138,Kekanadura Wewa,Kekanadura Wewa,R06304,Major,Nilwala Ganga,Galle,6,Matara,63,40.55,41.46,41.65,673,2.8,2270,0,0,2.8,2270,681997.2275
+237,Kidawarankulama,Kidawarankulama,R02407,Medium,Malwathu Oya,Anuradhapura,2,Padaviya,24,35.43,34.20999908,34.8996,2942,1.4,1135,0,0,1.4,1135,943714.1081
+173,Kimbulwana Oya,Kimbulwana Oya,R09203,Major,Deduru Oya,Kurunegala,9,Hiriyala,92,137.45,135.9409943,136.9162,10232,8.5,6891,0.525,425,7.975,6466,2687096.638
+176,Kiniyama,Kiniyama ,R09301,Medium,Deduru Oya,Kurunegala,9,Katugampola,93,23.5,20.75,21.37,122,0.9,730,0,0.55,0.9,729.45,413807.4742
+166,Kiramawewa,Kirama Oya,R07305,Medium,Nilwala Ganga,Hambantota,7,Weeraketiya,73,91.14,87.80000305,88.39,1406,1.4,1135,0.22,176,1.18,959,236865.778
+236,Kirigollewa,Kirigollewa,R02408,Medium,Malwathu Oya,Anuradhapura,2,Padaviya,24,34.44,33.52,33.53,3407,0.68,551,0,0,0.68,551,761645.0308
+133,Kirindi waththa wewa,Kirindi waththa wewa,R02504,Medium,Kala Oya,Anuradhapura,2,Rajanganaya,25,31.55,30.3,30.9,109,0.57,462,0,0,0.57,462,357838.3304
+326,Kitulwewa,Kitulwewa,R04201,Major,Mundeni Aru,Batticaloa,4,Rugam,42,25.91,24.38400078,25.039,794,5.2,4216,0.12345679,100,5.07654321,4116,2202231.49
+41,Kiulekada,Kiulekada,R02215,Medium,Yan oya,Anuradhapura,2,Hurulu Wewa,22,136.23,133.8,135.32,3319,10.4,8431,0.51,415,9.89,8016,2697308.18
+336,Kiwla wewa,Walawa RB,R07108,Minor,Kachigala,Hambantota,7,Hambantota,71,,,,95,,,,,,,43949.38359
+278,Kohilagolla,Kohilagolla,R03110,Minor,Mahaweli Ganga,Badulla,3,Badulla,31,0,0,0,239,,0,0,0,,0,4862.233932
+115,Kohombagasdigana,Gal Amuna,R11417,Minor,Menik Ganga,Monaragala,11,Wellawaya,114,0,0,0,308,,0,0,0,,0,128864.253
+223,Kokatiyagollewa,Kokatiyagollewa,R02112,Medium,Malwathu Oya,Anuradhapura,2,Anuradhapura,21,31.6992,30.47999954,31.0896,1605,1.2,973,0.12,100,1.08,873,650870.5563
+124,Konduwatuwana,Konduwatuwana,R01109,Medium,Gal Oya,Ampara,1,Ampara,11,32.62,30.48,31.12,4026,11.3,9161,0,0,11.3,9161,3789028.488
+71,Kotiyagala,Kotiyagala,R11202,Medium,Wila Oya,Monaragala,11,Monaragala,112,80.16,78.63999939,79.16,3207,2.6,2108,0.030864198,25,2.569135802,2083,939889.2077
+363,Kottukachchiya,Kottukachchiya,R13203,Medium,Mi Oya,Puttalam,13,Puttalam,132,38.1,36.12,37.34,5214,3.34,2708,0.04,30,3.3,3678,1560041.864
+149,KudaIndiwewa,Mau Ara,R07102S11,Minor,Malala Oya,Hambantota,7,Hambantota,71,0,0,0,228,,0,0,0,,0,134037.7796
+202,Kudanethulawewa,Weli Oya,R11333,Minor,Walawe Ganga,Monaragala,11,Weli Oya,113,0,0,0,290,,0,0,0,,0,62912.31541
+8,Kudaottupallama,Kudaottupallama,R13208,Minor,Kala Oya,Puttalam,13,Puttalam,132,0,0,0,117,,0,0,0,,0,168421.862
+362,Kudaoya,Kudaoya,R11425,Major,Kirindi Oya,Monaragala,11,Wellawaya,114,174,172,172.6,10000,21.75,17636,1.4,1159,20.35,16477,1855514.43
+52,Kudapattiya Divul Wewa,Kudapattiya Divul wewa,R02216,Medium,Yan Oya,Anuradhapura,2,Hurulu Wewa,22,113.49,112.1900024,112.79,1431,3.3,2675,0,0,3.3,2675,1421526.403
+183,Kukulkatuwawewa,Weli Oya,R11308,Minor,Walawe Ganga,Monaragala,11,Weli Oya,113,0,0,0,1135,,0,0,0,,0,161111.8777
+120,Kukulkatuwewa,Gal Amuna,R11424,Minor,Menik Ganga,Monaragala,11,Wellawaya,114,0,0,0,357,,0,0,0,,0,282780.3544
+275,Kurudugolla,Kurudugolla,R03107,Minor,Mahaweli Ganga,Badulla,3,Badulla,31,0,0,0,484,,0,0,0,,0,13722.27293
+344,Kusumsiri Wewa,Mau Ara,R07102S18,Minor,Malala Oya,Hambantota,7,Hambantota,71,,,,,,,,,,,34601.11128
+227,Labunoruwa,Labunoruwa,R02114,Medium,Malwathu Oya,Anuradhapura,2,Anuradhapura,21,101.5,100,100.3,761,3.2,2594,0.12,100,3.08,2494,703355.6699
+194,Laginigalawewa,Weli Oya,R11319,Minor,Walawe Ganga,Monaragala,11,Weli Oya,113,0,0,0,256,,0,0,0,,0,111187.02
+125,Lahugala,Lahugala,R01501,Medium,Heda Oya,Ampara,1,Pothuvil,15,27.52,26.52,27.12,1069,3.3,2675,0,0,3.3,2675,2187439.342
+303,Lenabatuwa Wewa (Hali Ela Scheme),Lenabatuwa Wewa (Hali Ela Scheme),R06303,Medium,Nilwala Ganga,Galle,6,Matara,63,40.53,38.209,40.54,869,3.8,3081,0.011111,9,3.788889,3072,877360.4293
+158,Lunamawewa,Walawa RB,R07106S03,Minor,Kachigala,Hambantota,7,Hambantota,71,0,0,0,208,,0,0,0,,0,38654.88126
+309,Lunugamvehera,Lunugamvehera,R07203,Major,Kirindi Oya,Hambantota,7,Tissamaharama,72,62.1792,58.216801,59.52744,89429,226.7,183788,16.4,13320,210.3,170468,27496074.9
+224,Maankadawala Wewa,Mankadawala wewa,R02124,Medium,Malwathu Oya,Anuradhapura,2,Anuradhapura,21,36.957,35.72999954,36.3474,2033,1.4,1135,0.08,65,1.32,1070,946239.2844
+327,Madiyawa,Madiyawa,R09403,Major,Mi Oya,Kurunegala,9,Nikaweratiya,94,36.12,34.74720001,35.63721,3009,3.2,2594,0,0,3.2,2594,1323298.697
+321,Magalla Wewa,Magalla Wewa,R09402,Major,Deduru Oya,Kurunegala,9,Nikaweratiya,94,50.1,48.45,49.01,5551,9.2,7459,0.086344069,70,9.113655931,7389,2665247.013
+31,Maha Aluthgama Arawewa,Mau Ara,R07101,Medium,Malala Oya,Hambantota,7,Hambantota,71,62,60.34,60.96,3689,2.2,1784,0.22,175,1.98,1609,982782.2389
+94,Maha Andarawewa,Maha Andarawewa,R13102,Medium,Mi Oya,Puttalam,13,Inginimitiya,131,32.16,30.63999939,31.1,3809,2.2,1784,0,0,2.2,1784,1264008.101
+25,Maha Bulankulama Wewa,Maha Bulankulama wewa,R02115,Medium,Modaragam Ara,Anuradhapura,2,Anuradhapura,21,35.3568,33.83280182,34.7472,1938,1.6,1297,0.06,50,1.54,1247,1029700.684
+312,Maha Galgamuwa,Maha Galgamuwa ,R09103,Medium,Mi Oya,Kurunegala,9,Galgamuwa,91,99.06,96.93000031,98,1499,8,6486,0.061728395,50,7.938271605,6436,2400927.958
+54,Maha Halmillewa,Maha Halmillewa,R02217,Medium,Yan Oya,Anuradhapura,2,Hurulu Wewa,22,93.9,93.29000092,93.75,2633,0.59,478,0,0,0.59,478,372380.8768
+131,Maha Horuwila Wewa,Maha Horuwila Wewa,R02505,Medium,Kala Oya,Anuradhapura,2,Rajanganaya,25,0,0,0,2507,0.56,454,0,0,0.56,454,609380.554
+295,Maha Mankadawala (Elaya Pattuwa),Maha Mankadawala (Elaya Pattuwa),R02118,Medium,Modaragam Ara,Anuradhapura,2,Anuradhapura,21,102,98.5,101.5,4989,2.5,2027,0.025222,60,2.474778,1967,1657742.969
+206,Maha Mankadawala (Kekirawa),Maha Mankadawala (Kekirawa),R02119,Medium,Malwathu Oya,Anuradhapura,2,Anuradhapura,21,102.5,100.5,102,,1.7,1378,0.049383,41,1.650617,1337,1383658.61
+282,Maha Nuwara Wewa,Maha Nuwara Wewa,R08201,Medium,Mahaweli Ganga,Kandy,8,Kandy,82,0,0,0,260,0.87,705,0,0,0.87,705,183611.8002
+316,Maha Siyabalangamuwa,Maha Siyabalangamuwa,R09104,Medium,Kala Oya,Kurunegala,9,Galgamuwa,91,39.6,36.36,37,4334,3.2,2594,0.061728395,50,3.138271605,2544,826878.7647
+283,Maha Wewalkada Wewa,Maha Wewalkada Wewa,R02219,Medium,Ma Oya,Anuradhapura,2,Hurulu Wewa,22,114.06,110.0599976,112.06,3376,1.6,1297,0.07,60,1.53,1237,548362.8141
+74,Mahadivul Wewa,Mahadivul wewa,R14201,Major,Pankulam Ara,Trincomalee,14,Mora wewa,142,59.44,56.40000153,57.91,15038,24.6,19944,0.986789357,800,23.61321064,19144,6981839.137
+357,Mahadivul Wewa,Mahadivul wewa,R02410,Medium,Malwathu Oya,Anuradhapura,2,Padaviya,24,34.9,33.98,34.4,413,0.74,600,0,0,0.74,600,563449.0489
+161,Mahagalwewa,Mau Ara,R07107,Medium,Malala Ara,Hambantota,7,Hambantota,71,36.58,35.05,35.36,8987,3.4,2756,0.275,223,3.125,2533,1621791.69
+338,Mahagona Wewa,Mahagona Wewa,R08107,Medium,Kala Oya,Kandy,8,Dambulla,81,234.19,231.64,,1099,,634,,,,,228845.9319
+272,Mahahalmillewa,Mahahalmillewa,R12204,Medium,Mahaweli Ganga,Polonnaruwa,12,Kaudulla,122,40.75,39.70000076,39.95,1452,1.1,892,0.035,32,1.065,860,610501.9307
+146,MahaIndiwewa,Mau Ara,R07102S08,Minor,Malala Oya,Hambantota,7,Hambantota,71,0,0,0,84,,0,0,0,,0,261542.2424
+220,Mahakanadarawa,Mahakanadarawa,R02116,Major,Malwathu Oya,Anuradhapura,2,Anuradhapura,21,97.536,94.7928009,96.007,32642,44.7,36239,4.687249448,3800,40.01275055,32439,15203007.31
+199,Mahakarametiyawewa,Weli Oya,R11327,Minor,Walawe Ganga,Monaragala,11,Weli Oya,113,0,0,0,220,,0,0,0,,0,167214.58
+39,Mahakiulekada Wewa,Mahakiulekada wewa,R02218,Medium,Yan oya,Anuradhapura,2,Hurulu Wewa,22,84.14,83.24,83.54,3381,0.4,324,0,0,0.4,324,358820.9982
+27,Mahalinda Wewa,Mahalinda wewa,R02117,Medium,Modaragam Ara,Anuradhapura,2,Anuradhapura,21,32.3088,30.78479958,31.6992,18283,1.6,1297,0.059259259,48,1.540740741,1249,1400034.318
+198,Mahanethulawewa,Weli Oya,R11323,Minor,Walawe Ganga,Monaragala,11,Weli Oya,113,0,0,0,202,,0,0,0,,0,144118.2284
+170,Mahanikakatuwa Wewa,Mahanikakatuwa wewa,R08102,Medium,Kala Oya,Kandy,8,Dambulla,81,0,0,0,172,0.19,154,0,0,0.19,154,142638.8497
+315,Mahannaneriya,Mahannaneriya ,R09105,Medium,Mi Oya,Kurunegala,9,Galgamuwa,91,36.88,34.74,36.12,3482,2.5,2027,0.259259259,210,2.240740741,1817,1331911.556
+7,Mahaottupallama,Mahaottupallama,R13209,Minor,Kala Oya,Puttalam,13,Puttalam,132,0,0,0,5391,,0,0,0,,0,334515.2843
+135,Mahathenna,Mahathenna,R03104,Minor,Mahaweli Ganga,Badulla,3,Badulla,31,0,0,0,7,,0,0,0,,0,7813.893631
+93,Mahaus Wewa,Mahaus wewa,R13103,Medium,Mi Oya,Puttalam,13,Inginimitiya,131,57.3,55.47000122,55.78,8458,4.2,3405,0,0,4.2,3405,2409980.131
+204,Mahawewa,Mahawewa,R11304,Medium,Malala Oya,Monaragala,11,Weli Oya,113,105.67,104.3,105.67,1123,0.78,632,0.006,5,0.774,627,325161.5812
+26,Mahawilachchiya,Mahawilachchiya,R02120,Major,Modaragam Aru,Anuradhapura,2,Anuradhapura,21,56.74767,53.699664,54.91887,40062,40.1,32510,1.233486697,1000,38.8665133,31510,12375959.72
+152,Mailaththawewa,Mau Ara,R07102S14,Minor,Malala Oya,Hambantota,7,Hambantota,71,0,0,0,28,,0,0,0,,0,15875.17595
+177,Makadura,Makadura ,R09302,Medium,Ratmal Oya,Kurunegala,9,Katugampola,93,23.16,22.29,0,174,0.5,405,0.38,31,0.12,374,439642.8031
+22,Malayadai,Senanayaka Samudraya,R01106S04,Minor,Gal Oya,Ampara,1,Ampara,11,42.06,39.00999832,40.41,1375,9.01,7300,0,0,9.01,7300,2037839.86
+150,Mallasnegalwewa,Mau Ara,R07102S12,Minor,Malala Oya,Hambantota,7,Hambantota,71,0,0,0,151,,0,0,0,,0,47876.07484
+12,Mallipotha Wewa,Mallipotha wewa,R11102,Medium,Gal Oya,Monaragala,11,Bibile,111,299.62,297.79,298.7,754,0.91,738,0,0,0.91,738,133734.1774
+156,Mamadalawewa,Walawa RB,R07106S04,Minor,Walawe Ganga,Hambantota,7,Hambantota,71,0,0,0,206,,0,0,0,,0,232815.4491
+208,Maminiyawa,Maminiyawa,R02121,Medium,Malwathu Oya,Anuradhapura,2,Anuradhapura,21,98.18,96.7,97,2414,1.8,1459,0.05,99,1.75,1360,913503.9737
+232,Manankattiya,Manankattiya,R02220,Major,Malwathu Oya,Anuradhapura,2,Hurulu Wewa,22,138.71,136.3099976,137.3,6232,6,4864,0.37,300,5.63,4564,2974559.656
+159,Mandagala wewa,Walawa RB,R07106S05,Minor,Kachigala,Hambantota,7,Hambantota,71,0,0,0,93,,0,0,0,,0,23213.55762
+132,Manewa Wewa,Manewa wewa,R02506,Medium,Kala Oya,Anuradhapura,2,Rajanganaya,25,32,30.75,31.35,162,1.4,1135,0,0,1.4,1135,689168.9998
+298,Maningamuwa Wewa,Maningamuwa Wewa,R02123,Medium,Modaragam Ara,Anuradhapura,2,Anuradhapura,21,102,100,100.6,542,1.1,892,0.12,100,0.98,792,482708.3983
+262,Mapakada,Mapakada,R03305,Major,Mahaweli Ganga,Badulla,3,Mapakada,33,107.62,105.79,106.71,696,9.5,7702,0.222027605,180,9.277972395,7522,1778815.152
+43,Maradan Maduwa,Maradan Maduwa ,R02221,Medium,Yan Oya,Anuradhapura,2,Hurulu Wewa,22,55.48,54.27999878,54.83,1912,1.3,1054,0,0,1.3,1054,529033.448
+340,Maradansolai,Sengal Oya Complex,R13205S03,Minor,Ratambala Oya,Puttalam,13,Puttalam,132,,,,,0.12,,,,0.12,,215672.4362
+241,Marathamadu,Marathamadu,R10303,Medium,Malwathu Oya,Mannar,10,Vavuniya,103,35.36,34.13999939,34.75,3683,1.9,1540,0,0,1.9,1540,1302648.915
+81,Mariyawa,Sengal Oya Complex,R13205S04,Minor,Ratambala Oya,Puttalam,13,Puttalam,132,0,0,0,166,0.86,697,0,0,0.86,697,597850.5965
+339,Masuran Kotte,Masuran Kotte,R09303,Medium,Karambalan Oya,Kurunegala,9,Katugampola,93,54.11,48.875,49.625,2593,0.68,551,0,0,0.68,551,779617.1539
+355,Mattawewa,Mattawewa,R11209,Minor,Wila Oya,Monaragala,11,Monaragala,112,,,,,,,,,,,20683.73569
+36,Mau Ara,Mau Ara,R07102,Major,Walawe Ganga,Hambantota,7,Hambantota,71,86.6,84.15,84.65,22896,41,33239,7.62,6174,33.38,27065,8444408.337
+238,Medawachchiya Wewa,Medawachchiya Wewa,R02409,Medium,Malwathu Oya,Anuradhapura,2,Padaviya,24,38.06,34.04999924,35.631,3527,1.5,1217,0,0,1.5,1217,1005800.124
+174,Meddeketiya,Meddeketiya ,R09204,Medium,Deduru Oya,Kurunegala,9,Hiriyala,92,35.2044,33.68000031,34.44,329,0.81,657,0,0,0.81,657,439889.1818
+154,Medilla,Walawa LB,R07106S06,Minor,Walawe Ganga,Hambantota,7,Hambantota,71,0,0,0,95,,0,0,0,,0,103612.0943
+144,Meegahajandura,Mau Ara,R07102S06,Minor,Malala Oya,Hambantota,7,Hambantota,71,0,0,0,782,,0,0,0,,0,435924.0921
+265,Meewelpitiya,Meewelpitiya,R08302,Medium,Mahaweli Ganga,Kandy,8,Matale,83,238.5,237,237.4,393,0.42,341,0.001679012,1.36,0.418320988,339.64,146243.2909
+141,Mihinduwewa,Mau Ara,R07102S03,Minor,Malala Oya,Hambantota,7,Hambantota,71,0,0,0,22,,0,0,0,,0,39464.59451
+358,Minneriya,Minneriya,R12302,Major,Mahaweli Ganga,Polonnaruwa,12,Minneriya,123,97.12,93.69999695,95.3,21363,135.7,110013,4.933946787,4000,130.7660532,106013,24102831.02
+333,Morana,Morana,R03308,Major,Mahaweli Ganga,Badulla,3,Mapakada,33,168.5,166.5,167.5,5493,16.5,13402,2.5,2025,14,11377,2378813.701
+73,Morawewa,Morawewa,R14202,Major,Pankulam Ara,Trincomalee,14,Mora wewa,142,58.52,55.47000122,56.69,9370,42.9,34780,2.096927385,1700,40.80307262,33080,7070057.595
+243,MuhanthanKulam,Muhanthankulam,R10304,Medium,Malwathu Oya,Mannar,10,Vavuniya,103,55.02,53.04000092,54.03,8952,3,2432,0,0,3,2432,2048560.232
+142,Mulpitawewa,Mau Ara,R07102S04,Minor,Malala Oya,Hambantota,7,Hambantota,71,0,0,0,105,,0,0,0,,0,41534.61499
+301,Muruthawela,Muruthawela,R07302,Major,Urubokka Oya,Hambantota,7,Weeraketiya,73,92.51,89.309998,90.22,7048,48,38914,3.94715743,3200,44.05284257,35714,4934145.387
+75,Muslim Etaweera Wewa,Muslim Etaweerawewa,R02411,Medium,Yan Oya,Anuradhapura,2,Padaviya,24,35.66,34.13999939,35.35,742,0.79,641,0,0,0.79,641,695976.8334
+284,Muslim Walahawiddawewa,Muslim Walahawiddawewa,R02223,Medium,Ma Oya,Anuradhapura,2,Hurulu Wewa,22,81.39,80.19000244,80.79,637,0.4,324,0,0,0.4,324,547467.9244
+304,Muthukandiya,Muthukandiya,R11203,Major,Heda Oya,Monaragala,11,Monaragala,112,97.536,95.097603,96.13,6719,30.3,24565,2.220276054,1800,28.07972395,22765,6695265.587
+290,Muwatagama,Muwatagama,R02412,Medium,Ma Oya,Anuradhapura,2,Padaviya,24,34.44,32.91999817,34.44,8248,1,811,0,0,1,811,1407072.486
+246,Nachchaduwa,Nachchaduwa,R02301,Major,Malwathu Oya,Anuradhapura,2,Nachchaduwa,23,105.74,101.6809998,103.67,59744,55.7,45157,0.12334867,100,55.57665133,45057,16343119.07
+261,Nagadeepa,Nagadeepa,R03306,Major,Mahaweli Ganga,Badulla,3,Mapakada,33,158.5,155.8,156.4,7108,29.4,23835,1.72,1400,27.68,22435,4073854.89
+281,Nalanda,Nalanda,R08103,Major,Mahaweli Ganga,Kandy,8,Dambulla,81,368.8,367.2900085,367.6,12092,15.9,12890,0,0,15.9,12890,2287432.116
+15,Namal Oya,Namal Oya,R01103,Major,Gal Oya,Ampara,1,Ampara,11,90.2208,88.08719635,88.75776,5752,52.7,42724,4.933946787,4040,47.76605321,38684,6416501.276
+329,Nape Udawathura Wewa,Nape Udawathura Wewa,R06306,Medium,Nilwala Ganga,Galle,6,Matara,63,106.68,104.97,105.73,229,0.23,187,0,0,0.23,187,68540.13489
+350,Nathuwala Danketiya Wewa,Nathuwala Danketiya Wewa,R07309,Minor,Kirama Oya,Hambantota,7,Weeraketiya,73,,,,,,,,,,,6919.932144
+318,Navakiri,Navakiri,R04101,Major,Andal Oya & Navakiri Ara,Batticaloa,4,Navakiri,41,38.49,35.96640015,37.1856,18073,65.4,53020,1.233486697,1000,64.1665133,52020,12964925.83
+201,Nebodapelessawewa,Weli Oya,R11329,Minor,Walawe Ganga,Monaragala,11,Weli Oya,113,0,0,0,323,,0,0,0,,0,58429.71523
+186,Neraluwawewa,Weli Oya,R11311,Minor,Walawe Ganga,Monaragala,11,Weli Oya,113,0,0,0,544,,0,0,0,,0,285507.8361
+165,Netolpitiyawewa,Urubokka oya,R07304S04,Minor,Rekawa Oya,Hambantota,7,Weeraketiya,73,0,0,0,451,,0,0,0,,0,28057.3092
+157,Nonagamawewa,Walawa RB,R07106S07,Minor,Kachigala,Hambantota,7,Hambantota,71,0,0,0,142,,0,0,0,,0,36915.20172
+163,Nugagahawewa,Urubokka oya,R07304S02,Minor,Rekawa Oya,Hambantota,7,Weeraketiya,73,0,0,0,2012,,0,0,0,,0,63122.81949
+221,Nuwara Wewa,Nuwara wewa,R02125,Major,Malwathu Oya,Anuradhapura,2,Anuradhapura,21,90.4494,87.32520294,87.75192,7735,44.5,36077,1.233486697,1000,43.2665133,35077,11345359.42
+155,Oluwila,Walawa RB,R07106S08,Minor,Walawe Ganga,Hambantota,7,Hambantota,71,0,0,0,94,,0,0,0,,0,307420.103
+18,Padagoda,Senanayaka Samudraya,R01106S05,Minor,Gal Oya,Ampara,1,Ampara,11,0,0,0,424,,0,0,0,,0,278928.3824
+291,Padaviya,Padaviya,R02413,Major,Ma Oya,Anuradhapura,2,Padaviya,24,56.6928,53.64479828,54.8,55323,104.8,84962,4.933946787,4000,99.86605321,80962,25961736.97
+35,Pahala Andarawewa,Mau Ara,R07103,Medium,Malala Ara,Hambantota,7,Hambantota,71,45.5,43.8,44.6,890,1.7,1378,0,0,1.7,1378,796278.5649
+168,Pahala Erawula Wewa,Pahala Erawula wewa,R08104,Medium,Kala Oya,Kandy,8,Dambulla,81,0,0,0,3152,0.42,341,0.012345679,10,0.407654321,331,210120.8377
+139,Pahalakumbukwewa,Mau Ara,R07102S01,Minor,Malala Oya,Hambantota,7,Hambantota,71,0,0,0,420,,0,0,0,,0,154264.9743
+85,Pahariya,Pahariya,R13204,Medium,Mi Oya,Puttalam,13,Puttalam,132,37.8,35.95999908,36.88,3381,2.2,1784,0,0,2.2,1784,1383745.255
+16,Pallan Oya,Pallan Oya,R01104,Major,Gal Oya,Ampara,1,Ampara,11,80.79,77.74,78.72,9360,115.6,93718,0.24,200,115.36,93518,11474353.64
+33,Pallemattala,Mau Ara,R07104,Medium,Malala Ara,Hambantota,7,Hambantota,71,32.46,32,32.42,1834,1.3,1054,0,0,1.3,1054,632133.2632
+182,Paluattakarametiyawe,Weli Oya,R11307,Minor,Walawe Ganga,Monaragala,11,Weli Oya,113,0,0,0,288,,0,0,0,,0,51280.58922
+345,Pan Wewa,Mau Ara,R07102S19,Minor,Malala Oya,Hambantota,7,Hambantota,71,,,,,,,,,,,337379.6002
+78,Panama,Panama,R01502,Medium,Wila Oya,Ampara,1,Pothuvil,15,7.92,6.4,7.009,453,3.5,2838,0,0,3.5,2838,1254364.448
+48,Panderellewa Wewa,Panderellewa wewa,R02224,Medium,Yan Oya,Anuradhapura,2,Hurulu Wewa,22,89.01,87.80999756,88.56,2542,1.1,892,0,0,1.1,892,510013.14
+20,Pannalgama,Pannalgama,R01105,Major,Pannel Oya,Ampara,1,Ampara,11,82.6008,78.02880096,81.1,4594,34,27564,3.083716742,2500,30.91628326,25064,4536709.98
+96,Pannegamuwa,Pannegamuwa,R07204,Medium,Kirima oya,Hambantota,7,Tissamaharama,72,28.95,28.19400024,28.6512,397,1.2,973,0,0,1.2,973,878763.5403
+50,Panwella Wewa,Panwella wewa,R02225,Medium,Yan Oya,Anuradhapura,2,Hurulu Wewa,22,101.2,100.3000031,100.9,2285,1.5,1216,0,0,1.5,1216,367794.6051
+270,Parakrama Samudraya,Parakrama Samudraya,R12403,Major,Mahaweli Ganga,Polonnaruwa,12,Polonnaruwa,124,60.96,59.43000031,59.7408,8036,143.2,116094,18.50230045,15000,124.6976995,101094,24977261.18
+55,Parangiya Wadiya,Parangiya wadiya,R02226,Medium,Yan oya,Anuradhapura,2,Hurulu Wewa,22,82.3,81.09999847,81.55,1345,1.9,1540,0,0,1.9,1540,913785.4803
+100,Pattiyapola Mahawewa,Urubokka oya,R07303,Medium,Rekawa Oya,Hambantota,7,Weeraketiya,73,34.44,33.22000122,34.29,4084,0.7,568,0,0,0.7,568,667647.4479
+245,Pavatkulam,Pavatkulam,R10305,Major,Malwathu Oya,Mannar,10,Vavuniya,103,74.07,71.17079926,72.39,29047,33.3,26997,0.616743348,500,32.68325665,26497,11300314.46
+6,Pavattamadu,Pavattamadu,R13210,Minor,Mi Oya,Puttalam,13,Puttalam,132,0,0,0,1319,,0,0,0,,0,578995.4189
+255,Peramadu,Peramadu,R14103,Medium,Mahaweli Ganga,Trincomalee,14,Kanthale,141,52.43,50.90000153,51.51,5412,4.1,3324,0,0,4.1,3324,1571672.822
+207,Periyakulama,Periyakulama,R02126,Medium,Malwathu Oya,Anuradhapura,2,Anuradhapura,21,100,98.3,98.75,2337,1.7,1378,0.09,75,1.61,1303,912575.4169
+285,Pethiyannekada Wewa,Pethiyannekada Wewa,R02227,Medium,Ma Oya,Anuradhapura,2,Hurulu Wewa,22,118.24,116.9400024,117.24,1807,0.83,673,0.01,10,0.82,663,501649.0456
+222,Pihibiyagollewa,Pihibiyagollewa,R02127,Medium,Malwathu Oya,Anuradhapura,2,Anuradhapura,21,100.9,100,100.6,2861,1.2,973,0.09,75,1.11,898,628123.2359
+348,Pinkattiya,Sengal Oya Complex,R13205S05,Minor,Ratambala Oya,Puttalam,13,Puttalam,132,,,,,0.36,292,,,0.36,292,572179.1782
+276,Podiwewa,Podiwewa,R03108,Minor,Mahaweli Ganga,Badulla,3,Badulla,31,0,0,0,12,,0,0,0,,0,11097.87973
+187,Pokunutennawewa,Weli Oya,R11312,Minor,Walawe Ganga,Monaragala,11,Weli Oya,113,0,0,0,542,,0,0,0,,0,192937.2114
+337,Pothu wewa,Urubokka oya,R07306,Minor,Rekawa Oya,Hambantota,7,Weeraketiya,73,,,,210,,,,,,,67890.26221
+189,Potupitiyawewa,Weli Oya,R11314,Minor,Walawe Ganga,Monaragala,11,Weli Oya,113,0,0,0,56,,0,0,0,,0,105796.4069
+112,Pubuduwewa,Handapanagala,R11411,Minor,Kirindi Oya,Monaragala,11,Wellawaya,114,0,0,0,569,,0,0,0,,0,66958.54723
+273,Punawewa,Punawewa,R03105,Minor,Mahaweli Ganga,Badulla,3,Badulla,31,0,0,0,384,,0,0,0,,0,72206.67212
+77,Radella,Radella,R01503,Medium,Heda Oya,Ampara,1,Pothuvil,15,14.94,14.2,14.62,1638,2.5,2027,0,0,2.5,2027,1483226.646
+130,Rajangana,Rajangana,R02507,Major,Kala Oya,Anuradhapura,2,Rajanganaya,25,71,68.27,69.07,174067,100.7,81639,6.32,5140,94.38,76499,18974704
+140,Rajapakshawewa,Mau Ara,R07102S02,Minor,Malala Oya,Hambantota,7,Hambantota,71,0,0,0,3,,0,0,0,,0,6039.53772
+242,RajendraKulam,Rajendrakulam,R10306,Medium,Malwathu Oya,Mannar,10,Vavuniya,103,84.28,83.36000061,83.67,621,1,811,0,0,1,811,497169.3806
+1,Ralapanawa,Ralapanawa,R02238,Medium,Yan Oya,Anuradhapura,2,Hurulu Wewa,22,61.27,60.07,60.67,2008,0.72,584,0,0,0.72,584,497047.2022
+134,Ralapanawa,Ralapanawa,R02508,Medium,Modaragam Aru,Anuradhapura,2,Rajanganaya,25,30.8,29.8,30.05,758,0.56,454,0,0,0.56,454,820288.1782
+108,Rambaken Oya,Rambaken Oya,R01401,Major,Mundeni Aru,Ampara,1,Maha Oya,14,77.75,75.15000153,75.46,13238,56.1,45481,3.083716742,2500,53.01628326,42981,8471389.49
+164,Ranasingamawewa,Urubokka oya,R07304S03,Minor,Rekawa Oya,Hambantota,7,Weeraketiya,73,0,0,0,3051,,0,0,0,,0,87854.67421
+193,Ranawarapelessawewa,Weli Oya,R11318,Minor,Walawe Ganga,Monaragala,11,Weli Oya,113,0,0,0,93,,0,0,0,,0,128754.6531
+32,Ranmuduwewa,Mau Ara,R07105,Medium,Malala Ara,Hambantota,7,Hambantota,71,34.74,33.22,33.52,1186,0.8,649,0.02,18,0.78,631,798915.6563
+229,Ranpathwila Wewa,Ranpathwila wewa,R02228,Medium,Malwathu Oya,Anuradhapura,2,Hurulu Wewa,22,115.52,114.3199997,115.07,3197,2.6,2108,0.3,240,2.3,1868,992101.3849
+37,Rasnaka Wewa,Rasnaka wewa,R02229,Medium,Ma Aru,Anuradhapura,2,Hurulu Wewa,22,115.22,114.3199997,114.62,271,0.38,308,0,0,0.38,308,515845.6226
+34,Ridiyagama (Walawa LB),Walawa LB,R07106,Major,Walawe Ganga,Hambantota,7,Hambantota,71,22.25,19.23,21.73,2162,32.1,26024,1.973578715,1600,30.12642129,24424,8897025.576
+79,Rottaikulam,Rottaikulam,R01504,Major,Karanda Oya,Ampara,1,Pothuvil,15,8.001,6.47,7.48,4178,6.3,5107,0,0,6.3,5107,3269395.237
+328,Rugam,Rugam,R04203,Major,Mundeni Aru,Batticaloa,4,Rugam,42,27.43,23.77440071,26.518,99783,22.9,18565,0,0,22.9,18565,9789820.713
+69,Saddatissa,Saddatissa,R11204,Medium,Kumbukkan Oya,Monaragala,11,Monaragala,112,105.16,103.0199966,103.63,3415,1.4,1135,0.092641975,75,1.307358025,1060,573141.762
+294,Sangilikanadarawa,Sangilikanadarawa,R02414,Medium,Ma Oya,Anuradhapura,2,Padaviya,24,56.6928,53.64479828,54.79694,16897,3.9,3162,0,0,3.9,3162,2565470.46
+17,Senanayaka Samudraya,Senanayaka Samudraya,R01106,Major,Gal Oya,Ampara,1,Ampara,11,82.9056,79.2480011,81.08,99422,949.8,770012,0,0,949.8,770012,74324185.59
+60,Serunewa,Serunewa,R02230,Medium,Pankulan Ara,Anuradhapura,2,Hurulu Wewa,22,106.66,104.5400009,105.29,2158,2.16,1751,0,0,2.16,1751,537539.0821
+58,Sinhala Walahawidda Wewa,Sinhala walahawidda wewa,R02231,Medium,Yan Oya,Anuradhapura,2,Hurulu Wewa,22,119.3,118.2900009,118.6,152,0.71,576,0,0,0.71,576,342294.0775
+180,Siyambalagaswewa,Weli Oya,R11305,Minor,Walawe Ganga,Monaragala,11,Weli Oya,113,0,0,0,196,,0,0,0,,0,36362.17892
+259,Sorabora Wewa,Sorabora wewa,R03307,Major,Mahaweli Ganga,Badulla,3,Mapakada,33,97.94,95.43000031,97.41,6105,20.7,16782,0,0,20.7,16782,5502037.345
+107,Sugaladevi,Sugaladevi,R11206,Medium,Karanda Oya,Monaragala,11,Monaragala,112,99.67,97.54000092,98.76,2666,2.9,2351,0.170765432,138,2.729234568,2213,935579.5899
+83,Suruwila,Sengal Oya Complex,R13205S06,Minor,Ratambala Oya,Puttalam,13,Puttalam,132,0,0,0,117,0.69,559,0,0,0.69,559,660091.624
+84,Tabbowa,Tabbowa,R13206,Major,Mi Oya,Puttalam,13,Puttalam,132,25.6,22.25,23.24,39265,19,15404,0.49,400,18.51,15004,6622371.241
+29,Talangama,Talangama,R05102,Medium,Kelani Ganga,Colombo,5,Colombo,51,7.61,5.880000114,6.18,247,0.06,49,0,0,0.06,49,136663.3772
+66,Tempitiya,Tempitiya,R01402,Medium,Mundeni Aru,Ampara,1,Maha Oya,14,33.94,31.70000076,32.7,2530,2.4,1946,0.028395062,23,2.371604938,1923,1318896.576
+213,Thalagaha Wewa,Thalagaha wewa,R02128,Medium,Malwathu Oya,Anuradhapura,2,Anuradhapura,21,100.9,100,100.6,676,0.5,405,0.06,48,0.44,357,406844.7731
+211,Thambalagollewa,Thambalagollewa ,R02129,Medium,Malwathu Oya,Anuradhapura,2,Anuradhapura,21,102.98,99.015748,100.98425,778,0.57,462,0.03,25,0.54,437,557287.9426
+3,Thambalawewa,Thambalawewa,R12307,Minor,Mahaweli Ganga,Polonnaruwa,12,Minneriya,123,0,0,0,315,,0,0,0,,0,394399.7116
+225,Thannayankulama,Thannayankulama,R02130,Medium,Malwathu Oya,Anuradhapura,2,Anuradhapura,21,100.5,99,99.6,769,0.62,503,0.020012346,20,0.599987654,483,706575.687
+44,Thawalan Halmillewa,Thawalan Halmillewa ,R02232,Medium,Yan Oya,Anuradhapura,2,Hurulu Wewa,22,76.96,75.30999756,75.76,983,1.6,1297,0,0,1.6,1297,745229.9449
+42,Thirappankadawala,Thirappankadawala,R02233,Medium,Yan Oya,Anuradhapura,2,Hurulu Wewa,22,70.21,69.20999908,69.61,1506,1.5,1216,0,0,1.5,1216,989420.2451
+226,Thisa wewa,Thisa wewa,R02131,Major,Malwathu Oya,Anuradhapura,2,Anuradhapura,21,92.72016,91.53140259,91.83624,504,4.3,3486,0.32,260,3.98,3226,2490501.943
+239,Thiththagonnewa,Thiththagonnewa,R02415,Medium,Malwathu Oya,Anuradhapura,2,Padaviya,24,35.66,34.43999863,34.75,696,1.9,1540,0,0,1.9,1540,425138.1252
+188,Thiyambarayayawewa,Weli Oya,R11313,Minor,Walawe Ganga,Monaragala,11,Weli Oya,113,0,0,0,57,,0,0,0,,0,47135.57111
+319,Thumpankerny,Thumpankerny,R04102,Medium,Andal Oya & Navakiri Ara,Batticaloa,4,Navakiri,41,15.84,14.40200043,15.088,264,1.5,1216,0,0,1.5,1216,606153.211
+234,Thuruwilawewa & Nachchaduwa Feeder canal,Thuruwilawewa & Nachchaduwa Feeder canal,R02302,Major,Malwathu Oya,Anuradhapura,2,Nachchaduwa,23,105.6742,103.97,105.36,3943,10.1,8188,0,0,10.1,8188,3536418.154
+307,Tissa Wewa,Tissawewa,R07205,Major,Kirindi Oya,Hambantota,7,Tissamaharama,72,21.1836,20.4186,20.44598,1739,4.3,3486,0.043172034,35,4.256827966,3451,2337137.351
+346,Udana Wewa,Mau Ara,R07102S20,Minor,Malala Oya,Hambantota,7,Hambantota,71,,,,,,,,,,,46119.75404
+101,Udukiriwila Wewa,Urubokka oya,R07304,Medium,Urubokka Oya,Hambantota,7,Weeraketiya,73,39.78,38.15000153,39.01,2624,4,3243,0,0,4,3243,2104306.892
+324,Unnichchai,Unnichchai,R04204,Major,Mahilawettuwan Ara,Batticaloa,4,Rugam,42,32.7,30.14999962,31.6,23886,67.9,55047,0.104846369,85,67.79515363,54962,13975123.48
+92,Uriyawa,Uriyawa,R13104,Medium,Mi Oya,Puttalam,13,Inginimitiya,131,36.88,35.04999924,35.81,4121,1.3,1054,0,0,1.3,1054,729080.9519
+313,Usgala Siyabalangamuwa,Usgala Siyabalangamuwa,R09107,Major,Kala Oya,Kurunegala,9,Galgamuwa,91,89.92,86.75830078,87.67267,18586,26.7,21646,2.05375535,1665,24.64624465,19981,7308483.366
+218,Uttimaduwa,Uttimaduwa,R02132,Medium,Malwathu Oya,Anuradhapura,2,Anuradhapura,21,102,100,100.6,922,1.6,1297,0.082716049,67,1.517283951,1230,854583.2432
+95,Uyanwatta,Uyanwatta,R05301,Medium,Bolgoda Lake,Colombo,5,Kalutara,53,10.45,8.87,9.5,171,0.68,551,0.124,100,0.556,451,289286.7481
+67,Uyanwewa,Uyanwewa,R06305,Medium,Kirama Oya,Galle,6,Matara,63,43.9,42.3,43.2,44,0.22,178,0,0,0.22,178,68379.74118
+322,Vahanery,Vahanery,R04205,Major,Maduru Oya,Batticaloa,4,Rugam,42,17.83,16.30699921,16.36,1117,16.7,13539,0,0,16.7,13539,4586942.869
+122,Valathapitiya,Valathapitiya,R01601,Minor,Gal Oya,Ampara,1,Sammanthurai,16,17.68,16.64,17.07,2403,2.55,2070,0,0,2.55,2070,1166338.593
+65,Vendrasan,Vendrasan,R14105,Major,Kanthalai Aru,Trincomalee,14,Kanthale,141,56.39,54.86000061,55.78,903,25,20268,0,0,25,20268,4095250.015
+297,ViyadiKulam,Viyadikulam,R10202,Major,Modaragam Ara,Mannar,10,Silawathurai,102,18.98904,18.04000092,18.22,602,2.2,1784,0,0,2.2,1784,1675414.012
+323,Wadamunai,Wadamunai,R04206,Medium,Maduru Oya,Batticaloa,4,Rugam,42,38.71,36.88100052,38.1,1792,5.6,4540,0.434567901,352,5.165432099,4188,2877105.95
+53,Wadiga Wewa,Wadiga wewa,R02234,Medium,Yan Oya,Anuradhapura,2,Hurulu Wewa,22,80.47,79.26999664,79.27,1882,0.5,405,0,0,0.5,405,384059.9563
+185,Wadurangalawewa,Weli Oya,R11310,Minor,Walawe Ganga,Monaragala,11,Weli Oya,113,0,0,0,191,,0,0,0,,0,21993.18837
+126,Wagollakada Wewa,Wagollakada wewa,R02235,Medium,Yan Oya,Anuradhapura,2,Hurulu Wewa,22,58.83,57.91,58.22,560,2,1621,0,0,2,1621,767887.791
+46,Wahagahapu Wewa,Wahagahapu wewa,R02236,Medium,Yan Oya,Anuradhapura,2,Hurulu Wewa,22,87.18,86.27999878,86.88,1864,0.55,446,0,0,0.55,446,622718.4036
+292,Wahalkada,Wahalkada,R02416,Major,Ma Oya,Anuradhapura,2,Padaviya,24,49.38,47.24000168,47.55,8230,53,42968,2.497810561,2025,50.50218944,40943,10958941.01
+250,Walagama,Senanayaka Samudraya,R01106S06,Minor,Thumpankeni,Ampara,1,Ampara,11,0,0,0,4692,,0,0,0,,0,1124446.343
+64,Wan Ela,Wan Ela,R14106,Major,Kanthalai Aru,Trincomalee,14,Kanthale,141,24.54,23.15999985,23.77,282,2.9,2351,0.067841768,57,2.832158232,2294,1182991.413
+361,Waththe Wewa,Waththe Wewa,R02420,Medium,Mora Oya,Anuradhapura,1,Padaviya,24,,,,,,,,,,,534192.052
+310,Weeragoda,Senanayaka Samudraya,R01602,Minor,Gal Oya,Ampara,1,Sammanthurai,16,30.3,28.57,29.18,1893,1.54,1250,0,0,1.54,1250,765336.36
+343,Weerasinghe Wewa,Mau Ara,R07102S21,Minor,Malala Oya,Hambantota,7,Hambantota,71,,,,,,,,,,,48292.43503
+305,Weerawila,Weerawila,R07206,Major,Kirindi Oya,Hambantota,7,Tissamaharama,72,26.02078,25.1094,25.527,5344,14.4,11674,2.5,2000,11.9,9674,5928279.541
+97,Weheragala,Weheragala,R07207,Major,Manik Ganga,Hambantota,7,Tissamaharama,72,95,92.5,92.9,56792,75.2,60965,8.208853968,6655,66.99114603,54310,13631483.73
+114,Weherakema,Mailagama,R11412,Minor,Menik Ganga,Monaragala,11,Wellawaya,114,,,,414,,,,,,,52050.00925
+143,Weherapelessa,Mau Ara,R07102S05,Minor,Malala Oya,Hambantota,7,Hambantota,71,0,0,0,37,,0,0,0,,0,67178.4305
+325,Weligahakandiya Kulam,Weligahakandiya Kulam,R04207,Medium,Mundeni Aru,Batticaloa,4,Rugam,42,49.04,47.06100082,48.158,2350,1.8,1459,0,0,1.8,1459,1052646.213
+38,Welimuwa Pothana,Welimuwa Pothana,R02237,Medium,Yan Oya,Anuradhapura,2,Hurulu Wewa,22,93.12,91.16,91.61,1458,1.2,973,0,0,1.2,973,655935.5503
+349,Weliwewa,Urubokka oya,R07307,Minor,Rekawa Oya,Hambantota,7,Weeraketiya,73,,,,,,,,,,,28813.16246
+86,Wellawala,Sengal Oya Complex,R13205S07,Minor,Ratambala Oya,Puttalam,13,Puttalam,132,0,0,0,96,0.54,438,0,0,0.54,438,322883.1938
+169,Wemedilla,Wemedilla,R08105,Major,Kala Oya,Kandy,8,Dambulla,81,223.8,221.2799988,222.42,2149,5.7,4621,0.352777195,286,5.347222805,4335,1089667.922
+175,Wennoruwa,Wennoruwa ,R09205,Medium,Deduru Oya,Kurunegala,9,Hiriyala,92,41.45,40.43,40.49,1837,1.8,1459,0.00617284,5,1.79382716,1454,810718.8609
+215,Weruppankulama,Weruppankulama,R02133,Medium,Malwathu Oya,Anuradhapura,2,Anuradhapura,21,101.2,100,100.45,707,1,811,0.04,32,0.96,779,754821.7517
+280,Wewala Wewa,Wewala wewa,R08106,Medium,Mahaweli Ganga,Kandy,8,Dambulla,81,0,0,0,1120,1.7,1378,0.04,30,1.66,1348,554486.4072
+90,Wewelanda,Wewelanda,R05401,Medium,Walawe Ganga,Colombo,5,Rathnapura,54,108.35,107,107.45,829,1.3,1054,0,0,1.3,1054,336958.2561
+351,Wijesuipura Maha Wewa,Wijesuipura Maha Wewa,R07310,Minor,Kirama Oya,Hambantota,7,Weeraketiya,73,,,,,,,,,,,9851.561111
+356,Yanoya,Yanoya,R02419,Major,Yan Oya,Anuradhapura,2,Padaviya,24,39.7,36,37.48,125248,169,137010,8.6,6966,160.4,130044,37448116.08
+98,Yodawewa,Yodawewa,R07208,Major,Kirindi Oya,Hambantota,7,Tissamaharama,72,14.77061,13.78919983,14.24635,5940,10.3,8350,0.12334867,100,10.17665133,8250,5336645.302
+70,Yudaganawa,Yudaganawa,R11205,Medium,Menik Ganga,Monaragala,11,Monaragala,112,164.4,161.6999969,162.1,2666,1.9,1540,0.060580247,49.07,1.839419753,1490.93,619636.7298

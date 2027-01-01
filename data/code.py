@@ -1,5 +1,6 @@
 # assign_us_ds_sld99.py  (pip install geopandas pandas pyarrow shapely networkx)
 from pathlib import Path
+import numpy as np
 import geopandas as gpd
 import pandas as pd
 import networkx as nx
@@ -27,6 +28,7 @@ def load_layer(stem: str) -> gpd.GeoDataFrame:
             raise FileNotFoundError(f"Missing {stem}.parquet or {stem}.gpkg in {DATA_DIR}")
 
     gdf = gdf[gdf.geometry.notna() & ~gdf.geometry.is_empty].copy()
+    gdf = gdf[gdf.geometry.apply(lambda geom: np.all(np.isfinite(geom.bounds)))].copy()
     if gdf.crs is None:
         gdf = gdf.set_crs(CRS)
     else:
@@ -77,13 +79,15 @@ def explode_polygons(gdf: gpd.GeoDataFrame) -> gpd.GeoDataFrame:
 riv = to_single_lines(ensure_uid(load_layer("rivers"), "R_"))
 can = to_single_lines(ensure_uid(load_layer("canals"), "C_"))
 maj = explode_polygons(ensure_uid(load_layer("major_tanks"), "MAJ_"))
+med = explode_polygons(ensure_uid(load_layer("medium_tanks"), "MED_"))
 mnr = explode_polygons(ensure_uid(load_layer("minor_tanks"), "MIN_"))
+pro = explode_polygons(ensure_uid(load_layer("proposed_tanks"), "PRO_"))
 
 lines = pd.concat([riv, can], ignore_index=True)
-tanks = pd.concat([maj, mnr], ignore_index=True)
+tanks = pd.concat([maj, med, mnr, pro], ignore_index=True)
 
 assert lines["UID"].is_unique, "Duplicate UIDs across rivers and canals!"
-assert tanks["UID"].is_unique, "Duplicate UIDs across major and minor tanks!"
+assert tanks["UID"].is_unique, "Duplicate UIDs across major, medium, minor, and proposed tanks!"
 
 # ---------------- ENDPOINTS & SPATIAL INDEX ----------------
 uids = lines["UID"].tolist()
@@ -183,7 +187,9 @@ def attach_and_save(gdf, out_stem):
 attach_and_save(riv, "rivers")
 attach_and_save(can, "canals")
 attach_and_save(maj, "major_tanks")
+attach_and_save(med, "medium_tanks")
 attach_and_save(mnr, "minor_tanks")
+attach_and_save(pro, "proposed_tanks")
 
 # ---------------- SANITY CHECKS ----------------
 D = nx.from_pandas_edgelist(edge_df, "FROM", "TO", create_using=nx.DiGraph)
